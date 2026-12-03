@@ -1275,6 +1275,55 @@
       text-decoration: none;
     }
 
+    .merch-archive {
+      margin-top: 4rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .merch-archive-title {
+      font-family: var(--font-condensed);
+      font-size: 0.8rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .merch-archive-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 900px;
+    }
+
+    .merch-archive-grid figure {
+      margin: 0;
+    }
+
+    .merch-archive-grid img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(0.35);
+      border: 1px solid var(--border);
+    }
+
+    .merch-archive-grid figcaption {
+      margin-top: 0.6rem;
+      font-size: 0.8rem;
+      color: #999;
+    }
+
+    .merch-archive-grid strong {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--accent);
+      margin-right: 0.4rem;
+    }
+
     @media (max-width: 1000px) {
       .merch-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -2121,21 +2170,21 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </div>
     </article>
     <article class="merch-card">
-      <div class="merch-img"><img src="assets/images/merch-diagonal-2022.webp" loading="lazy" alt="Poleras CSL.FIT Program gris claro y gris oscuro con el logo en diagonal" /><span class="merch-tag alt">Edición 2022</span></div>
-      <div class="merch-body">
-        <h3 class="merch-name">Classic Diagonal</h3>
-        <p class="merch-desc">La versión 2022: logo en diagonal con las franjas a lo largo de Program.</p>
-        <div class="merch-colors"><span class="merch-swatch" style="background:#b9b9bb"></span><span class="merch-swatch" style="background:#4a4a4e"></span><span>Gris claro / Gris oscuro</span></div>
-        <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20la%20polera%20CSL.FIT%20Classic%20Diagonal.%20%C2%BFQu%C3%A9%20tallas%20tienes%20disponibles%3F" data-programa="Merch Classic Diagonal" class="merch-cta" target="_blank">Pedir por WhatsApp →</a>
-      </div>
-    </article>
-    <article class="merch-card">
       <div class="merch-img"><img src="assets/images/merch-champion.webp" loading="lazy" alt="Mockup de espalda de polera negra con el sello circular CSL Program Train Like a Champion" /><span class="merch-tag alt">Reedición</span></div>
       <div class="merch-body">
         <h3 class="merch-name">Train Like a Champion</h3>
         <p class="merch-desc">El sello circular CSL Program, Stgo–Chile, en la espalda. Reedición vectorial del diseño 2025.</p>
         <div class="merch-colors"><span class="merch-swatch" style="background:#1e1e20"></span><span>Negro</span></div>
         <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20la%20polera%20CSL.FIT%20Train%20Like%20a%20Champion.%20%C2%BFQu%C3%A9%20tallas%20tienes%20disponibles%3F" data-programa="Merch Train Like a Champion" class="merch-cta" target="_blank">Pedir por WhatsApp →</a>
+      </div>
+    </article>
+    <article class="merch-card">
+      <div class="merch-img"><img src="assets/images/merch-athlete.webp" loading="lazy" alt="Mockup de polera gris oscuro con la palabra ATHLETE en letra universitaria y CSL Program debajo" /><span class="merch-tag alt">Reedición</span></div>
+      <div class="merch-body">
+        <h3 class="merch-name">Athlete</h3>
+        <p class="merch-desc">El diseño 2019 en letra universitaria, ahora con la línea en lima.</p>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#3a393c"></span><span>Gris oscuro</span></div>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20la%20polera%20CSL.FIT%20Athlete.%20%C2%BFQu%C3%A9%20tallas%20tienes%20disponibles%3F" data-programa="Merch Athlete" class="merch-cta" target="_blank">Pedir por WhatsApp →</a>
       </div>
     </article>
     <article class="merch-card">
@@ -2165,6 +2214,13 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
         <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20la%20polera%20CSL.FIT%20Se%20gana%20desde%20el%20inicio.%20%C2%BFQu%C3%A9%20tallas%20tienes%20disponibles%3F" data-programa="Merch Se gana desde el inicio" class="merch-cta" target="_blank">Pedir por WhatsApp →</a>
       </div>
     </article>
+  </div>
+  <div class="merch-archive">
+    <p class="merch-archive-title">Ediciones anteriores</p>
+    <div class="merch-archive-grid">
+      <figure><img src="assets/images/merch-archivo-2019.webp" loading="lazy" alt="Poleras CSL Program 2019: frente ATHLETE y espalda con las letras CSL en degradado amarillo y turquesa" /><figcaption><strong>2019</strong> Athlete · CSL Conditioning and Strength for Life</figcaption></figure>
+      <figure><img src="assets/images/merch-diagonal-2022.webp" loading="lazy" alt="Poleras CSL.FIT Program gris claro y gris oscuro con el logo en diagonal" /><figcaption><strong>2022</strong> CSL.FIT Diagonal</figcaption></figure>
+    </div>
   </div>
 </section>
 
