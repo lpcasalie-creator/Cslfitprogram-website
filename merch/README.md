@@ -4,7 +4,7 @@
 
 | Archivo | Modelo | Lado |
 |---|---|---|
-| `10-skull_frente.svg` | Skull & Bones | Frente (arco CSL-FIT original + Strength for Life) |
+| `10-skull_frente.svg` / `.png` | Skull & Bones | Frente (arte original: CSL-FIT en arco + Strength / For Life) |
 | `06-skull_espalda.svg` / `.png` | Skull & Bones | Espalda (arte original) |
 | `11-classic_frente.svg` / `11-classic_espalda.svg` | Classic Lime | Frente / espalda |
 | `12-inicio_pecho.svg` / `12-inicio_espalda.svg` | Se gana desde el inicio | Pecho / espalda |

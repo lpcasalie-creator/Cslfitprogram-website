@@ -64,5 +64,5 @@ Los archivos están recortados justo al borde de la tinta: el ancho indicado es 
 
 - Pide la muestra física y revísala con la polera puesta.
 - Confirma que el lima se vea ácido/fluorescente y no verde oliva (por eso lleva base blanca).
-- Skull & Bones: la calavera y el arco CSL-FIT vienen del arte original, de resolución media. Si el taller nota bordes irregulares a 30 cm, pide el archivo original al diseñador o baja la espalda a 26 cm.
+- Skull & Bones: el frente y la espalda están vectorizados desde el arte original, con su textura de desgaste. Pide al taller que no la limpie ni la rellene.
 - Para tiradas chicas (menos de ~30 por modelo), el DTF suele salir más barato que serigrafía de 3–4 tintas. Pide ambos precios.
