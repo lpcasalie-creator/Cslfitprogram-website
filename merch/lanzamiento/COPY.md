@@ -1,10 +1,10 @@
 # Lanzamiento Drop 01 — Poleras CSL.FIT
 
 Piezas:
-- `post/`: carrusel de 5 láminas, 1080×1350 (formato 4:5 del feed). Súbelas en orden.
+- `post/`: carrusel de 6 láminas, 1080×1350 (formato 4:5 del feed). Súbelas en orden.
 - `stories/`: 6 stories, 1080×1920 (la 06 es la guía de tallas: déjala en destacadas).
 
-Cuando tengas las fotos reales del box, reemplaza las láminas 2, 3 y 4 del carrusel por fotos de atletas entrenando con cada polera, o súmalas al final.
+Cuando tengas las fotos reales del box, reemplaza las láminas 2 a 5 del carrusel por fotos de atletas entrenando con cada polera, o súmalas al final.
 
 ---
 
@@ -15,7 +15,7 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 | Día | Pieza | Sticker / acción |
 |---|---|---|
 | −3 | Story `01-teaser` | Sticker **cuenta regresiva** "Drop 01" con fecha del día 0 |
-| −2 | Story `02-encuesta` | Sticker **quiz** A / B / C en la zona vacía de abajo |
+| −2 | Story `02-encuesta` | Sticker **quiz** A / B / C / D |
 | −1 | Story con la muestra física en mano (foto tuya) | Texto: "Llegó la muestra 👀 Mañana abre la preventa" |
 | 0 | **Post carrusel** + story `03-preventa-abierta` | Story: sticker **link** a `cslfitprogram.com/#merch`. Comparte el post en stories |
 | 0 | Mensaje a alumnos por WhatsApp (abajo) | — |
@@ -33,11 +33,12 @@ Fija el carrusel en tu perfil mientras dure la preventa y deja el link `cslfitpr
 
 > **Drop 01. Solo en preventa.**
 >
-> Tres modelos de poleras CSL.FIT, tirada limitada a lo que se reserve:
+> Cuatro modelos de poleras CSL-FIT, tirada limitada a lo que se reserve:
 >
-> ▪️ Skull & Bones: frente + espalda, Est. 2012
-> ▪️ Classic Lime: el logo de siempre en los colores de la marca
-> ▪️ Se gana desde el inicio: logo al pecho, la frase de la casa en la espalda
+> ▪️ Skull & Bones: frente + espalda, Est. 2012, negro acid wash
+> ▪️ Classic Lime: CSL-FIT con las franjas de la marca, CSL Program en la espalda
+> ▪️ Se gana desde el inicio: verde oliva, la frase de la casa en la espalda
+> ▪️ Train Like a Champion: azul marino, sello CSL Program al pecho y en la espalda
 >
 > $24.990 c/u · Tallas S a XXL
 >
@@ -45,7 +46,7 @@ Fija el carrusel en tu perfil mientras dure la preventa y deja el link `cslfitpr
 >
 > Guarda este post para no perderlo 📌
 >
-> ¿Cuál te llevas: A, B o C? 👇
+> ¿Cuál te llevas: A, B, C o D? 👇
 >
 > #CSLFIT #CrossFit #Weightlifting #HYROX #Halterofilia #CrossFitChile #Merch
 
@@ -54,7 +55,7 @@ Fija el carrusel en tu perfil mientras dure la preventa y deja el link `cslfitpr
 ## Textos para stories (si quieres agregar texto encima)
 
 - **Teaser:** "Algo viene. Activa el recordatorio."
-- **Encuesta:** "Tú eliges: ¿cuál te llevas?" (quiz con A Skull & Bones · B Classic Lime · C Se gana desde el inicio)
+- **Encuesta:** "Tú eliges: ¿cuál te llevas?" (quiz con A Skull & Bones · B Classic Lime · C Se gana desde el inicio · D Train Like a Champion)
 - **Preventa abierta:** "Abrió la preventa del Drop 01. Se produce solo lo reservado. Link aquí ⬇️"
 - **Detalle Skull:** "Frente + espalda. Est. 2012."
 - **Últimos cupos:** "Últimos días para reservar. Después de la fecha de cierre no se produce más."
@@ -63,9 +64,9 @@ Fija el carrusel en tu perfil mientras dure la preventa y deja el link `cslfitpr
 
 ## Mensaje para alumnos (WhatsApp, lista de difusión)
 
-> Hola! Abrí la preventa del **Drop 01** de poleras CSL.FIT 🔥
+> Hola! Abrí la preventa del **Drop 01** de poleras CSL-FIT 🔥
 >
-> Son 3 modelos (Skull & Bones, Classic Lime y Se gana desde el inicio), a $24.990 c/u, tallas S a XXL.
+> Son 4 modelos (Skull & Bones, Classic Lime, Se gana desde el inicio y Train Like a Champion), a $24.990 c/u, tallas S a XXL.
 >
 > Se produce solo lo que se reserva, así que si quieres una, resérvala acá: cslfitprogram.com/#merch
 >
