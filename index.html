@@ -1175,7 +1175,7 @@
 
     .merch-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 1.5rem;
     }
 
@@ -1364,6 +1364,53 @@
       filter: brightness(0.9);
     }
 
+    .merch-sizes {
+      margin-top: 2rem;
+      max-width: 720px;
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .merch-sizes summary {
+      cursor: pointer;
+      padding: 1rem 1.2rem;
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text);
+      list-style: none;
+    }
+
+    .merch-sizes summary::-webkit-details-marker { display: none; }
+    .merch-sizes summary::after { content: '+'; float: right; color: var(--accent); }
+    .merch-sizes[open] summary::after { content: '−'; }
+
+    .merch-sizes-body {
+      padding: 0 1.2rem 1.2rem;
+      color: #DDDDDD;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .merch-sizes table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.4rem 0 0.9rem;
+      font-family: var(--font-condensed);
+      font-size: 1rem;
+    }
+
+    .merch-sizes th, .merch-sizes td {
+      padding: 0.5rem 0.4rem;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .merch-sizes th:first-child, .merch-sizes td:first-child { text-align: left; color: var(--muted); }
+    .merch-sizes thead th { color: var(--accent); letter-spacing: 0.1em; }
+    .merch-sizes small { color: var(--muted); }
+
     .merch-soon {
       margin-top: 4rem;
       padding-top: 2.5rem;
@@ -1372,7 +1419,7 @@
 
     .merch-soon-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 1.2rem;
     }
 
@@ -2284,18 +2331,18 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
 <!-- MERCH -->
 <section id="merch">
   <p class="section-label">Merch oficial · Drop 01</p>
-  <h2 class="section-title">Poleras<br><em>CSL.FIT</em></h2>
+  <h2 class="section-title">Poleras<br><em>CSL-FIT</em></h2>
   <div class="merch-presale">
     <span class="merch-presale-dot"></span>
     <p><strong>Preventa abierta · cupos limitados.</strong> Se produce solo lo que se reserva. Elige modelo y talla, y te confirmo pago y entrega por WhatsApp.</p>
   </div>
   <div class="merch-grid">
     <article class="merch-card" data-modelo="Skull &amp; Bones">
-      <div class="merch-img"><img src="assets/images/merch-skull.webp" loading="lazy" alt="Polera gris oscuro Skull &amp; Bones: frente CSL-FIT Strength for Life y espalda con calavera, huesos cruzados y Est. 2012" /><span class="merch-tag">Preventa</span></div>
+      <div class="merch-img"><img src="assets/images/merch-skull.webp" loading="lazy" alt="Polera negra acid wash Skull &amp; Bones: frente CSL-FIT Strength for Life y espalda con calavera, huesos cruzados y Est. 2012" /><span class="merch-tag">Preventa</span></div>
       <div class="merch-body">
         <h3 class="merch-name">Skull &amp; Bones</h3>
         <p class="merch-desc">Frente CSL-FIT Strength for Life. Espalda con calavera y huesos cruzados, Est. 2012.</p>
-        <div class="merch-colors"><span class="merch-swatch" style="background:#38373a"></span><span>Gris oscuro · Frente + espalda</span></div>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#262628"></span><span>Negro acid wash · Frente + espalda</span></div>
         <div class="merch-buy">
           <span class="merch-price">$24.990</span>
           <label class="merch-size">Talla
@@ -2306,11 +2353,11 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </div>
     </article>
     <article class="merch-card" data-modelo="Classic Lime">
-      <div class="merch-img"><img src="assets/images/merch-classic-lime.webp" loading="lazy" alt="Polera negra Classic Lime con el logo CSL.FIT y franjas blanca, lima y gris" /><span class="merch-tag">Preventa</span></div>
+      <div class="merch-img"><img src="assets/images/merch-classic-lime.webp" loading="lazy" alt="Polera negra Classic Lime: CSL-FIT con franjas blanca y lima al frente, CSL Program en la espalda" /><span class="merch-tag">Preventa</span></div>
       <div class="merch-body">
         <h3 class="merch-name">Classic Lime</h3>
-        <p class="merch-desc">El logo clásico con las franjas en los colores de la marca.</p>
-        <div class="merch-colors"><span class="merch-swatch" style="background:#2a292c"></span><span>Negro deslavado · Frente</span></div>
+        <p class="merch-desc">CSL-FIT con las franjas de la marca al frente. CSL Program en la espalda, bajo el cuello.</p>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#18181a"></span><span>Negro · Frente + espalda</span></div>
         <div class="merch-buy">
           <span class="merch-price">$24.990</span>
           <label class="merch-size">Talla
@@ -2321,11 +2368,11 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </div>
     </article>
     <article class="merch-card" data-modelo="Se gana desde el inicio">
-      <div class="merch-img"><img src="assets/images/merch-inicio.webp" loading="lazy" alt="Polera gris Se gana desde el inicio: logo CSL.FIT al pecho y la frase en la espalda con una barra olímpica" /><span class="merch-tag">Preventa</span></div>
+      <div class="merch-img"><img src="assets/images/merch-inicio.webp" loading="lazy" alt="Polera verde oliva Se gana desde el inicio: CSL-FIT al pecho y la frase en la espalda con una barra olímpica y CSL Program" /><span class="merch-tag">Preventa</span></div>
       <div class="merch-body">
         <h3 class="merch-name">Se gana desde el inicio</h3>
-        <p class="merch-desc">Logo al pecho. En la espalda, la frase de la casa con una barra olímpica.</p>
-        <div class="merch-colors"><span class="merch-swatch" style="background:#56555a"></span><span>Gris deslavado · Pecho + espalda</span></div>
+        <p class="merch-desc">CSL-FIT al pecho. En la espalda, la frase de la casa con una barra olímpica y CSL Program.</p>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#55573f"></span><span>Verde oliva · Pecho + espalda</span></div>
         <div class="merch-buy">
           <span class="merch-price">$24.990</span>
           <label class="merch-size">Talla
@@ -2335,11 +2382,39 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
         <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20reservar%20la%20polera%20CSL.FIT%20Se%20gana%20desde%20el%20inicio%20en%20talla%20M%20%28preventa%20Drop%2001%29." data-programa="Preventa Se gana desde el inicio" class="merch-reserve" target="_blank" rel="noopener">Reservar por WhatsApp →</a>
       </div>
     </article>
+    <article class="merch-card" data-modelo="Train Like a Champion">
+      <div class="merch-img"><img src="assets/images/merch-champion.webp" loading="lazy" alt="Polera azul marino Train Like a Champion: sello CSL Program al pecho y en grande en la espalda" /><span class="merch-tag">Preventa</span></div>
+      <div class="merch-body">
+        <h3 class="merch-name">Train Like a Champion</h3>
+        <p class="merch-desc">El sello CSL Program al pecho y en grande en la espalda.</p>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#1e2639"></span><span>Azul marino · Pecho + espalda</span></div>
+        <div class="merch-buy">
+          <span class="merch-price">$24.990</span>
+          <label class="merch-size">Talla
+            <select aria-label="Talla Train Like a Champion"><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+          </label>
+        </div>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20reservar%20la%20polera%20CSL-FIT%20Train%20Like%20a%20Champion%20en%20talla%20M%20%28preventa%20Drop%2001%29." data-programa="Preventa Train Like a Champion" class="merch-reserve" target="_blank" rel="noopener">Reservar por WhatsApp →</a>
+      </div>
+    </article>
   </div>
+  <details class="merch-sizes">
+    <summary>Guía de tallas</summary>
+    <div class="merch-sizes-body">
+      <table>
+        <thead><tr><th>cm</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>XXL</th></tr></thead>
+        <tbody>
+          <tr><td>Ancho de pecho</td><td>49</td><td>52</td><td>55</td><td>58</td><td>61</td></tr>
+          <tr><td>Largo</td><td>70</td><td>72</td><td>74</td><td>76</td><td>78</td></tr>
+        </tbody>
+      </table>
+      <p>Corte regular. Mide una polera tuya que te quede bien, estirada sobre una mesa: el ancho de axila a axila y el largo desde el hombro, junto al cuello, hasta la basta. Si quedas entre dos tallas, elige la mayor.</p>
+      <p><small>Medidas aproximadas de referencia. Se confirman con la polera definitiva antes de producir.</small></p>
+    </div>
+  </details>
   <div class="merch-soon">
     <p class="merch-archive-title">Próximos drops</p>
     <div class="merch-soon-grid">
-      <figure><img src="assets/images/merch-prox-champion.webp" loading="lazy" alt="Polera Train Like a Champion, próximo drop" /><figcaption>Train Like a Champion</figcaption></figure>
       <figure><img src="assets/images/merch-prox-stacked.webp" loading="lazy" alt="Polera Stacked Weightlifting, próximo drop" /><figcaption>Stacked Weightlifting</figcaption></figure>
       <figure><img src="assets/images/merch-prox-athlete.webp" loading="lazy" alt="Polera Athlete, próximo drop" /><figcaption>Athlete</figcaption></figure>
       <figure><img src="assets/images/merch-prox-guard.webp" loading="lazy" alt="Polera Guard Your Life, próximo drop" /><figcaption>Guard Your Life</figcaption></figure>
@@ -2526,7 +2601,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
     if (!sel || !link) return;
     const modelo = card.dataset.modelo;
     const update = () => {
-      const msg = `Hola Luis, quiero reservar la polera CSL.FIT ${modelo} en talla ${sel.value} (preventa Drop 01).`;
+      const msg = `Hola Luis, quiero reservar la polera CSL-FIT ${modelo} en talla ${sel.value} (preventa Drop 01).`;
       link.href = 'https://wa.me/56977095712?text=' + encodeURIComponent(msg);
     };
     sel.addEventListener('change', update);
