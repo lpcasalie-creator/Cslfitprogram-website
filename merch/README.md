@@ -9,7 +9,10 @@ SVG vectoriales con el texto ya convertido a trazos (no requieren fuentes instal
 | `02-stacked_frente.svg` | Frente completo (~7 cm bajo el cuello) | 26 cm | Blanco, lima, negro (texto del bloque) |
 | `03-inicio_pecho.svg` | Pecho izquierdo | 10 cm | Blanco, lima, gris |
 | `03-inicio_espalda.svg` | Espalda (~8 cm bajo el cuello) | 28 cm | Blanco, lima, gris |
+| `04-champion-2027_espalda.svg` | Espalda (~8 cm bajo el cuello) | 28 cm | Blanco, burdeo `#4A1F22` |
+| `04-champion-2027-lime_espalda.svg` | Espalda, variante de marca | 28 cm | Blanco, lima, gris `#3A3A3A` |
 
-- Tipografías: Barlow Condensed (Black Italic, Bold, SemiBold) y Bebas Neue, ambas OFL.
+- Tipografías: Barlow Condensed (Black Italic, Bold, SemiBold), Bebas Neue y Archivo Black, todas OFL.
+- El sello Champion es una reedición vectorial del diseño 2025, con el año actualizado a 2027.
 - Sobre polera oscura pedir base blanca bajo el lima para que no pierda saturación.
 - `mockups.png`: vista previa de los cuatro modelos.
