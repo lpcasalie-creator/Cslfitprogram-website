@@ -1161,6 +1161,128 @@
       .logo-main-item img { width: 110px; height: 110px; }
     }
 
+    /* ── MERCH ── */
+    #merch {
+      border-top: 1px solid var(--border);
+    }
+
+    .merch-intro {
+      max-width: 620px;
+      color: #CCCCCC;
+      line-height: 1.8;
+      margin: -1.5rem 0 3rem;
+    }
+
+    .merch-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    .merch-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .merch-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+    }
+
+    .merch-img {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      background: #111;
+    }
+
+    .merch-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .merch-tag {
+      position: absolute;
+      top: 0.8rem;
+      left: 0.8rem;
+      background: var(--accent);
+      color: var(--black);
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.6rem;
+    }
+
+    .merch-tag.alt {
+      background: var(--text);
+    }
+
+    .merch-body {
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      flex: 1;
+    }
+
+    .merch-name {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      line-height: 1;
+      color: var(--text);
+    }
+
+    .merch-desc {
+      font-size: 0.85rem;
+      color: #AAAAAA;
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .merch-colors {
+      display: flex;
+      gap: 0.4rem;
+      align-items: center;
+      font-family: var(--font-condensed);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .merch-swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1px solid #555;
+    }
+
+    .merch-cta {
+      margin-top: 0.4rem;
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    @media (max-width: 1100px) {
+      .merch-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      .merch-grid { grid-template-columns: 1fr; }
+    }
+
     /* ── CERTIFICATIONS ── */
     #certifications {
       border-top: 1px solid var(--border);
@@ -1559,6 +1681,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
     <li><a href="#how">Cómo funciona</a></li>
     <li><a href="#about">Sobre mí</a></li>
     <li><a href="#guia">Guía gratis</a></li>
+    <li><a href="#merch">Merch</a></li>
     <li><a href="#contact">Contacto</a></li>
   </ul>
 </nav>
@@ -1979,6 +2102,51 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       <div class="gallery-item"><img src="assets/images/gallery-02.webp" loading="lazy" alt="" aria-hidden="true" /></div>
       <div class="gallery-item"><img src="assets/images/gallery-18.webp" loading="lazy" alt="" aria-hidden="true" /></div>
     </div>
+  </div>
+</section>
+
+<!-- MERCH -->
+<section id="merch">
+  <p class="section-label">Merch oficial</p>
+  <h2 class="section-title">Poleras<br><em>CSL.FIT</em></h2>
+  <p class="merch-intro">Entrena con la marca. Poleras de algodón deslavado. Escríbeme por WhatsApp con el modelo y tu talla para confirmar disponibilidad.</p>
+  <div class="merch-grid">
+    <article class="merch-card">
+      <div class="merch-img"><img src="assets/images/merch-classic-original.webp" loading="lazy" alt="Poleras CSL.FIT Program en color burdeo y gris deslavado" /><span class="merch-tag alt">Edición actual</span></div>
+      <div class="merch-body">
+        <h3 class="merch-name">Classic</h3>
+        <p class="merch-desc">El logo de siempre: CSL.FIT Program con las tres franjas. Algodón deslavado.</p>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#7e353b"></span><span class="merch-swatch" style="background:#3a393d"></span><span>Burdeo / Gris</span></div>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20la%20polera%20CSL.FIT%20Classic.%20%C2%BFQu%C3%A9%20tallas%20tienes%20disponibles%3F" data-programa="Merch Classic" class="merch-cta" target="_blank">Pedir por WhatsApp →</a>
+      </div>
+    </article>
+    <article class="merch-card">
+      <div class="merch-img"><img src="assets/images/merch-classic-lime.webp" loading="lazy" alt="Mockup de polera negra con logo CSL.FIT y franjas en verde lima" /><span class="merch-tag">Nuevo</span></div>
+      <div class="merch-body">
+        <h3 class="merch-name">Classic Lime</h3>
+        <p class="merch-desc">El logo clásico con las franjas en los colores de la marca: blanco, lima y gris.</p>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#2a292c"></span><span>Negro deslavado</span></div>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20la%20polera%20CSL.FIT%20Classic%20Lime.%20%C2%BFQu%C3%A9%20tallas%20tienes%20disponibles%3F" data-programa="Merch Classic Lime" class="merch-cta" target="_blank">Pedir por WhatsApp →</a>
+      </div>
+    </article>
+    <article class="merch-card">
+      <div class="merch-img"><img src="assets/images/merch-stacked.webp" loading="lazy" alt="Mockup de polera negra con texto CSL-FIT-PROGRAM apilado y bloque Weightlifting en verde lima" /><span class="merch-tag">Nuevo</span></div>
+      <div class="merch-body">
+        <h3 class="merch-name">Stacked Weightlifting</h3>
+        <p class="merch-desc">Tipografía apilada a todo el frente, sello CSL y bloque Weightlifting en lima.</p>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#2a292c"></span><span>Negro deslavado</span></div>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20la%20polera%20CSL.FIT%20Stacked%20Weightlifting.%20%C2%BFQu%C3%A9%20tallas%20tienes%20disponibles%3F" data-programa="Merch Stacked Weightlifting" class="merch-cta" target="_blank">Pedir por WhatsApp →</a>
+      </div>
+    </article>
+    <article class="merch-card">
+      <div class="merch-img"><img src="assets/images/merch-inicio.webp" loading="lazy" alt="Mockup de polera gris: logo CSL.FIT al pecho y la frase Se gana desde el inicio en la espalda" /><span class="merch-tag">Nuevo</span></div>
+      <div class="merch-body">
+        <h3 class="merch-name">Se gana desde el inicio</h3>
+        <p class="merch-desc">Logo al pecho. En la espalda, la frase de la casa y una barra olímpica.</p>
+        <div class="merch-colors"><span class="merch-swatch" style="background:#56555a"></span><span>Gris deslavado</span></div>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis%2C%20quiero%20la%20polera%20CSL.FIT%20Se%20gana%20desde%20el%20inicio.%20%C2%BFQu%C3%A9%20tallas%20tienes%20disponibles%3F" data-programa="Merch Se gana desde el inicio" class="merch-cta" target="_blank">Pedir por WhatsApp →</a>
+      </div>
+    </article>
   </div>
 </section>
 

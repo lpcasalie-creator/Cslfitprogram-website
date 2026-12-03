@@ -1,0 +1,15 @@
+# Poleras CSL.FIT — archivos de producción
+
+SVG vectoriales con el texto ya convertido a trazos (no requieren fuentes instaladas). Listos para serigrafía/DTF.
+
+| Archivo | Ubicación | Ancho sugerido | Tintas |
+|---|---|---|---|
+| `01-classic-lime_frente.svg` | Frente, centrado bajo el cuello (~9 cm) | 28 cm | Blanco, lima `#CCFF00`, gris `#9A9A9A` |
+| `01-classic-original_frente.svg` | Frente (versión actual, vectorizada) | 28 cm | Blanco, celeste `#3BA7E3`, rojo `#D2463C` |
+| `02-stacked_frente.svg` | Frente completo (~7 cm bajo el cuello) | 26 cm | Blanco, lima, negro (texto del bloque) |
+| `03-inicio_pecho.svg` | Pecho izquierdo | 10 cm | Blanco, lima, gris |
+| `03-inicio_espalda.svg` | Espalda (~8 cm bajo el cuello) | 28 cm | Blanco, lima, gris |
+
+- Tipografías: Barlow Condensed (Black Italic, Bold, SemiBold) y Bebas Neue, ambas OFL.
+- Sobre polera oscura pedir base blanca bajo el lima para que no pierda saturación.
+- `mockups.png`: vista previa de los cuatro modelos.
