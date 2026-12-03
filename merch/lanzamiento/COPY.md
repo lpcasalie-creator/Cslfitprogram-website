@@ -2,7 +2,7 @@
 
 Piezas:
 - `post/`: carrusel de 5 láminas, 1080×1350 (formato 4:5 del feed). Súbelas en orden.
-- `stories/`: 5 stories, 1080×1920.
+- `stories/`: 6 stories, 1080×1920 (la 06 es la guía de tallas: déjala en destacadas).
 
 Cuando tengas las fotos reales del box, reemplaza las láminas 2, 3 y 4 del carrusel por fotos de atletas entrenando con cada polera, o súmalas al final.
 
@@ -19,6 +19,7 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 | −1 | Story con la muestra física en mano (foto tuya) | Texto: "Llegó la muestra 👀 Mañana abre la preventa" |
 | 0 | **Post carrusel** + story `03-preventa-abierta` | Story: sticker **link** a `cslfitprogram.com/#merch`. Comparte el post en stories |
 | 0 | Mensaje a alumnos por WhatsApp (abajo) | — |
+| 1 | Story `06-guia-tallas` | Sticker link. Súbela también a una historia destacada "Merch" |
 | 1 a 5 | Una story diaria con foto de atleta usando la polera + `04-detalle-skull` un día | Sticker link en cada una |
 | Cierre −2 | Story `05-ultimos-cupos` | Sticker **link** + cuenta regresiva al cierre |
 | Cierre | Story "Cerró la preventa. Gracias 🙌" | — |

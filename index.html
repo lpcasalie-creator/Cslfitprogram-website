@@ -1364,6 +1364,53 @@
       filter: brightness(0.9);
     }
 
+    .merch-sizes {
+      margin-top: 2rem;
+      max-width: 720px;
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .merch-sizes summary {
+      cursor: pointer;
+      padding: 1rem 1.2rem;
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text);
+      list-style: none;
+    }
+
+    .merch-sizes summary::-webkit-details-marker { display: none; }
+    .merch-sizes summary::after { content: '+'; float: right; color: var(--accent); }
+    .merch-sizes[open] summary::after { content: '−'; }
+
+    .merch-sizes-body {
+      padding: 0 1.2rem 1.2rem;
+      color: #DDDDDD;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .merch-sizes table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.4rem 0 0.9rem;
+      font-family: var(--font-condensed);
+      font-size: 1rem;
+    }
+
+    .merch-sizes th, .merch-sizes td {
+      padding: 0.5rem 0.4rem;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .merch-sizes th:first-child, .merch-sizes td:first-child { text-align: left; color: var(--muted); }
+    .merch-sizes thead th { color: var(--accent); letter-spacing: 0.1em; }
+    .merch-sizes small { color: var(--muted); }
+
     .merch-soon {
       margin-top: 4rem;
       padding-top: 2.5rem;
@@ -2336,6 +2383,20 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </div>
     </article>
   </div>
+  <details class="merch-sizes">
+    <summary>Guía de tallas</summary>
+    <div class="merch-sizes-body">
+      <table>
+        <thead><tr><th>cm</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>XXL</th></tr></thead>
+        <tbody>
+          <tr><td>Ancho de pecho</td><td>49</td><td>52</td><td>55</td><td>58</td><td>61</td></tr>
+          <tr><td>Largo</td><td>70</td><td>72</td><td>74</td><td>76</td><td>78</td></tr>
+        </tbody>
+      </table>
+      <p>Corte regular. Mide una polera tuya que te quede bien, estirada sobre una mesa: el ancho de axila a axila y el largo desde el hombro, junto al cuello, hasta la basta. Si quedas entre dos tallas, elige la mayor.</p>
+      <p><small>Medidas aproximadas de referencia. Se confirman con la polera definitiva antes de producir.</small></p>
+    </div>
+  </details>
   <div class="merch-soon">
     <p class="merch-archive-title">Próximos drops</p>
     <div class="merch-soon-grid">
