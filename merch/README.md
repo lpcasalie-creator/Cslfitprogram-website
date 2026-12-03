@@ -4,7 +4,7 @@
 
 | Archivo | Modelo | Lado |
 |---|---|---|
-| `10-skull_frente.svg` / `.png` | Skull & Bones | Frente (arte original: CSL-FIT en arco + Strength / For Life) |
+| `10-skull_frente.svg` / `.png` | Skull & Bones | Frente (CSL-FIT recto con las letras originales + Strength for Life) |
 | `06-skull_espalda.svg` / `.png` | Skull & Bones | Espalda (arte original) |
 | `11-classic_frente.svg` / `11-classic_espalda.svg` | Classic Lime | Frente / espalda |
 | `12-inicio_pecho.svg` / `12-inicio_espalda.svg` | Se gana desde el inicio | Pecho / espalda |
@@ -23,5 +23,6 @@ Tipografía: Barlow / Barlow Condensed (SIL Open Font License).
 ## Otras carpetas
 
 - `produccion/`: kit para el taller (ver `produccion/LEEME.md`).
+- `mockups/`: fotos de producto de las 4 poleras del Drop 01 (fuente de las imágenes de la web, lookbook y posts).
 - `lookbook/` y `lookbook.jpg`: vistas de producto.
 - `lanzamiento/`: carrusel, stories y textos del Drop 01.
