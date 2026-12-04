@@ -8,6 +8,9 @@
 | Polera, precio regular (después del cierre) | $26.990 |
 | Pack 2 poleras (modelos a elección) | **$44.990** (ahorras $8.990 frente al precio regular) |
 | Polera de regalo | Al contratar 3 meses de cualquier plan mensual: 1:1 Personal Training, Weightlifting Focus o CSL-Fit Program |
+| Sticker CSL | De regalo con cada polera |
+
+**Entrega:** retiro sin costo en el box, o envío a todo Chile por courier, por pagar.
 
 **Link para todo:** `cslfitprogram.com/poleras`. Ponlo en la bio, en los stickers de link y en WhatsApp. Al compartirlo muestra la imagen de las poleras y lleva directo a la sección. Las visitas quedan registradas en Google Analytics con la campaña `drop01`.
 
@@ -66,7 +69,7 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 > ▪️ Se gana desde el inicio: verde oliva, la frase de la casa en la espalda
 > ▪️ Train Like a Champion: azul marino, sello CSL Program al pecho y en la espalda
 >
-> $22.990 en preventa (después $26.990) · Pack 2 poleras $44.990 · Tallas S a XXL
+> $22.990 en preventa (después $26.990) · Pack 2 poleras $44.990 · Tallas S a XXL · Retiro en el box o envío a todo Chile
 >
 > Y si contratas 3 meses de cualquier plan, la polera va de regalo.
 >
@@ -111,6 +114,7 @@ Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lis
 > ▪️ Polera $22.990 (después $26.990)
 > ▪️ Pack 2 poleras $44.990
 > ▪️ Tallas S a XXL
+> ▪️ Retiro en el box o envío a todo Chile
 >
 > Respóndeme con modelo y talla, o resérvala aquí: cslfitprogram.com/poleras
 
@@ -121,10 +125,10 @@ Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lis
 > Para confirmar la reserva, transfiere **[$22.990 / $44.990 el pack]** a:
 > **[COMPLETAR: nombre, RUT, banco, tipo y número de cuenta, correo]**
 >
-> Mándame el comprobante por acá. La entrega es en **[COMPLETAR: lugar]** a partir del **[COMPLETAR: fecha estimada]**. Te aviso apenas estén listas.
+> Mándame el comprobante por acá. Las poleras estarán listas a partir del **[COMPLETAR: fecha estimada]** y van con un sticker CSL de regalo. ¿La retiras en el box (sin costo) o te la envío por courier, por pagar? Si es envío, mándame nombre, RUT, dirección, comuna y teléfono.
 
 **Polera de regalo** (cuando alguien contrata 3 meses de plan):
 
 > Como contrataste 3 meses, tienes una polera CSL-FIT de regalo 🎁 ¿Qué modelo y talla quieres? Las ves aquí: cslfitprogram.com/poleras
 
-Lleva el registro en una planilla: nombre, modelo, talla, origen (lista de espera, público, pack, regalo), pagado sí/no, entregado sí/no.
+Lleva el registro en una planilla: nombre, modelo, talla, origen (lista de espera, público, pack, regalo), retiro o envío, pagado sí/no, entregado sí/no.

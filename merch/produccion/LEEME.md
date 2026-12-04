@@ -10,6 +10,17 @@ Manda el ZIP `CSL-FIT_Drop01_Produccion.zip`, que contiene:
 
 `00_Ficha-tecnica_todos-los-modelos.pdf` y las carpetas 5 a 7 son para los próximos drops.
 
+## Extras (`8_Extras/`)
+
+Estos archivos **no van al taller de poleras**:
+
+- **Sticker CSL (Drop 01, de regalo con cada polera):** `STICKER_isotipo-CSL_6cm.pdf` va a una imprenta de stickers. Tiene 6 cm de diámetro, 2 mm de sangrado y la línea de corte en magenta (capa `CORTE`, no se imprime). El PNG de 600 dpi es para vista previa o impresión digital.
+- **Jockey trucker (próximo drop):** `JOCKEY_ficha-tecnica.pdf` y `JOCKEY_parche-frontal_7x4.5cm.pdf` se mandan a un proveedor de jockeys con parche. El logo del parche no lleva desgaste, para que se pueda tejer o hacer en PVC.
+
+**Mensaje para la imprenta de stickers:**
+
+> Hola, quiero cotizar stickers troquelados circulares de 6 cm, en vinilo adhesivo blanco con laminado mate (resistente al agua). Te adjunto el PDF con la línea de corte. Necesito precio para 50, 100 y 200 unidades, y el plazo de entrega. Gracias.
+
 ## Cómo se leen los archivos
 
 Cada nombre parte con el lado de la polera:
