@@ -15,7 +15,10 @@ Manda el ZIP `CSL-FIT_Drop01_Produccion.zip`, que contiene:
 Estos archivos **no van al taller de poleras**:
 
 - **Sticker CSL (Drop 01, de regalo con cada polera):** `STICKER_isotipo-CSL_6cm.pdf` va a una imprenta de stickers. Tiene 6 cm de diámetro, 2 mm de sangrado y la línea de corte en magenta (capa `CORTE`, no se imprime). El PNG de 600 dpi es para vista previa o impresión digital.
-- **Jockey trucker (próximo drop):** `JOCKEY_ficha-tecnica.pdf` y `JOCKEY_parche-frontal_7x4.5cm.pdf` se mandan a un proveedor de jockeys con parche. El logo del parche no lleva desgaste, para que se pueda tejer o hacer en PVC.
+- **Jockeys trucker (próximo drop):** `JOCKEYS_ficha-tecnica.pdf` resume los 3 modelos con su mockup de referencia. Cada uno tiene su archivo en PDF tamaño real, SVG y PNG 600 dpi:
+  - `JOCKEY-1_parche-redondo-CSL_6.5cm`: parche tejido redondo (la línea magenta es el corte, no se imprime).
+  - `JOCKEY-2_bordado-CSL-FIT_10cm`: bordado directo, hilos blanco y lima.
+  - `JOCKEY-3_bordado-Skull-and-Bones_6.5cm`: versión limpia para bordado, 2 hilos (hueso y negro, en capas separadas). No lleva desgaste: el bordado no lo puede reproducir.
 
 **Mensaje para la imprenta de stickers:**
 
@@ -77,3 +80,16 @@ Los archivos están recortados justo al borde de la tinta: el ancho indicado es 
 - Confirma que el lima se vea ácido/fluorescente y no verde oliva (por eso lleva base blanca).
 - Skull & Bones: el frente y la espalda están vectorizados desde el arte original, con su textura de desgaste. Pide al taller que no la limpie ni la rellene.
 - Para tiradas chicas (menos de ~30 por modelo), el DTF suele salir más barato que serigrafía de 3–4 tintas. Pide ambos precios.
+
+
+**Mensaje para el proveedor de jockeys:**
+
+> Hola, quiero cotizar jockeys trucker personalizados para mi marca. Te adjunto la ficha técnica y los archivos de los 3 modelos (2 con bordado directo y 1 con parche tejido redondo).
+>
+> - Trucker 5 paneles, malla negra, snapback. Frente gris carbón (modelos 1 y 3) y negro (modelo 2).
+> - Necesito precio por unidad, con jockey incluido, para 24, 48 y 96 unidades por modelo, y el costo de ponchado (digitalización del bordado), si lo cobras aparte.
+> - El hilo lima tiene que ser fluorescente y lo más parecido posible a #CCFF00.
+> - Antes de producir quiero una muestra física de cada modelo.
+> - ¿Cuál es el plazo de entrega?
+>
+> Gracias.
