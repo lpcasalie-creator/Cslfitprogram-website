@@ -24,6 +24,14 @@ Estos archivos **no van al taller de poleras**:
   - `JOCKEY-2_bordado-CSL-FIT_10cm`: bordado directo, hilos blanco y lima.
   - `JOCKEY-3_bordado-Skull-and-Bones_6.5cm`: versión limpia para bordado, 2 hilos (hueso y negro, en capas separadas). No lleva desgaste: el bordado no lo puede reproducir.
 
+- **Tarjeta para la bolsa (va con cada polera):** `TARJETA-BOLSA_10x15cm.pdf`, 2 páginas (frente y dorso), 10 × 15 cm con 3 mm de sangrado por lado. El frente da las gracias; el dorso pide etiquetar a @luis_casali con #CSLFIT, trae los cuidados de la polera y un QR a los programas (las visitas quedan registradas en Google Analytics como `tarjeta / qr`). Los PNG de 300 dpi son para vista previa.
+
+**Mensaje para la imprenta (tarjetas):**
+
+> Hola, quiero cotizar tarjetas de 10 × 15 cm impresas por ambos lados, a todo color, en papel couché opaco de 300 g (o similar). Te adjunto el PDF con 3 mm de sangrado. Necesito precio para 50, 100 y 200 unidades y el plazo de entrega. Gracias.
+
+Si usas la misma imprenta, pide los stickers y las tarjetas juntos: te ahorras un envío.
+
 **Mensaje para la imprenta de stickers:**
 
 > Hola, quiero cotizar stickers troquelados circulares de 6 cm, en vinilo adhesivo blanco con laminado mate (resistente al agua). Te adjunto el PDF con la línea de corte. Necesito precio para 50, 100 y 200 unidades, y el plazo de entrega. Gracias.

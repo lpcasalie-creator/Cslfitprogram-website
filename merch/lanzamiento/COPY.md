@@ -21,6 +21,8 @@
 - `post-linea/`: carrusel "Merch CSL" de 4 láminas (portada, jockeys, parches, cómo sumarse a la lista). Para jockeys y parches.
 - `stories/08-jockeys-lista-de-espera` y `stories/09-parches-lista-de-espera`: lista de espera de jockeys y parches.
 
+- `destacadas/`: portadas para las historias destacadas: `merch`, `tallas`, `programas` y `clientes`. Al crear la destacada, toca "Editar portada" y elige la imagen; Instagram usa el círculo del centro. Sube a "Clientes" las fotos que te manden los compradores (la tarjeta de la bolsa les pide etiquetarte).
+
 Las imágenes de jockeys salen de tus mockups y las de parches son el diseño: no son fotos del producto. Cuando lleguen las muestras, reemplázalas por fotos reales.
 
 Cuando tengas fotos reales del box, reemplaza las láminas 2 a 5 por fotos de atletas entrenando con cada polera, o agrégalas al final.
