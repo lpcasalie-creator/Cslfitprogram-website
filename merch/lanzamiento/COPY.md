@@ -115,7 +115,7 @@ Elige 4 o 5 personas, una por modelo: competidores del box, alumnos que suben co
 >
 > Te regalo la **[modelo]**. A cambio, solo te pido que la semana de la preventa subas una story entrenando con ella y me etiquetes (@luis_casali). Y si me mandas una foto o un video corto entrenando, mejor aún: lo uso en mis redes, siempre mencionándote.
 >
-> ¿Te tinca? Dime tu talla y te la paso apenas llegue.
+> ¿Te animas? Dime tu talla y te la paso apenas llegue.
 
 **Cuando llega la polera:** entrégasela en el box, sácale una foto con ella puesta en ese momento y pídele que suba su story el día 1 de la preventa (no antes: así coincide con la apertura).
 
