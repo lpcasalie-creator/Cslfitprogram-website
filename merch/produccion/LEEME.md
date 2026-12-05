@@ -28,6 +28,22 @@ Estos archivos **no van al taller de poleras**:
 
 > Hola, quiero cotizar stickers troquelados circulares de 6 cm, en vinilo adhesivo blanco con laminado mate (resistente al agua). Te adjunto el PDF con la línea de corte. Necesito precio para 50, 100 y 200 unidades, y el plazo de entrega. Gracias.
 
+## Parches con velcro (`9_Parches/`)
+
+4 modelos: isotipo CSL (redondo 7 cm), CSL-FIT táctico (9 × 5 cm), Skull & Bones (escudo 7 × 8,5 cm) y Se gana desde el inicio (9 × 5 cm, verde oliva). `PARCHES_ficha-tecnica.pdf` los resume; cada uno tiene PDF tamaño real con la línea de corte en magenta, SVG y PNG 600 dpi.
+
+**Mensaje para el proveedor de parches:**
+
+> Hola, quiero cotizar parches personalizados con velcro para mi marca CSL-FIT. Te adjunto la ficha técnica y los archivos de 4 modelos (redondo 7 cm, dos rectangulares de 9 × 5 cm y un escudo de 7 × 8,5 cm).
+>
+> - Necesito precio en **PVC** y en **bordado**, con velcro macho atrás y velcro hembra incluido.
+> - Cantidades: 20, 50 y 100 unidades por modelo.
+> - ¿Tiene costo el molde o la digitalización? ¿Me mandas una prueba digital antes de producir?
+> - El lima tiene que ser fluorescente, lo más parecido posible a #CCFF00.
+> - ¿Cuál es el plazo de entrega y el costo de envío?
+>
+> Gracias.
+
 ## Cómo se leen los archivos
 
 Cada nombre parte con el lado de la polera:
