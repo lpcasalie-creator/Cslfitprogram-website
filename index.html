@@ -1443,6 +1443,10 @@
     @media (max-width: 1000px) { .merch-caps-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 640px) { .merch-caps-grid { grid-template-columns: 1fr; } }
 
+    .merch-patches-grid { grid-template-columns: repeat(4, 1fr); }
+    @media (max-width: 1000px) { .merch-patches-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .merch-patches-grid { grid-template-columns: 1fr 1fr; gap: 0.8rem; } .merch-patches-grid .merch-cap-body p { display: none; } .merch-patches-grid .merch-cap-body h3 { font-size: 1.15rem; } .merch-patches-grid .merch-cap-cta { font-size: 0.7rem; padding: 0.6rem 0.4rem; margin-top: auto; } }
+
     .merch-soon {
       margin-top: 4rem;
       padding-top: 2.5rem;
@@ -2497,6 +2501,44 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </article>
     </div>
   </div>
+  <div class="merch-soon merch-caps">
+    <p class="merch-archive-title">Parches con velcro · Próximamente</p>
+    <p class="merch-caps-intro">Cuatro parches para mochila, chaqueta o jockey con panel de velcro. Precio por confirmar: súmate a la lista y te aviso primero.</p>
+    <div class="merch-caps-grid merch-patches-grid">
+      <article class="merch-cap" data-parche="Isotipo CSL">
+        <img src="assets/images/merch-parche-isotipo.webp" loading="lazy" alt="Parche redondo con el isotipo CSL en negro, blanco y lima" />
+        <div class="merch-cap-body">
+          <h3>Isotipo CSL</h3>
+          <p>Redondo de 7 cm. El isotipo en negro, blanco y lima.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+      <article class="merch-cap" data-parche="CSL-FIT táctico">
+        <img src="assets/images/merch-parche-csl-fit.webp" loading="lazy" alt="Parche rectangular negro con CSL-FIT y franjas blanca y lima, borde lima" />
+        <div class="merch-cap-body">
+          <h3>CSL-FIT táctico</h3>
+          <p>Rectangular de 9 × 5 cm, con las franjas y borde lima.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+      <article class="merch-cap" data-parche="Skull &amp; Bones">
+        <img src="assets/images/merch-parche-skull.webp" loading="lazy" alt="Parche escudo gris carbón con calavera, huesos cruzados, CSL-FIT y Est. 2012 en tono hueso" />
+        <div class="merch-cap-body">
+          <h3>Skull &amp; Bones</h3>
+          <p>Escudo de 7 × 8,5 cm. Calavera y Est. 2012 en tono hueso.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+      <article class="merch-cap" data-parche="Se gana desde el inicio">
+        <img src="assets/images/merch-parche-inicio.webp" loading="lazy" alt="Parche rectangular verde oliva con la frase Se gana desde el inicio y una barra olímpica" />
+        <div class="merch-cap-body">
+          <h3>Se gana desde el inicio</h3>
+          <p>Rectangular de 9 × 5 cm en verde oliva, con la barra.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+    </div>
+  </div>
   <div class="merch-soon">
     <p class="merch-archive-title">Próximos drops</p>
     <div class="merch-soon-grid">
@@ -2738,6 +2780,15 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       link.addEventListener('click', () => {
         if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_jockey', item_name: 'Jockey ' + modelo });
         if (window.fbq) fbq('track', 'Lead', { content_name: 'Jockey ' + modelo, content_category: 'lista_espera_jockey' });
+      });
+    });
+
+    sec.querySelectorAll('.merch-cap[data-parche]').forEach(card => {
+      const link = card.querySelector('.merch-cap-cta'); const modelo = card.dataset.parche;
+      link.href = WA + encodeURIComponent(`Hola Luis, quiero estar en la lista de espera del parche ${modelo}. Avísame cuando salga.`);
+      link.addEventListener('click', () => {
+        if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_parche', item_name: 'Parche ' + modelo });
+        if (window.fbq) fbq('track', 'Lead', { content_name: 'Parche ' + modelo, content_category: 'lista_espera_parche' });
       });
     });
 

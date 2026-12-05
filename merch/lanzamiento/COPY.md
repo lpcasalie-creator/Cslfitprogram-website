@@ -105,9 +105,9 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 
 Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lista de difusión "Drop 01"**.
 
-**Cuando alguien pide un jockey** (te llega con el modelo):
+**Cuando alguien pide un jockey o un parche** (te llega con el modelo):
 
-> ¡Anotado! Quedaste en la lista de espera del jockey **[modelo]** 🧢 Te aviso apenas tenga precio y fecha.
+> ¡Anotado! Quedaste en la lista de espera del **[jockey o parche + modelo]** 🙌 Te aviso apenas tenga precio y fecha.
 
 **Día 0 · acceso anticipado** (a la lista de espera y a tus alumnos):
 
