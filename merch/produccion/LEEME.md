@@ -1,4 +1,4 @@
-# Kit de producción · Poleras CSL.FIT
+# Kit de producción · Poleras CSL-FIT
 
 ## Qué enviar al taller (Drop 01)
 
@@ -66,7 +66,7 @@ Los archivos están recortados justo al borde de la tinta: el ancho indicado es 
 
 ## Mensaje para pedir cotización
 
-> Hola, quiero cotizar poleras estampadas para mi marca CSL.FIT. Te adjunto la ficha técnica y los archivos (separaciones para serigrafía y PNG 300 dpi para DTF).
+> Hola, quiero cotizar poleras estampadas para mi marca CSL-FIT. Te adjunto la ficha técnica y los archivos (separaciones para serigrafía y PNG 300 dpi para DTF).
 >
 > - 4 modelos, tallas S a XXL. Partiría con 24 a 48 unidades por modelo.
 > - Poleras: algodón peinado 180–200 g, colores negro acid wash, negro, verde oliva y azul marino (o lo más cercano que tengas).
