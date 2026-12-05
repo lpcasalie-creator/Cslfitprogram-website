@@ -105,6 +105,10 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 
 Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lista de difusión "Drop 01"**.
 
+**Cuando alguien pide un jockey** (te llega con el modelo):
+
+> ¡Anotado! Quedaste en la lista de espera del jockey **[modelo]** 🧢 Te aviso apenas tenga precio y fecha.
+
 **Día 0 · acceso anticipado** (a la lista de espera y a tus alumnos):
 
 > Hola! Te escribo primero porque te sumaste a la lista del **Drop 01** 🔥
@@ -131,4 +135,4 @@ Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lis
 
 > Como contrataste 3 meses, tienes una polera CSL-FIT de regalo 🎁 ¿Qué modelo y talla quieres? Las ves aquí: cslfitprogram.com/poleras
 
-Lleva el registro en una planilla: nombre, modelo, talla, origen (lista de espera, público, pack, regalo), retiro o envío, pagado sí/no, entregado sí/no.
+Anota todo en `merch/produccion/CSL-FIT_Drop01_Control.xlsx`: una fila por polera o jockey (un pack son 2 filas). La pestaña Resumen te dice qué producir por modelo y talla, cuánto llevas cobrado y cuánto falta por cobrar.

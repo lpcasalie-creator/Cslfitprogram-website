@@ -1431,6 +1431,18 @@
     .merch-sizes thead th { color: var(--accent); letter-spacing: 0.1em; }
     .merch-sizes small { color: var(--muted); }
 
+    .merch-caps-intro { color: #BBBBBB; font-size: 0.95rem; line-height: 1.6; margin: -0.4rem 0 1.4rem; max-width: 720px; }
+    .merch-caps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .merch-cap { background: var(--dark); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .merch-cap img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .merch-cap-body { padding: 1.1rem 1.2rem 1.3rem; display: flex; flex-direction: column; gap: 0.5rem; flex: 1; }
+    .merch-cap-body h3 { font-family: var(--font-display); font-size: 1.6rem; letter-spacing: 0.02em; margin: 0; color: var(--text); }
+    .merch-cap-body p { color: #BBBBBB; font-size: 0.9rem; line-height: 1.55; margin: 0; flex: 1; }
+    .merch-cap-cta { margin-top: 0.4rem; padding: 0.7rem 1rem; text-align: center; border: 1px solid var(--accent); color: var(--accent); font-family: var(--font-condensed); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; transition: background 0.2s, color 0.2s; }
+    .merch-cap-cta:hover { background: var(--accent); color: var(--black); }
+    @media (max-width: 1000px) { .merch-caps-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .merch-caps-grid { grid-template-columns: 1fr; } }
+
     .merch-soon {
       margin-top: 4rem;
       padding-top: 2.5rem;
@@ -2455,6 +2467,36 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       <p><small>Medidas aproximadas de referencia. Se confirman con la polera definitiva antes de producir.</small></p>
     </div>
   </details>
+  <div class="merch-soon merch-caps">
+    <p class="merch-archive-title">Jockeys trucker · Próximamente</p>
+    <p class="merch-caps-intro">Tres modelos con bordado y parche, malla atrás y cierre snapback. Precio por confirmar: súmate a la lista y te aviso primero.</p>
+    <div class="merch-caps-grid">
+      <article class="merch-cap" data-cap="Parche CSL">
+        <img src="assets/images/merch-jockey-parche-csl.webp" loading="lazy" alt="Jockey trucker gris carbón con malla negra y parche redondo tejido con el isotipo CSL" />
+        <div class="merch-cap-body">
+          <h3>Parche CSL</h3>
+          <p>Parche tejido con el isotipo CSL. Frente gris carbón y malla negra.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+      <article class="merch-cap" data-cap="CSL-FIT">
+        <img src="assets/images/merch-jockey-csl-fit.webp" loading="lazy" alt="Jockey trucker negro con CSL-FIT y las franjas blanca y lima bordadas al frente" />
+        <div class="merch-cap-body">
+          <h3>CSL-FIT</h3>
+          <p>CSL-FIT con las franjas de la marca, bordado. Negro entero.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+      <article class="merch-cap" data-cap="Skull &amp; Bones">
+        <img src="assets/images/merch-jockey-skull.webp" loading="lazy" alt="Jockey trucker gris carbón con calavera, huesos cruzados, CSL-FIT y Est. 2012 bordados en tono hueso" />
+        <div class="merch-cap-body">
+          <h3>Skull &amp; Bones</h3>
+          <p>Calavera, CSL-FIT y Est. 2012 bordados en tono hueso. Frente gris carbón.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+    </div>
+  </div>
   <div class="merch-soon">
     <p class="merch-archive-title">Próximos drops</p>
     <div class="merch-soon-grid">
@@ -2688,6 +2730,15 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       sel.addEventListener('change', update);
       update();
       link.addEventListener('click', () => track(tipo, `${modelo} · ${sel.value}`, PRECIO));
+    });
+
+    sec.querySelectorAll('.merch-cap[data-cap]').forEach(card => {
+      const link = card.querySelector('.merch-cap-cta'); const modelo = card.dataset.cap;
+      link.href = WA + encodeURIComponent(`Hola Luis, quiero estar en la lista de espera del jockey ${modelo}. Avísame cuando salga.`);
+      link.addEventListener('click', () => {
+        if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_jockey', item_name: 'Jockey ' + modelo });
+        if (window.fbq) fbq('track', 'Lead', { content_name: 'Jockey ' + modelo, content_category: 'lista_espera_jockey' });
+      });
     });
 
     const pack = sec.querySelector('[data-merch-pack]');
