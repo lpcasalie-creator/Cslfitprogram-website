@@ -10,6 +10,10 @@ Manda el ZIP `CSL-FIT_Drop01_Produccion.zip`, que contiene:
 
 `00_Ficha-tecnica_todos-los-modelos.pdf` y las carpetas 5 a 7 son para los próximos drops.
 
+## Planilla de control
+
+`CSL-FIT_Drop01_Control.xlsx` es para ti, no para el taller: registro de lista de espera y reservas, resumen por modelo y talla, caja, y márgenes por producto. Cuando llegue la cotización, completa las celdas amarillas de la pestaña Márgenes y el pedido mínimo en Parámetros.
+
 ## Extras (`8_Extras/`)
 
 Estos archivos **no van al taller de poleras**:
