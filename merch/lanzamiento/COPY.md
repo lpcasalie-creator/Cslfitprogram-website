@@ -105,19 +105,21 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 
 ## Impulso de ventas
 
-### 1. Embajadores (antes del día 0)
+### 1. Embajadores (2, con la producción)
 
-Elige 4 o 5 personas, una por modelo: competidores del box, alumnos que suben contenido, coaches. Que se vean distintos entre sí (hombres y mujeres, distintas tallas y disciplinas). Anótalos en la planilla con Producto "Polera regalo plan" y en Notas "Embajador".
+Dos personas: una para **Skull & Bones** y otra para **Classic Lime**, los modelos con más potencial. Elige alumnos que suban contenido seguido y que se vean distintos entre sí (por ejemplo, un hombre y una mujer, o halterofilia y HYROX). Reciben su polera con la producción, de regalo. Anótalos en la planilla con Producto "Polera regalo plan" y en Notas "Embajador".
 
-**Mensaje de invitación:**
+Su contenido llega después de la preventa, así que sirve para la venta a precio regular, la entrega y el Drop 02. **Durante la preventa, el embajador eres tú:** usa la muestra en todas tus clases.
 
-> Hola [nombre]! Estoy por lanzar las poleras CSL-FIT y quiero que tú seas una de las primeras personas en usarla 🙌
+**Mensaje de invitación** (mándalo antes del día 0, para que no compren la suya):
+
+> Hola [nombre]! Estoy lanzando las poleras CSL-FIT y quiero que tú seas una de las primeras personas en usar la **[modelo]** 🙌 Te la regalo.
 >
-> Te regalo la **[modelo]**. A cambio, solo te pido que la semana de la preventa subas una story entrenando con ella y me etiquetes (@luis_casali). Y si me mandas una foto o un video corto entrenando, mejor aún: lo uso en mis redes, siempre mencionándote.
+> A cambio, solo te pido que cuando te llegue subas una story entrenando con ella y me etiquetes (@luis_casali). Y si me mandas una foto o un video corto entrenando, lo uso en mis redes, siempre mencionándote.
 >
-> ¿Te animas? Dime tu talla y te la paso apenas llegue.
+> ¿Te animas? Dime tu talla y te la entrego apenas llegue la producción.
 
-**Cuando llega la polera:** entrégasela en el box, sácale una foto con ella puesta en ese momento y pídele que suba su story el día 1 de la preventa (no antes: así coincide con la apertura).
+**Cuando llega la polera:** entrégasela en el box, sácale una foto con ella puesta en ese momento y graba sus clips para el Reel 3. Pídele que suba su story esa misma semana.
 
 ### 2. Referido con parche
 
@@ -158,8 +160,8 @@ Graba con el celular en vertical, con luz natural o la del box, sin filtros. 15 
 | # | Reel | Tomas | Texto en pantalla (gancho) | Cuándo |
 |---|---|---|---|---|
 | 1 | La historia del Skull | Tú en el box contando en 3 frases por qué CSL nació en 2012; termina mostrando la espalda de la polera | "Esta polera tiene 14 años de historia" | Día −3 |
-| 2 | Del archivo a la polera | Pantalla con el diseño → taller estampando (pide permiso para grabar) → polera terminada | "Así se hace una polera CSL-FIT" | Día 1 |
-| 3 | Pruébatela en el WOD | Clips de los embajadores entrenando: snatch, wall balls, remo, con cada polera | "4 modelos. Elige el tuyo" | Mitad de la preventa |
+| 2 | Del archivo a la polera | Pantalla con el diseño → tú entrenando con la muestra → polera terminada (si puedes grabar en el taller, mejor) | "Así se hace una polera CSL-FIT" | Día 1 |
+| 3 | Pruébatela en el WOD | Clips de los embajadores entrenando (snatch, wall balls, remo) con su polera | "Así se ve en el WOD" | La semana de la entrega |
 | 4 | Armando los pedidos | Mesa con poleras dobladas, sticker, tarjeta, bolsa cerrada, nombres de compradores tapados | "Preparando los pedidos del Drop 01" | Después del cierre: anuncia la entrega y arma la expectativa del Drop 02 |
 
 Usa audio en tendencia de Instagram con volumen bajo, o tu voz. En el caption, siempre el link en la bio y "Guarda este reel".
