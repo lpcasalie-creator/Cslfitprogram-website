@@ -96,8 +96,73 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 - **Encuesta:** "Tú eliges: ¿cuál te llevas?" (quiz A Skull & Bones · B Classic Lime · C Se gana desde el inicio · D Train Like a Champion)
 - **Preventa abierta:** "Abrió la preventa del Drop 01 a $22.990. Se produce solo lo reservado. Link aquí ⬇️"
 - **Pack y regalo:** "Dos poleras por $44.990. Y si entrenas conmigo 3 meses, una va de regalo."
+- **Referido:** "Reserva con un amigo o amiga y los dos se llevan un parche de regalo."
+- **WOD Drop 01:** "Este sábado, clase abierta y poleras para probarte. Trae a quien quieras."
 - **Detalle Skull:** "CSL nació en 2012. Esta polera lo lleva en la espalda."
 - **Últimos días:** "Quedan 2 días de preventa. Después sube a $26.990."
+
+---
+
+## Impulso de ventas
+
+### 1. Embajadores (antes del día 0)
+
+Elige 4 o 5 personas, una por modelo: competidores del box, alumnos que suben contenido, coaches. Que se vean distintos entre sí (hombres y mujeres, distintas tallas y disciplinas). Anótalos en la planilla con Producto "Polera regalo plan" y en Notas "Embajador".
+
+**Mensaje de invitación:**
+
+> Hola [nombre]! Estoy por lanzar las poleras CSL-FIT y quiero que tú seas una de las primeras personas en usarla 🙌
+>
+> Te regalo la **[modelo]**. A cambio, solo te pido que la semana de la preventa subas una story entrenando con ella y me etiquetes (@luis_casali). Y si me mandas una foto o un video corto entrenando, mejor aún: lo uso en mis redes, siempre mencionándote.
+>
+> ¿Te tinca? Dime tu talla y te la paso apenas llegue.
+
+**Cuando llega la polera:** entrégasela en el box, sácale una foto con ella puesta en ese momento y pídele que suba su story el día 1 de la preventa (no antes: así coincide con la apertura).
+
+### 2. Referido con parche
+
+**Regla:** quien reserva y nombra a un amigo o amiga que también reserva durante la preventa, recibe un parche de regalo, y su amigo o amiga también. Los dos parches se entregan junto con las poleras.
+
+- Pieza: story `10-referido`. Súbela el día 1 y repítela a mitad de la preventa.
+- En la planilla: 1 fila "Parche regalo referido" por persona, con el modelo de parche que elija. En Notas, "Referido de [nombre]".
+- Antes de publicarla, confirma con el proveedor que los parches llegan antes de la entrega de las poleras. Si no llegan a tiempo, cambia el regalo por un segundo sticker y no publiques la pieza.
+
+**Agrega esta línea al mensaje de reserva:**
+
+> PD: si alguien más se suma contigo, dime su nombre y los dos se llevan un parche de regalo.
+
+### 3. Evento "WOD Drop 01"
+
+Clase abierta en el box el primer sábado de la preventa. Es el día de más ventas presenciales.
+
+- Piezas: `evento/post-wod-drop01.png` y `stories/11-evento-wod-drop01.png`. Ahora dicen "Fecha y hora por confirmar": pásame la fecha y las regenero.
+- Publica el post 7 días antes y la story 3 días antes, el día anterior y el mismo día (con cuenta regresiva).
+
+**Checklist del día:**
+- Las muestras de las 4 poleras en todas las tallas, colgadas a la vista.
+- El celular con la planilla abierta y el QR de `cslfitprogram.com/poleras` impreso.
+- WOD de 20 a 30 minutos escalable para todos los niveles, en parejas (así cada uno trae a alguien).
+- Al terminar, foto grupal con las poleras: ese es el post del día siguiente.
+- Quien reserve ahí mismo, al precio de preventa y con el referido vigente.
+
+**Mensaje a alumnos (WhatsApp):**
+
+> Este sábado [fecha] a las [hora] hacemos el **WOD Drop 01** en el box: clase abierta, en parejas, para todos los niveles. Trae a quien quieras 💪
+>
+> Van a estar las poleras nuevas para que te las pruebes y las reserves a precio preventa.
+
+### 4. Reels del proceso (uno por semana)
+
+Graba con el celular en vertical, con luz natural o la del box, sin filtros. 15 a 30 segundos. Texto en pantalla grande en el primer segundo.
+
+| # | Reel | Tomas | Texto en pantalla (gancho) | Cuándo |
+|---|---|---|---|---|
+| 1 | La historia del Skull | Tú en el box contando en 3 frases por qué CSL nació en 2012; termina mostrando la espalda de la polera | "Esta polera tiene 14 años de historia" | Día −3 |
+| 2 | Del archivo a la polera | Pantalla con el diseño → taller estampando (pide permiso para grabar) → polera terminada | "Así se hace una polera CSL-FIT" | Día 1 |
+| 3 | Pruébatela en el WOD | Clips de los embajadores entrenando: snatch, wall balls, remo, con cada polera | "4 modelos. Elige el tuyo" | Mitad de la preventa |
+| 4 | Armando los pedidos | Mesa con poleras dobladas, sticker, tarjeta, bolsa cerrada, nombres de compradores tapados | "Preparando los pedidos del Drop 01" | Después del cierre: anuncia la entrega y arma la expectativa del Drop 02 |
+
+Usa audio en tendencia de Instagram con volumen bajo, o tu voz. En el caption, siempre el link en la bio y "Guarda este reel".
 
 ---
 
