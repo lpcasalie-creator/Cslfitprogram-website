@@ -12,7 +12,7 @@ Manda el ZIP `CSL-FIT_Drop01_Produccion.zip`, que contiene:
 
 ## Planilla de control
 
-`CSL-FIT_Drop01_Control.xlsx` es para ti, no para el taller: registro de lista de espera y reservas, resumen por modelo y talla, caja, y márgenes por producto. Cuando llegue la cotización, completa las celdas amarillas de la pestaña Márgenes y el pedido mínimo en Parámetros.
+`CSL-FIT_Drop01_Control.xlsx` es para ti, no para el taller: registro de lista de espera y reservas, resumen por modelo y talla, caja, y márgenes por producto. Cuando llegue la cotización, completa las celdas amarillas de la pestaña Márgenes y el pedido mínimo en Parámetros. Incluye jockeys, parches y la pestaña **Packs** (combos polera + jockey o parche, y pack de 4 parches), con precios provisorios que se ajustan en Parámetros.
 
 ## Extras (`8_Extras/`)
 

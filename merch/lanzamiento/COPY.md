@@ -18,6 +18,10 @@
 - `post/`: carrusel de 7 láminas, 1080×1350. Súbelas en orden.
 - `stories/`: 8 stories, 1080×1920. La 06 es la guía de tallas: déjala en una historia destacada "Merch".
 - `og/poleras-og.png`: la imagen que aparece al compartir el link. Ya está cargada en la web.
+- `post-linea/`: carrusel "Merch CSL" de 4 láminas (portada, jockeys, parches, cómo sumarse a la lista). Para jockeys y parches.
+- `stories/08-jockeys-lista-de-espera` y `stories/09-parches-lista-de-espera`: lista de espera de jockeys y parches.
+
+Las imágenes de jockeys salen de tus mockups y las de parches son el diseño: no son fotos del producto. Cuando lleguen las muestras, reemplázalas por fotos reales.
 
 Cuando tengas fotos reales del box, reemplaza las láminas 2 a 5 por fotos de atletas entrenando con cada polera, o agrégalas al final.
 
@@ -95,6 +99,63 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 
 ---
 
+## Jockeys y parches (lista de espera)
+
+Todavía sin precio: las piezas dicen "Próximamente" y llevan a la lista de espera de la web.
+
+| Cuándo | Pieza | Acción |
+|---|---|---|
+| Una semana después de abrir la preventa de poleras | Post carrusel `post-linea/` | Compártelo en stories |
+| Ese mismo día | Story `08-jockeys-lista-de-espera` | Sticker **link** a `cslfitprogram.com/poleras` |
+| 2 días después | Story `09-parches-lista-de-espera` | Sticker **link** + sticker **encuesta** "¿Cuál le pondrías a tu mochila?" |
+| Cuando llegue la muestra | Foto tuya con el jockey puesto | "Llegó la muestra. La lista de espera tiene prioridad" |
+
+No las publiques la misma semana que abre la preventa de poleras: compiten por atención. Primero vende las poleras.
+
+**Caption del carrusel "Merch CSL":**
+
+> **Merch CSL. Toda la línea.**
+>
+> Además de las poleras del Drop 01, vienen:
+>
+> ▪️ 3 jockeys trucker: parche CSL, CSL-FIT bordado y Skull & Bones
+> ▪️ 4 parches con velcro para la mochila, la chaqueta o el jockey
+>
+> Precio y fecha por confirmar. Si te sumas a la lista de espera, te escribo antes que a nadie.
+>
+> Link en la bio → eliges el modelo → "Avísame cuando salga".
+>
+> ¿Qué te llevas primero? 👇
+>
+> #CSLFIT #CrossFit #Weightlifting #HYROX #CrossFitChile #Merch
+
+**Textos para las stories:**
+- **Jockeys:** "Se vienen los jockeys CSL. Súmate a la lista y te aviso primero. Link aquí ⬇️"
+- **Parches:** "4 parches con velcro. ¿Cuál va en tu mochila?"
+
+---
+
+## Packs y combos (precios PROVISORIOS)
+
+Los precios de jockeys, parches y combos quedan por confirmar con las cotizaciones. **No los publiques todavía**: primero confirma que el margen se mantiene sobre 60 % en la pestaña Packs de la planilla.
+
+| Pack | Precio | Por separado | Ahorro |
+|---|---|---|---|
+| Polera + jockey | **$37.990** | $42.980 | $4.990 |
+| Polera + parche | **$27.990** | $30.980 | $2.990 |
+| Polera + jockey + parche | **$42.990** | $50.970 | $7.980 |
+| Pack 4 parches | **$23.990** | $31.960 | $7.970 |
+
+Referencia: jockey $19.990 y parche $7.990 por separado; polera a $22.990 (preventa). Después del cierre, la polera del combo pasa a precio regular (+$4.000).
+
+El combo sirve para subir el ticket de quien ya compra polera. Ofrécelo en el mensaje de reserva, cuando los jockeys o parches estén disponibles:
+
+> ¿Le sumas un jockey? Con la polera te queda en **$37.990** en vez de $42.980. O un parche con velcro por **$5.000** más.
+
+Precios, ahorros y márgenes se ajustan en `merch/produccion/CSL-FIT_Drop01_Control.xlsx` (pestañas Parámetros y Packs).
+
+---
+
 ## Mensajes por WhatsApp
 
 **Cuando alguien se suma a la lista de espera** (te llega con modelo y talla):
@@ -135,4 +196,4 @@ Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lis
 
 > Como contrataste 3 meses, tienes una polera CSL-FIT de regalo 🎁 ¿Qué modelo y talla quieres? Las ves aquí: cslfitprogram.com/poleras
 
-Anota todo en `merch/produccion/CSL-FIT_Drop01_Control.xlsx`: una fila por polera o jockey (un pack son 2 filas). La pestaña Resumen te dice qué producir por modelo y talla, cuánto llevas cobrado y cuánto falta por cobrar.
+Anota todo en `merch/produccion/CSL-FIT_Drop01_Control.xlsx`: una fila por producto (un pack de 2 poleras son 2 filas; un combo, una fila por producto; un pack de 4 parches, 1 fila). La pestaña Resumen te dice qué producir por modelo y talla, cuánto llevas cobrado y cuánto falta por cobrar.
