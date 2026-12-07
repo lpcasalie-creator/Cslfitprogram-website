@@ -36,6 +36,10 @@ Si usas la misma imprenta, pide los stickers y las tarjetas juntos: te ahorras u
 
 > Hola, quiero cotizar stickers troquelados circulares de 6 cm, en vinilo adhesivo blanco con laminado mate (resistente al agua). Te adjunto el PDF con la línea de corte. Necesito precio para 50, 100 y 200 unidades, y el plazo de entrega. Gracias.
 
+## Para quien fabrique jockeys y parches
+
+`00_INSTRUCCIONES_jockeys-y-parches.pdf` (3 páginas) explica qué hay en cada archivo, los colores con su código y referencia aproximada, las medidas y ubicaciones, y qué revisar antes de producir. Mándalo junto con las carpetas `8_Extras/` (archivos JOCKEY) y `9_Parches/` y los mockups de `merch/mockups/jockey-*.jpg`.
+
 ## Parches con velcro (`9_Parches/`)
 
 4 modelos: isotipo CSL (redondo 7 cm), CSL-FIT táctico (9 × 5 cm), Skull & Bones (escudo 7 × 8,5 cm) y Se gana desde el inicio (9 × 5 cm, verde oliva). `PARCHES_ficha-tecnica.pdf` los resume; cada uno tiene PDF tamaño real con la línea de corte en magenta, SVG y PNG 600 dpi.
