@@ -2,8 +2,9 @@
 
 ## Qué enviar al taller (Drop 01)
 
-Manda el ZIP `CSL-FIT_Drop01_Produccion.zip`, que contiene:
+Manda el ZIP `CSL-FIT_Poleras-Drop01_Taller.zip`, que contiene:
 
+0. `00_INSTRUCCIONES.pdf` (copia de `00_INSTRUCCIONES_poleras.pdf`): 2 páginas para leer primero. Qué es cada archivo, polera base, estampados por modelo, colores de tinta, serigrafía o DTF, y qué revisar antes de producir.
 1. `00_Ficha-tecnica_Drop01.pdf`: tabla con modelo, lado, tamaño, ubicación y tintas, indicaciones técnicas y una guía de ubicación por estampado.
 2. `0_Etiquetas/`: etiqueta impresa por dentro del cuello (un archivo por talla, S a XXL) y etiqueta de basta con el isotipo CSL.
 3. `1_Skull-and-Bones/`, `2_Classic-Lime/`, `3_Se-gana-desde-el-inicio/`, `4_Train-Like-a-Champion/`: los archivos de cada modelo.
@@ -85,7 +86,7 @@ Los archivos están recortados justo al borde de la tinta: el ancho indicado es 
 |---|---|---|---|
 | 1 · Skull & Bones | Negro acid wash | Blanco hueso (frente y espalda) | 1 por lado |
 | 2 · Classic Lime | Negro | Frente: base + blanco + lima · Espalda: base + lima | 3 + 2 |
-| 3 · Se gana desde el inicio | Verde oliva | Base + blanco + lima (pecho y espalda) | 3 por lado |
+| 3 · Se gana desde el inicio | Verde oliva | Pecho: base + blanco + lima · Espalda: base + blanco + lima + negro (líneas de los discos) | 3 + 4 |
 | 4 · Train Like a Champion | Azul marino | Base + blanco + lima (pecho y espalda) | 3 por lado |
 | 5 · Stacked Weightlifting | Negro | Frente: base + blanco + lima · Espalda: blanco | 3 + 1 |
 | 6 · Athlete | Gris acid wash | Gris claro | 1 |
