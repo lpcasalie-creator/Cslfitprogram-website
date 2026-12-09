@@ -764,6 +764,114 @@
       margin-bottom: 1.2rem;
     }
 
+    /* Mentorías: entrada corta, luego datos escaneables */
+    .prog-lead {
+      font-size: 0.95rem;
+      color: #D8D8D8;
+      line-height: 1.65;
+      max-width: 500px;
+      margin-bottom: 1.1rem;
+    }
+
+    .prog-datos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(98px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      max-width: 520px;
+      margin-bottom: 1.3rem;
+    }
+
+    .prog-dato { background: var(--card); padding: 0.7rem 0.8rem; }
+
+    .prog-dato .d-n {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      line-height: 1;
+      color: var(--accent);
+    }
+
+    .prog-dato .d-t {
+      font-family: var(--font-condensed);
+      font-weight: 600;
+      font-size: 0.66rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #8A8A8A;
+      margin-top: 0.3rem;
+      line-height: 1.3;
+    }
+
+    .prog-medida {
+      border-left: 2px solid var(--accent);
+      padding-left: 0.9rem;
+      font-size: 0.88rem;
+      color: #C0C0C0;
+      line-height: 1.65;
+      max-width: 480px;
+      margin-bottom: 1.6rem;
+    }
+
+    .prog-medida b { color: var(--text); font-weight: 600; }
+
+    /* Semanas que tienen una certificación detrás */
+    .prog-temario li.cert::after {
+      content: "";
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+      border-radius: 50%;
+      margin-left: 0.45rem;
+      margin-top: 0.5rem;
+      flex: none;
+    }
+
+    .prog-nota {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      color: #999;
+      line-height: 1.5;
+      max-width: 480px;
+      margin: -0.7rem 0 1.5rem;
+    }
+
+    .prog-nota i {
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+      border-radius: 50%;
+      margin-top: 0.5rem;
+      flex: none;
+    }
+
+    .prog-grupo {
+      border: 1px solid var(--border);
+      border-left: 2px solid var(--accent);
+      background: var(--card);
+      padding: 0.9rem 1.1rem;
+      max-width: 520px;
+      margin-bottom: 1.5rem;
+    }
+
+    .prog-grupo .g-k {
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.03em;
+      color: var(--text);
+      margin-bottom: 0.3rem;
+    }
+
+    .prog-grupo p {
+      font-size: 0.86rem;
+      color: #ABABAB;
+      line-height: 1.6;
+      margin: 0;
+    }
+
     .prog-blocks {
       display: flex;
       flex-wrap: wrap;
@@ -2084,9 +2192,16 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
             <div class="hz"><span>Colombia · Ecuador</span><b>12:00</b></div>
             <div class="hz"><span>Costa Rica</span><b>11:00</b></div>
           </div>
-          <p class="prog-cierre">Postulaciones hasta el <b>lunes 11 de enero</b> · Máximo 5 coaches</p>
+          <p class="prog-cierre">Postulaciones hasta el <b>lunes 11 de enero</b></p>
         </div>
-        <p class="prog-detail">Doce semanas, una sesión en vivo de una hora cada semana, con un máximo de 5 coaches por grupo y una tarea entre sesiones. Siete de las doce semanas tienen detrás una certificación de CrossFit con el mismo nombre: Nutrition I, Teaching Movement, Scaling, Lesson Planning, Programming, Weightlifting L2 y Gymnastics. Grabas un video la primera semana, lo revisamos a mitad de camino y lo comparas con el final: tu avance se mide, no se supone. ¿Son varios coaches de un mismo box? Puedo abrir un grupo solo para ustedes, con un valor preferente — escríbeme y lo vemos.</p>
+        <p class="prog-lead">Un grupo de estudio, no un curso grabado. Nos juntamos en vivo cada semana a trabajar lo que de verdad define a un coach: cómo enseñas, cómo ves y cómo corriges.</p>
+        <div class="prog-datos">
+          <div class="prog-dato"><div class="d-n">12</div><div class="d-t">Semanas</div></div>
+          <div class="prog-dato"><div class="d-n">1 h</div><div class="d-t">En vivo por semana</div></div>
+          <div class="prog-dato"><div class="d-n">5</div><div class="d-t">Coaches máximo</div></div>
+          <div class="prog-dato"><div class="d-n">1</div><div class="d-t">Tarea entre sesiones</div></div>
+        </div>
+        <p class="prog-medida">Grabas un video dictando la primera semana. Lo revisamos a mitad de camino y lo comparas con el final: <b>tu avance se mide, no se supone.</b></p>
         <p class="prog-temario-label">Cada sesión</p>
         <div class="prog-blocks">
           <div class="prog-block"><div class="t">Revisión de tarea</div></div>
@@ -2097,18 +2212,23 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
         <p class="prog-temario-label">Las 12 semanas</p>
         <ul class="prog-temario">
           <li><span>01</span>Fitness y CrossFit</li>
-          <li><span>02</span>Nutrición</li>
-          <li><span>03</span>Enseñar, ver, corregir</li>
+          <li class="cert"><span>02</span>Nutrición</li>
+          <li class="cert"><span>03</span>Enseñar, ver, corregir</li>
           <li><span>04</span>Squats</li>
           <li><span>05</span>Presses</li>
           <li><span>06</span>Deadlifts</li>
-          <li><span>07</span>Escalamiento y seguridad</li>
-          <li><span>08</span>Estructura de clase</li>
-          <li><span>09</span>Programación</li>
-          <li><span>10</span>Weightlifting</li>
-          <li><span>11</span>Gymnastics</li>
+          <li class="cert"><span>07</span>Escalamiento y seguridad</li>
+          <li class="cert"><span>08</span>Estructura de clase</li>
+          <li class="cert"><span>09</span>Programación</li>
+          <li class="cert"><span>10</span>Weightlifting</li>
+          <li class="cert"><span>11</span>Gymnastics</li>
           <li><span>12</span>Integración final</li>
         </ul>
+        <p class="prog-nota"><i></i><span>Las siete semanas marcadas tienen detrás una certificación oficial de CrossFit con el mismo nombre.</span></p>
+        <div class="prog-grupo">
+          <div class="g-k">¿Son varios coaches de un mismo box?</div>
+          <p>Puedo abrir un grupo solo para ustedes, con un valor preferente. Escríbeme y lo vemos.</p>
+        </div>
         <a href="https://wa.me/56977095712?text=Hola%20Luis,%20me%20interesa%20CSL%20Mentor%C3%ADas" data-programa="CSL Mentorías" class="prog-cta" target="_blank">Consultar por WhatsApp →</a>
       </div></div>
     </div>
