@@ -32,6 +32,8 @@ Para cotizar las 4 poleras juntas (Skull más las 3 del Drop 02), manda el ZIP `
 
 `00_Ficha-tecnica_todos-los-modelos.pdf` y las carpetas 5 a 7 son para los próximos drops.
 
+**CSL Hybrid (`10_CSL-Hybrid/`, Drop 02):** frente 26 cm y espalda 30 cm de ancho, con PDF/SVG vectoriales, PNG a 300 dpi, guías de ubicación y separaciones para serigrafía (base blanca, blanco y lima). Su ficha es `00_Ficha-tecnica_CSL-Hybrid.pdf`. El texto más chico de la espalda mide cerca de 1 cm de alto: pide al taller una prueba antes de producir y, si es DTF, confirma que se lea nítido.
+
 ## Planilla de control
 
 `CSL-FIT_Drop01_Control.xlsx` es para ti, no para el taller: registro de lista de espera y reservas, resumen por modelo y talla, caja, y márgenes por producto. Cuando llegue la cotización, completa las celdas amarillas de la pestaña Márgenes y el pedido mínimo en Parámetros. Incluye jockeys, parches y la pestaña **Packs** (combos polera + jockey o parche, y pack de 4 parches), con precios provisorios que se ajustan en Parámetros.
@@ -112,6 +114,7 @@ Los archivos están recortados justo al borde de la tinta: el ancho indicado es 
 | 5 · Stacked Weightlifting | Negro | Frente: base + blanco + lima · Espalda: blanco | 3 + 1 |
 | 6 · Athlete | Gris acid wash | Gris claro | 1 |
 | 7 · Guard Your Life | Negro | Base + blanco + lima | 3 |
+| 10 · CSL Hybrid | Negro | Base + blanco + lima (frente y espalda) | 3 por lado |
 | Etiqueta interior | — | Gris claro | 1 por talla |
 
 ## Mensaje para pedir cotización

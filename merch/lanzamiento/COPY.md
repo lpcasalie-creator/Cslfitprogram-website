@@ -1,6 +1,6 @@
 # Lanzamiento Drop 01 — Polera Skull & Bones
 
-El Drop 01 es **un solo modelo: Skull & Bones**. Classic Lime, Se gana desde el inicio y Train Like a Champion quedan para el **Drop 02**, con su propia lista de espera en la web.
+El Drop 01 es **un solo modelo: Skull & Bones**. Classic Lime, Se gana desde el inicio, Train Like a Champion y la nueva **CSL Hybrid** quedan para el **Drop 02**, con su propia lista de espera en la web. Se produce primero la que junte más interesados.
 
 **Oferta**
 
@@ -17,7 +17,7 @@ El Drop 01 es **un solo modelo: Skull & Bones**. Classic Lime, Se gana desde el 
 **Link para todo:** `cslfitprogram.com/poleras`. Ponlo en la bio, en los stickers de link y en WhatsApp. Al compartirlo muestra la imagen de las poleras y lleva directo a la sección. Las visitas quedan registradas en Google Analytics con la campaña `drop01`.
 
 **Piezas**
-- `post/`: carrusel de 6 láminas, 1080×1350: portada, el origen (Est. 2012), detalles y precio, cómo reservar, pack y regalo, y Drop 02. Súbelas en orden.
+- `post/`: carrusel de 6 láminas, 1080×1350: portada, el origen (Est. 2012), detalles y precio, cómo reservar, pack y regalo, y Drop 02 (las 4 poleras). Súbelas en orden.
 - `stories/`: 8 stories, 1080×1920. La 06 es la guía de tallas: déjala en una historia destacada "Merch".
 - `og/poleras-og.png`: la imagen que aparece al compartir el link. Ya está cargada en la web.
 - `post-linea/`: carrusel "Merch CSL" de 4 láminas (portada, jockeys, parches, cómo sumarse a la lista). Para jockeys y parches.
@@ -270,3 +270,19 @@ En la planilla, anótalos con su modelo y Estado "Lista de espera": la pestaña 
 > Como contrataste 3 meses, tienes una polera Skull & Bones de regalo 🎁 ¿Qué talla quieres? La ves aquí: cslfitprogram.com/poleras
 
 Anota todo en `merch/produccion/CSL-FIT_Drop01_Control.xlsx`: una fila por producto (un pack de 2 poleras son 2 filas; un combo, una fila por producto; un pack de 4 parches, 1 fila). La pestaña Resumen te dice qué producir por modelo y talla, cuánto llevas cobrado y cuánto falta por cobrar.
+
+## CSL Hybrid (Drop 02)
+
+Polera negra para atletas híbridos. Frente: "CSL HYBRID / Hybrid & Endurance Program". Espalda: "CSL ENDURANCE · 8 × 1 KM + 8 STATIONS" con las estaciones. **No usa la palabra HYROX** (es marca registrada): si algún día quieres el nombre en la polera, se necesita autorización de HYROX.
+
+**Caption para mostrarla (post o story):**
+
+> Para los que corren y empujan trineo. 🏃🛷
+>
+> CSL Hybrid: 8 × 1 km + 8 estaciones en la espalda. Negra, estampado blanco y lima.
+>
+> Es parte del Drop 02. Si la quieres, súmate a la lista de espera en cslfitprogram.com/poleras: se produce primero la que junte más interesados.
+>
+> #CSLFIT #HybridTraining #Endurance #FunctionalFitness #CrossFitChile
+
+**Story con encuesta:** foto `merch/lookbook/producto-hybrid-espalda.jpg` + sticker de encuesta "¿La CSL Hybrid va en el Drop 02?" (Sí, la quiero / Prefiero otra). A quienes voten "Sí", escríbeles con el mensaje de lista de espera del Drop 02.
