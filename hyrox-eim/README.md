@@ -7,7 +7,9 @@ Kit de lanzamiento de la nueva clase de HYROX en el EIM: formato de clase, plan 
 - `flyer-story-1080x1920.png`: story / estado de WhatsApp (9:16)
 - `flyers.html`: fuente editable de ambos flyers. Se reemplaza `[DÍA · HORA]`, `[DÍAS]` y `[HORA]` y se vuelve a exportar.
 
-> **Pendiente antes de publicar:** días y horario, precio (socio y no socio), cupo máximo, fecha de la clase de prueba y si los no socios pueden entrar al estadio. Confirmar también con el EIM si se puede usar su nombre y logo en piezas públicas. Los flyers solo nombran el recinto, sin su logo.
+> **Horario:** lunes y miércoles 18:30 · martes y jueves 13:15 (4 h semanales, en el horario de CrossTrain EIM).
+>
+> **Pendiente antes de publicar:** fecha de inicio, precio (socio y no socio), cupo máximo, fecha de la clase de prueba y si los no socios pueden entrar al estadio. Confirmar también con el EIM si se puede usar su nombre y logo en piezas públicas. Los flyers solo nombran el recinto, sin su logo.
 
 ---
 
@@ -22,7 +24,9 @@ Siempre la misma estructura, para que el alumno sepa qué viene y para que el co
 | **Engine / Compromised running** | 25 | Bloque principal: carrera + estación encadenadas. Variar el estímulo según el día de la semana (ver abajo) |
 | **Cooldown + registro** | 8 | Vuelta a la calma, movilidad y anotar el resultado en la pizarra o la app |
 
-**Rotación semanal sugerida (con 2 o 3 sesiones por semana)**
+**Rotación semanal (4 sesiones: Lun 18:30 · Mar 13:15 · Mié 18:30 · Jue 13:15)**
+
+Con 4 clases, conviene que el alumno tipo venga 2 veces (un bloque AM y uno PM). Por eso cada día debe funcionar solo, y la semana completa le sirve al que va a todas.
 - **Día A · Compromised running:** intervalos de carrera inmediatamente después de una estación, para entrenar la salida de la estación con piernas cargadas.
 - **Día B · Fuerza-resistencia:** sled, lunges con sandbag, farmers carry y wall balls con volumen alto y pausas controladas.
 - **Día C · Sim parcial:** media carrera (4 × 1 km + 4 estaciones) o estaciones con volumen reducido, con transiciones reales y ritmo objetivo.
@@ -72,7 +76,7 @@ Siempre la misma estructura, para que el alumno sepa qué viene y para que el co
 > Clases guiadas por un HYROX Official Coach, con escalamiento para todos los niveles, desde tu primera carrera hasta tu mejor tiempo.
 >
 > 📍 Estadio Israelita Maccabi
-> 🗓 [DÍAS] · [HORA]
+> 🗓 Lunes y miércoles 18:30 · Martes y jueves 13:15
 > 🎟 Primera clase gratis: escríbeme *HYROX* al WhatsApp +56 9 7709 5712
 >
 > Guarda este post y etiqueta a quien vas a arrastrar contigo 👇
@@ -87,10 +91,10 @@ Siempre la misma estructura, para que el alumno sepa qué viene y para que el co
 4. Caja de preguntas: "Pregúntame lo que quieras de HYROX"
 
 ### Mensaje de WhatsApp (respuesta a interesados)
-> ¡Hola! Gracias por escribir. La clase de HYROX en el Estadio Israelita Maccabi es [DÍAS] a las [HORA]. La primera clase es gratis y está escalada para todos los niveles, así que no necesitas experiencia previa. ¿Te reservo un cupo para el [FECHA]? Trae zapatillas de running, agua y ropa cómoda.
+> ¡Hola! Gracias por escribir. La clase de HYROX en el Estadio Israelita Maccabi es los lunes y miércoles a las 18:30, y los martes y jueves a las 13:15. La primera clase es gratis y está escalada para todos los niveles, así que no necesitas experiencia previa. ¿Te reservo un cupo para el [FECHA]? Trae zapatillas de running, agua y ropa cómoda.
 
 ### Texto para la comunicación interna del club
-> **Nueva actividad: HYROX Training.** Entrenamiento funcional de resistencia que combina carrera y 8 estaciones de fuerza. Clases guiadas por Luis Casali, HYROX Official Coach y CF-L3, abiertas a todos los niveles. [DÍAS] · [HORA]. La primera clase es gratis. Inscripciones al +56 9 7709 5712.
+> **Nueva actividad: HYROX Training.** Entrenamiento funcional de resistencia que combina carrera y 8 estaciones de fuerza. Clases guiadas por Luis Casali, HYROX Official Coach y CF-L3, abiertas a todos los niveles. Lunes y miércoles 18:30 · martes y jueves 13:15. La primera clase es gratis. Inscripciones al +56 9 7709 5712.
 
 ---
 
