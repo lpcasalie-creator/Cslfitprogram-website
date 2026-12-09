@@ -2563,7 +2563,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
   </details>
   <div class="merch-soon merch-caps merch-drop02">
     <p class="merch-archive-title">Drop 02 · Próximamente</p>
-    <p class="merch-caps-intro">Cuatro poleras para el próximo drop. Súmate a la lista del modelo que quieras: se produce primero la que junte más interesados.</p>
+    <p class="merch-caps-intro">Tres poleras y la nueva línea CSL Hybrid para el próximo drop. Súmate a la lista de lo que quieras: se produce primero lo que junte más interesados.</p>
     <div class="merch-caps-grid">
       <article class="merch-cap" data-polera="Classic Lime">
         <img src="assets/images/merch-classic-lime.webp" loading="lazy" alt="Polera negra Classic Lime: CSL-FIT con franjas blanca y lima al frente, CSL Program en la espalda" />
@@ -2589,11 +2589,11 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
           <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
         </div>
       </article>
-      <article class="merch-cap" data-polera="CSL Hybrid">
-        <img src="assets/images/merch-hybrid.webp" loading="lazy" alt="Polera negra CSL Hybrid: CSL HYBRID al frente y CSL Endurance, 8 × 1 km + 8 stations en la espalda" />
+      <article class="merch-cap" data-polera="CSL Hybrid" data-linea>
+        <img src="assets/images/merch-hybrid-linea.webp" loading="lazy" alt="Línea CSL Hybrid: polera negra con CSL Endurance 8 × 1 km + 8 stations en la espalda, musculosa, jockey running bordado y parche velcro" />
         <div class="merch-cap-body">
-          <h3>CSL Hybrid</h3>
-          <p>Para los que corren y empujan trineo: 8 × 1 km + 8 estaciones en la espalda. Negro.</p>
+          <h3>Línea CSL Hybrid</h3>
+          <p>Para los que corren y empujan trineo: polera, musculosa, jockey running y parche velcro. Negro y lima.</p>
           <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
         </div>
       </article>
@@ -2922,7 +2922,9 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
 
     sec.querySelectorAll('.merch-cap[data-polera]').forEach(card => {
       const link = card.querySelector('.merch-cap-cta'); const modelo = card.dataset.polera;
-      link.href = WA + encodeURIComponent(`Hola Luis, quiero estar en la lista de espera de la polera ${modelo} (Drop 02). Avísame cuando salga.`);
+      link.href = WA + encodeURIComponent('linea' in card.dataset
+        ? `Hola Luis, quiero estar en la lista de espera de la línea ${modelo} (Drop 02). Me interesa: polera / musculosa / jockey / parche (deja las que quieras).`
+        : `Hola Luis, quiero estar en la lista de espera de la polera ${modelo} (Drop 02). Avísame cuando salga.`);
       link.addEventListener('click', () => {
         if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_drop02', item_name: 'Polera ' + modelo });
         if (window.fbq) fbq('track', 'Lead', { content_name: 'Polera ' + modelo, content_category: 'lista_espera_drop02' });

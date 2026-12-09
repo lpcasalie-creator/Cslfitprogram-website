@@ -1,6 +1,6 @@
 # Lanzamiento Drop 01 — Polera Skull & Bones
 
-El Drop 01 es **un solo modelo: Skull & Bones**. Classic Lime, Se gana desde el inicio, Train Like a Champion y la nueva **CSL Hybrid** quedan para el **Drop 02**, con su propia lista de espera en la web. Se produce primero la que junte más interesados.
+El Drop 01 es **un solo modelo: Skull & Bones**. Classic Lime, Se gana desde el inicio, Train Like a Champion y la nueva **línea CSL Hybrid** (polera, musculosa, jockey running y parche) quedan para el **Drop 02**, con su propia lista de espera en la web. Se produce primero la que junte más interesados.
 
 **Oferta**
 
@@ -271,18 +271,26 @@ En la planilla, anótalos con su modelo y Estado "Lista de espera": la pestaña 
 
 Anota todo en `merch/produccion/CSL-FIT_Drop01_Control.xlsx`: una fila por producto (un pack de 2 poleras son 2 filas; un combo, una fila por producto; un pack de 4 parches, 1 fila). La pestaña Resumen te dice qué producir por modelo y talla, cuánto llevas cobrado y cuánto falta por cobrar.
 
-## CSL Hybrid (Drop 02)
+## Línea CSL Hybrid (Drop 02)
 
-Polera negra para atletas híbridos. Frente: "CSL HYBRID / Hybrid & Endurance Program". Espalda: "CSL ENDURANCE · 8 × 1 KM + 8 STATIONS" con las estaciones. **No usa la palabra HYROX** (es marca registrada): si algún día quieres el nombre en la polera, se necesita autorización de HYROX.
+Cuatro piezas para atletas híbridos: polera, musculosa, jockey running y parche velcro. Fotos en `merch/lookbook/producto-hybrid-*.jpg` y `merch/mockups/jockey-4-csl-hybrid.jpg`.
+
+Polera y musculosa negras. Frente: "CSL HYBRID / Hybrid & Endurance Program". Espalda: "CSL ENDURANCE · 8 × 1 KM + 8 STATIONS" con las estaciones. **No usa la palabra HYROX** (es marca registrada): si algún día quieres el nombre en la polera, se necesita autorización de HYROX.
 
 **Caption para mostrarla (post o story):**
 
 > Para los que corren y empujan trineo. 🏃🛷
 >
-> CSL Hybrid: 8 × 1 km + 8 estaciones en la espalda. Negra, estampado blanco y lima.
+> Línea CSL Hybrid: polera, musculosa, jockey running y parche velcro. 8 × 1 km + 8 estaciones en la espalda. Negro y lima.
 >
-> Es parte del Drop 02. Si la quieres, súmate a la lista de espera en cslfitprogram.com/poleras: se produce primero la que junte más interesados.
+> Es parte del Drop 02. Si quieres alguna pieza, súmate a la lista de espera en cslfitprogram.com/poleras: se produce primero la que junte más interesados.
 >
 > #CSLFIT #HybridTraining #Endurance #FunctionalFitness #CrossFitChile
 
-**Story con encuesta:** foto `merch/lookbook/producto-hybrid-espalda.jpg` + sticker de encuesta "¿La CSL Hybrid va en el Drop 02?" (Sí, la quiero / Prefiero otra). A quienes voten "Sí", escríbeles con el mensaje de lista de espera del Drop 02.
+**Story con encuesta:** foto `merch/lookbook/producto-hybrid-espalda.jpg` + sticker de encuesta "¿Qué pieza CSL Hybrid quieres?" (Polera / Musculosa) y otra con (Jockey / Parche). A quienes voten "Sí", escríbeles con el mensaje de lista de espera del Drop 02.
+
+**Cuando alguien pide la línea CSL Hybrid** (el mensaje de la web trae "Me interesa: …"):
+
+> ¡Anotado! Quedaste en la lista de la línea CSL Hybrid para el Drop 02 🙌 Te aviso apenas tenga fecha y precio. ¿Qué talla usas en polera o musculosa?
+
+En la planilla, anota una fila por pieza: Modelo "CSL Hybrid", "Musculosa CSL Hybrid", "Jockey CSL Hybrid" o "Parche CSL Hybrid".
