@@ -1,12 +1,14 @@
-# Lanzamiento Drop 01 — Poleras CSL-FIT
+# Lanzamiento Drop 01 — Polera Skull & Bones
+
+El Drop 01 es **un solo modelo: Skull & Bones**. Classic Lime, Se gana desde el inicio y Train Like a Champion quedan para el **Drop 02**, con su propia lista de espera en la web.
 
 **Oferta**
 
 | | Precio |
 |---|---|
-| Polera, precio preventa | **$22.990** |
+| Polera Skull & Bones, precio preventa | **$22.990** |
 | Polera, precio regular (después del cierre) | $26.990 |
-| Pack 2 poleras (modelos a elección) | **$44.990** (ahorras $8.990 frente al precio regular) |
+| Pack 2 poleras Skull & Bones (tallas a elección) | **$44.990** (ahorras $8.990 frente al precio regular) |
 | Polera de regalo | Al contratar 3 meses de cualquier plan mensual: 1:1 Personal Training, Weightlifting Focus o CSL-Fit Program |
 | Sticker CSL | De regalo con cada polera |
 
@@ -15,7 +17,7 @@
 **Link para todo:** `cslfitprogram.com/poleras`. Ponlo en la bio, en los stickers de link y en WhatsApp. Al compartirlo muestra la imagen de las poleras y lleva directo a la sección. Las visitas quedan registradas en Google Analytics con la campaña `drop01`.
 
 **Piezas**
-- `post/`: carrusel de 7 láminas, 1080×1350. Súbelas en orden.
+- `post/`: carrusel de 6 láminas, 1080×1350: portada, el origen (Est. 2012), detalles y precio, cómo reservar, pack y regalo, y Drop 02. Súbelas en orden.
 - `stories/`: 8 stories, 1080×1920. La 06 es la guía de tallas: déjala en una historia destacada "Merch".
 - `og/poleras-og.png`: la imagen que aparece al compartir el link. Ya está cargada en la web.
 - `post-linea/`: carrusel "Merch CSL" de 4 láminas (portada, jockeys, parches, cómo sumarse a la lista). Para jockeys y parches.
@@ -25,7 +27,7 @@
 
 Las imágenes de jockeys salen de tus mockups y las de parches son el diseño: no son fotos del producto. Cuando lleguen las muestras, reemplázalas por fotos reales.
 
-Cuando tengas fotos reales del box, reemplaza las láminas 2 a 5 por fotos de atletas entrenando con cada polera, o agrégalas al final.
+Cuando tengas fotos reales, agrega al carrusel fotos tuyas o de atletas entrenando con la Skull, después de la lámina 3.
 
 ---
 
@@ -49,7 +51,7 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 |---|---|---|
 | Desde hoy | Story `00-lista-de-espera` | Sticker **link** a `cslfitprogram.com/poleras`. Repítela 2 o 3 veces por semana hasta el día 0 |
 | −3 | Story `01-teaser` | Sticker **cuenta regresiva** "Drop 01" con la fecha del día 0 |
-| −2 | Story `02-encuesta` | Sticker **quiz** A / B / C / D |
+| −2 | Story `02-encuesta-talla` | Sticker **encuesta** con 4 opciones: S · M · L · XL o XXL. Te da una idea de cuántas hacer por talla |
 | −1 | Story con la muestra en mano (foto tuya) | Texto: "Llegó la muestra 👀 Mañana abre la preventa" |
 | 0 | **Solo lista de espera y alumnos** | Mensaje de acceso anticipado (abajo). 24 horas antes que el público |
 | 1 | **Post carrusel** + story `03-preventa-abierta` | Sticker link. Comparte el post en stories y fíjalo en tu perfil |
@@ -66,24 +68,20 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 
 ## Caption del post (carrusel)
 
-> **Drop 01. Solo en preventa.**
+> **Drop 01: Skull & Bones. Solo en preventa.**
 >
-> Cuatro modelos de poleras CSL-FIT. Se produce solo lo que se reserva:
+> CSL nació en 2012. Esta polera lo lleva en la espalda: calavera, huesos cruzados y el año en que empezó todo. Al frente, CSL-FIT Strength for Life.
 >
-> ▪️ Skull & Bones: el origen, Est. 2012. Negro acid wash, frente + espalda
-> ▪️ Classic Lime: CSL-FIT con las franjas de la marca, CSL Program en la espalda
-> ▪️ Se gana desde el inicio: verde oliva, la frase de la casa en la espalda
-> ▪️ Train Like a Champion: azul marino, sello CSL Program al pecho y en la espalda
+> ▪️ Negro acid wash, estampado tono hueso, frente + espalda
+> ▪️ $22.990 en preventa (después $26.990)
+> ▪️ Pack 2 poleras $44.990: una para ti y otra para tu partner de WOD
+> ▪️ Tallas S a XXL · Retiro en el box o envío a todo Chile
 >
-> $22.990 en preventa (después $26.990) · Pack 2 poleras $44.990 · Tallas S a XXL · Retiro en el box o envío a todo Chile
+> Se produce solo lo que se reserva. Y si contratas 3 meses de cualquier plan, la polera va de regalo.
 >
-> Y si contratas 3 meses de cualquier plan, la polera va de regalo.
+> Para reservar: link en la bio, eliges tu talla y me escribes directo por WhatsApp.
 >
-> Para reservar: link en la bio, eliges modelo y talla, y me escribes directo por WhatsApp.
->
-> Guarda este post para no perderlo 📌
->
-> ¿Cuál te llevas: A, B, C o D? 👇
+> En la última lámina está lo que viene en el Drop 02. ¿Cuál quieres que salga primero? 👇
 >
 > #CSLFIT #CrossFit #Weightlifting #HYROX #Halterofilia #CrossFitChile #Merch
 
@@ -91,11 +89,11 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 
 ## Textos para stories (si quieres agregar texto encima)
 
-- **Lista de espera:** "Súmate a la lista de espera del Drop 01: 24 horas de acceso anticipado al precio de preventa. Link aquí ⬇️"
+- **Lista de espera:** "Súmate a la lista de espera de la Skull & Bones: 24 horas de acceso anticipado al precio de preventa. Link aquí ⬇️"
 - **Teaser:** "Algo viene. Activa el recordatorio."
-- **Encuesta:** "Tú eliges: ¿cuál te llevas?" (quiz A Skull & Bones · B Classic Lime · C Se gana desde el inicio · D Train Like a Champion)
-- **Preventa abierta:** "Abrió la preventa del Drop 01 a $22.990. Se produce solo lo reservado. Link aquí ⬇️"
-- **Pack y regalo:** "Dos poleras por $44.990. Y si entrenas conmigo 3 meses, una va de regalo."
+- **Encuesta de talla:** "¿Qué talla usas?" (encuesta: S · M · L · XL o XXL)
+- **Preventa abierta:** "Abrió la preventa de la Skull & Bones a $22.990. Se produce solo lo reservado. Link aquí ⬇️"
+- **Pack y regalo:** "Dos Skull por $44.990, una para ti y otra para tu partner. Y si entrenas conmigo 3 meses, una va de regalo."
 - **Referido:** "Reserva con un amigo o amiga y los dos se llevan un parche de regalo."
 - **WOD Drop 01:** "Este sábado, clase abierta y poleras para probarte. Trae a quien quieras."
 - **Detalle Skull:** "CSL nació en 2012. Esta polera lo lleva en la espalda."
@@ -107,13 +105,13 @@ El **día 0** es el día en que abres la preventa. Antes de esa fecha debes tene
 
 ### 1. Embajadores (2, con la producción)
 
-Dos personas: una para **Skull & Bones** y otra para **Classic Lime**, los modelos con más potencial. Elige alumnos que suban contenido seguido y que se vean distintos entre sí (por ejemplo, un hombre y una mujer, o halterofilia y HYROX). Reciben su polera con la producción, de regalo. Anótalos en la planilla con Producto "Polera regalo plan" y en Notas "Embajador".
+Dos personas, las dos con la **Skull & Bones**. Elige alumnos que suban contenido seguido y que se vean distintos entre sí (por ejemplo, un hombre y una mujer, o halterofilia y HYROX). Reciben su polera con la producción, de regalo. Anótalos en la planilla con Producto "Polera regalo plan" y en Notas "Embajador".
 
 Su contenido llega después de la preventa, así que sirve para la venta a precio regular, la entrega y el Drop 02. **Durante la preventa, el embajador eres tú:** usa la muestra en todas tus clases.
 
 **Mensaje de invitación** (mándalo antes del día 0, para que no compren la suya):
 
-> Hola [nombre]! Estoy lanzando las poleras CSL-FIT y quiero que tú seas una de las primeras personas en usar la **[modelo]** 🙌 Te la regalo.
+> Hola [nombre]! Estoy lanzando las poleras CSL-FIT y quiero que tú seas una de las primeras personas en usar la **Skull & Bones** 🙌 Te la regalo.
 >
 > A cambio, solo te pido que cuando te llegue subas una story entrenando con ella y me etiquetes (@luis_casali). Y si me mandas una foto o un video corto entrenando, lo uso en mis redes, siempre mencionándote.
 >
@@ -141,7 +139,7 @@ Clase abierta en el box el primer sábado de la preventa. Es el día de más ven
 - Publica el post 7 días antes y la story 3 días antes, el día anterior y el mismo día (con cuenta regresiva).
 
 **Checklist del día:**
-- Las muestras de las 4 poleras en todas las tallas, colgadas a la vista.
+- Muestras de la Skull en todas las tallas, colgadas a la vista (pídelas al taller con la muestra).
 - El celular con la planilla abierta y el QR de `cslfitprogram.com/poleras` impreso.
 - WOD de 20 a 30 minutos escalable para todos los niveles, en parejas (así cada uno trae a alguien).
 - Al terminar, foto grupal con las poleras: ese es el post del día siguiente.
@@ -227,13 +225,19 @@ Precios, ahorros y márgenes se ajustan en `merch/produccion/CSL-FIT_Drop01_Cont
 
 ## Mensajes por WhatsApp
 
-**Cuando alguien se suma a la lista de espera** (te llega con modelo y talla):
+**Cuando alguien se suma a la lista de espera** (te llega con la talla):
 
-> ¡Listo! Quedaste en la lista de espera del Drop 01 con la **[modelo]** en talla **[talla]** ✅
+> ¡Listo! Quedaste en la lista de espera de la **Skull & Bones** en talla **[talla]** ✅
 >
 > Te escribo antes que nadie cuando abra la preventa: tendrás 24 horas de acceso anticipado a $22.990.
 
 Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lista de difusión "Drop 01"**.
+
+**Cuando alguien pide una polera del Drop 02** (te llega con el modelo):
+
+> ¡Anotado! Quedaste en la lista de espera de la **[modelo]** para el Drop 02 🙌 Te aviso apenas tenga fecha. Mientras tanto, ya está la lista de la Skull & Bones: cslfitprogram.com/poleras
+
+En la planilla, anótalos con su modelo y Estado "Lista de espera": la pestaña Resumen te muestra cuál del Drop 02 tiene más interesados.
 
 **Cuando alguien pide un jockey o un parche** (te llega con el modelo):
 
@@ -245,16 +249,16 @@ Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lis
 >
 > Abrí la preventa solo para la lista: tienes 24 horas antes de que la publique.
 >
-> ▪️ Polera $22.990 (después $26.990)
+> ▪️ Skull & Bones $22.990 (después $26.990)
 > ▪️ Pack 2 poleras $44.990
 > ▪️ Tallas S a XXL
 > ▪️ Retiro en el box o envío a todo Chile
 >
-> Respóndeme con modelo y talla, o resérvala aquí: cslfitprogram.com/poleras
+> Respóndeme con tu talla, o resérvala aquí: cslfitprogram.com/poleras
 
 **Cuando alguien reserva:**
 
-> ¡Buenísimo! Quedas con la **[modelo]** en talla **[talla]** ✅
+> ¡Buenísimo! Quedas con la **Skull & Bones** en talla **[talla]** ✅
 >
 > Para confirmar la reserva, transfiere **[$22.990 / $44.990 el pack]** a:
 > **[COMPLETAR: nombre, RUT, banco, tipo y número de cuenta, correo]**
@@ -263,6 +267,6 @@ Anota a cada persona en la planilla (nombre, modelo, talla) y créales una **lis
 
 **Polera de regalo** (cuando alguien contrata 3 meses de plan):
 
-> Como contrataste 3 meses, tienes una polera CSL-FIT de regalo 🎁 ¿Qué modelo y talla quieres? Las ves aquí: cslfitprogram.com/poleras
+> Como contrataste 3 meses, tienes una polera Skull & Bones de regalo 🎁 ¿Qué talla quieres? La ves aquí: cslfitprogram.com/poleras
 
 Anota todo en `merch/produccion/CSL-FIT_Drop01_Control.xlsx`: una fila por producto (un pack de 2 poleras son 2 filas; un combo, una fila por producto; un pack de 4 parches, 1 fila). La pestaña Resumen te dice qué producir por modelo y talla, cuánto llevas cobrado y cuánto falta por cobrar.

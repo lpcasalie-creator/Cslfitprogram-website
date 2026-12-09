@@ -1,8 +1,29 @@
 # Kit de producción · Poleras CSL-FIT
 
-## Qué enviar al taller (Drop 01)
+## Qué enviar al taller (Drop 01: Skull & Bones)
 
-Manda el ZIP `CSL-FIT_Poleras-Drop01_Taller.zip`, que contiene:
+El Drop 01 es solo la **Skull & Bones**. Manda el ZIP `CSL-FIT_Skull-and-Bones_Taller.zip`, que contiene:
+
+0. `00_INSTRUCCIONES.pdf` (copia de `00_INSTRUCCIONES_Skull.pdf`): 2 páginas para leer primero.
+1. `00_Ficha-tecnica_Skull.pdf`: tabla de estampados y guía de ubicación del frente y la espalda.
+2. `0_Etiquetas/` y `1_Skull-and-Bones/`.
+
+**Mensaje para pedir cotización (Skull):**
+
+> Hola, quiero cotizar poleras estampadas para mi marca CSL-FIT. Es un solo modelo, Skull & Bones, con estampado de 1 tinta por lado (frente y espalda). Te adjunto las instrucciones, la ficha técnica y los archivos.
+>
+> - Tallas S a XXL. Necesito precio por unidad, con polera incluida, para 24, 48 y 72 unidades.
+> - Polera de algodón peinado 180–200 g en **negro acid wash** (deslavada). Si no la tienes o sale mucho más cara, cotízame también en **negro liso**.
+> - Serigrafía y DTF, con los costos fijos aparte (marcos) y tu pedido mínimo.
+> - Etiqueta interior impresa por talla (1 tinta) y etiqueta de basta tejida con isotipo (3 × 3 cm), cotizadas aparte.
+> - Mándame la tabla de medidas de la polera (ancho de pecho y largo por talla).
+> - Antes de producir quiero una muestra física. ¿Cuál es el plazo de entrega?
+>
+> Gracias.
+
+## Paquete completo (Drop 02 y siguientes)
+
+Para cotizar las 4 poleras juntas (Skull más las 3 del Drop 02), manda el ZIP `CSL-FIT_Poleras-Drop01_Taller.zip`, que contiene:
 
 0. `00_INSTRUCCIONES.pdf` (copia de `00_INSTRUCCIONES_poleras.pdf`): 2 páginas para leer primero. Qué es cada archivo, polera base, estampados por modelo, colores de tinta, serigrafía o DTF, y qué revisar antes de producir.
 1. `00_Ficha-tecnica_Drop01.pdf`: tabla con modelo, lado, tamaño, ubicación y tintas, indicaciones técnicas y una guía de ubicación por estampado.
