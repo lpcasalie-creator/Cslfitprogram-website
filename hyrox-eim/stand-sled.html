@@ -1,0 +1,93 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0d0d0d;color:#fff;font-family:'Barlow Condensed',sans-serif}
+.f{width:1080px;position:relative;overflow:hidden;background:#0d0d0d}
+.photo{position:absolute;left:0;width:1080px;background:url(foto-sled.jpg) center/cover;filter:grayscale(.35) contrast(1.05)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d0d0d 0%,rgba(13,13,13,0) 30%,rgba(13,13,13,.1) 55%,#0d0d0d 100%)}
+.z{position:absolute;left:80px;right:80px;z-index:2}
+.tag{display:inline-block;background:#CCFF00;color:#0d0d0d;font-weight:800;font-size:28px;letter-spacing:4px;padding:9px 20px;text-transform:uppercase}
+.h{font-family:'Bebas Neue';line-height:.86;letter-spacing:1px}
+.l{color:#CCFF00}
+.q{font-size:40px;font-weight:700;text-transform:uppercase;letter-spacing:2px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.s{background:rgba(13,13,13,.82);border:2px solid #2c2c2c;padding:16px 18px}
+.s i{font-style:normal;font-family:'Bebas Neue';color:#CCFF00;font-size:44px;line-height:1;display:block}
+.s b{display:block;font-size:30px;font-weight:800;text-transform:uppercase;line-height:1.02;margin-top:4px}
+.s small{display:block;color:#bbb;font-size:22px;font-weight:600;margin-top:4px;line-height:1.1}
+.info{display:flex;gap:12px}
+.info div{flex:1;border:2px solid #CCFF00;padding:12px 18px;background:rgba(13,13,13,.82)}
+.info small{display:block;color:#bbb;font-size:20px;letter-spacing:3px;text-transform:uppercase;font-weight:600}
+.info b{font-family:'Bebas Neue';font-size:44px;font-weight:400;letter-spacing:1px;line-height:1.05}
+.cta{background:#CCFF00;color:#0d0d0d;padding:20px 26px;display:flex;justify-content:space-between;align-items:center}
+.cta b{font-family:'Bebas Neue';font-size:52px;font-weight:400;letter-spacing:2px;line-height:1}
+.cta span{font-size:30px;font-weight:800;text-align:right;line-height:1.05}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #222;padding-top:20px;color:#bbb;font-size:22px;letter-spacing:2px;font-weight:600;text-transform:uppercase}
+.foot b{color:#fff;font-size:32px;letter-spacing:1px;display:block;text-transform:none}
+.foot em{font-style:normal;color:#CCFF00}
+/* ranking */
+.rk{height:1527px;padding:80px;background:#fff;color:#0d0d0d}
+.rk .tag{background:#0d0d0d;color:#CCFF00}
+.rk .h .l{color:#0d0d0d;background:#CCFF00;padding:0 14px;display:inline-block;line-height:1}
+.rk table{margin-top:40px!important}
+.rk th{background:#0d0d0d!important;color:#CCFF00!important}
+.rk td{border-bottom:2px solid #cfcfcf!important}
+.rk td:first-child{color:#0d0d0d!important}
+.rk .foot{border-top-color:#ddd;color:#555}.rk .foot b{color:#0d0d0d}.rk .foot em{color:#0d0d0d;background:#CCFF00;padding:0 6px}
+.rk .note{color:#555!important}.rk .hl{color:#0d0d0d;background:#CCFF00;padding:0 8px}
+.rk table{width:100%;border-collapse:collapse;margin-top:26px}
+.rk th{background:#CCFF00;color:#0d0d0d;font-size:26px;letter-spacing:3px;text-transform:uppercase;padding:12px 14px;text-align:left}
+.rk td{border-bottom:2px solid #2a2a2a;height:66px;font-size:30px;padding:0 14px}
+.rk td:first-child{font-family:'Bebas Neue';color:#CCFF00;font-size:40px;width:90px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+</style></head><body>
+
+<!-- FEED -->
+<div class="f" id="feed" style="height:1350px">
+ <div class="photo" style="top:280px;height:760px"></div>
+ <div class="z" style="top:66px"><span class="tag">Stand HYROX · Estadio Israelita Maccabi</span>
+  <div class="h" style="font-size:176px;margin-top:18px">Prueba <span class="l">el sled</span></div></div>
+ <div class="z" style="top:300px"><div class="q">¿Cuánto te demoras en <span class="l">12,5 m</span>?</div></div>
+ <div class="z" style="top:850px">
+  <div class="steps">
+   <div class="s"><i>01</i><b>Empuja</b><small>Un carril de 12,5 m</small></div>
+   <div class="s"><i>02</i><b>Te tomamos el tiempo</b><small>Y entras al ranking</small></div>
+   <div class="s"><i>03</i><b>Ganas tu clase</b><small>de prueba HYROX</small></div>
+  </div>
+  <div class="cta" style="margin-top:14px"><b>[DÍA] · [HORA]</b><span>[LUGAR DEL ESTADIO]<br>Abierto a todos los socios</span></div>
+ </div>
+ <div class="z" style="top:1205px"><div class="foot"><div><b>@luis_casali</b>CF-L3 · CCFT · USAW L1 · HYROX Official Coach</div><div>Nueva rama HYROX<br><em>CrossTrain EIM</em></div></div></div>
+</div>
+
+<!-- STORY -->
+<div class="f" id="story" style="height:1920px">
+ <div class="photo" style="top:620px;height:900px"></div>
+ <div class="z" style="top:150px"><span class="tag">Stand HYROX · EIM</span>
+  <div class="q" style="margin-top:30px;color:#bbb">¿Cuánto te demoras en 12,5 m?</div>
+  <div class="h" style="font-size:250px;margin-top:6px">Prueba<br><span class="l">el sled</span></div></div>
+ <div class="z" style="top:1310px">
+  <div class="steps">
+   <div class="s"><i>01</i><b>Empuja</b><small>12,5 m</small></div>
+   <div class="s"><i>02</i><b>Ranking</b><small>Te tomamos el tiempo</small></div>
+   <div class="s"><i>03</i><b>Premio</b><small>Clase de prueba HYROX</small></div>
+  </div>
+  <div class="info" style="margin-top:12px"><div><small>Cuándo</small><b>[DÍA] · [HORA]</b></div><div><small>Dónde</small><b>[LUGAR]</b></div></div>
+ </div>
+ <div class="z" style="top:1700px"><div class="foot"><div><b>@luis_casali</b>CF-L3 · CCFT · USAW L1 · HYROX Official Coach</div><div>Nueva rama HYROX<br><em>CrossTrain EIM</em></div></div></div>
+</div>
+
+<!-- RANKING (impresión A3, proporción 1080x1527) -->
+<div class="f rk" id="ranking">
+ <span class="tag">Prueba el sled · 12,5 m</span>
+ <div class="h" style="font-size:150px;margin-top:16px">Ranking <span class="l">del día</span></div>
+ <div class="cols">
+  <table><tr><th>#</th><th>Mujeres</th><th>Tiempo</th></tr>
+   <tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr><tr><td>6</td><td></td><td></td></tr><tr><td>7</td><td></td><td></td></tr><tr><td>8</td><td></td><td></td></tr><tr><td>9</td><td></td><td></td></tr><tr><td>10</td><td></td><td></td></tr><tr><td>11</td><td></td><td></td></tr><tr><td>12</td><td></td><td></td></tr></table>
+  <table><tr><th>#</th><th>Hombres</th><th>Tiempo</th></tr>
+   <tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr><tr><td>6</td><td></td><td></td></tr><tr><td>7</td><td></td><td></td></tr><tr><td>8</td><td></td><td></td></tr><tr><td>9</td><td></td><td></td></tr><tr><td>10</td><td></td><td></td></tr><tr><td>11</td><td></td><td></td></tr><tr><td>12</td><td></td><td></td></tr></table>
+ </div>
+ <div class="note" style="margin-top:28px;line-height:1.5;font-size:30px;font-weight:700;color:#bbb;text-transform:uppercase;letter-spacing:2px">Carga: mujeres [__] kg · hombres [__] kg<br><span class="hl">Nueva rama HYROX · Lun y Mié 18:30 · Mar y Jue 13:15</span></div>
+ <div class="foot" style="position:absolute;left:80px;right:80px;bottom:60px"><div><b>@luis_casali</b>CF-L3 · CCFT · USAW L1 · HYROX Official Coach</div><div>Reserva tu clase de prueba<br><em>WhatsApp +56 9 7709 5712</em></div></div>
+</div>
+</body></html>
