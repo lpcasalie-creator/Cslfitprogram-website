@@ -1565,7 +1565,21 @@
     @media (max-width: 1000px) { .merch-caps-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 640px) { .merch-caps-grid { grid-template-columns: 1fr; } }
 
-    .merch-patches-grid { grid-template-columns: repeat(4, 1fr); }
+    .merch-patches-grid { grid-template-columns: repeat(5, 1fr); }
+    .merch-grid4 { grid-template-columns: repeat(4, 1fr); }
+    .merch-drop02 .merch-grid3 { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 1000px) { .merch-grid4, .merch-drop02 .merch-grid3 { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .merch-grid4 { grid-template-columns: 1fr 1fr; gap: 0.8rem; } .merch-grid4 .merch-cap-body p { display: none; } .merch-grid4 .merch-cap-body h3 { font-size: 1.15rem; } .merch-grid4 .merch-cap-cta { font-size: 0.7rem; padding: 0.6rem 0.4rem; margin-top: auto; } }
+    .merch-nav { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 2.2rem; }
+    .merch-nav a { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.65rem 0.95rem; border: 1px solid var(--border); background: var(--dark); color: var(--text); text-decoration: none; font-family: var(--font-condensed); font-weight: 700; font-size: 1rem; letter-spacing: 0.04em; text-transform: uppercase; transition: border-color 0.2s; }
+    .merch-nav a span { font-size: 0.68rem; letter-spacing: 0.14em; color: #999; font-weight: 600; }
+    .merch-nav a.is-now { border-color: var(--accent); }
+    .merch-nav a.is-now span { color: var(--accent); }
+    .merch-nav a:hover { border-color: var(--accent); }
+    .merch-block-title { margin-bottom: 1rem; }
+    @media (min-width: 1001px) { .merch-patches-grid .merch-cap-cta { font-size: 0.74rem; letter-spacing: 0.08em; padding: 0.7rem 0.4rem; } }
+    #merch [id] { scroll-margin-top: 90px; }
+    @media (max-width: 640px) { .merch-nav { display: grid; grid-template-columns: 1fr 1fr; } .merch-nav a { font-size: 0.9rem; padding: 0.55rem 0.7rem; } }
     @media (max-width: 1000px) { .merch-patches-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 640px) { .merch-patches-grid { grid-template-columns: 1fr 1fr; gap: 0.8rem; } .merch-patches-grid .merch-cap-body p { display: none; } .merch-patches-grid .merch-cap-body h3 { font-size: 1.15rem; } .merch-patches-grid .merch-cap-cta { font-size: 0.7rem; padding: 0.6rem 0.4rem; margin-top: auto; } }
 
@@ -2505,8 +2519,17 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
 
 <!-- MERCH -->
 <section id="merch" data-estado="pronto" data-cierre="">
-  <p class="section-label">Merch oficial · Drop 01</p>
-  <h2 class="section-title">Skull<br><em>&amp; Bones</em></h2>
+  <p class="section-label">Merch oficial</p>
+  <h2 class="section-title">Merch<br><em>CSL-FIT</em></h2>
+  <div class="merch-nav" role="navigation" aria-label="Catálogo de merch">
+    <a href="#merch-drop01" class="is-now"><span>Drop 01 · preventa</span>Skull &amp; Bones</a>
+    <a href="#merch-drop02"><span>Drop 02 · próximamente</span>3 poleras</a>
+    <a href="#merch-hybrid"><span>Drop 02 · próximamente</span>Línea CSL Hybrid</a>
+    <a href="#merch-jockeys"><span>Próximamente</span>4 jockeys</a>
+    <a href="#merch-parches"><span>Próximamente</span>5 parches</a>
+    <a href="#merch-mas"><span>Más adelante</span>3 poleras</a>
+  </div>
+  <p class="merch-archive-title merch-block-title" id="merch-drop01">Drop 01 · Skull &amp; Bones</p>
   <div class="merch-presale">
     <span class="merch-presale-dot"></span>
     <p><strong data-merch-titulo>Próximamente · lista de espera abierta.</strong> <span data-merch-texto>Se produce solo lo que se reserva. Elige tu talla, súmate a la lista de espera y tendrás 24 horas de acceso anticipado al precio de preventa.</span></p>
@@ -2561,7 +2584,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       <p><small>Medidas aproximadas de referencia. Se confirman con la polera definitiva antes de producir.</small></p>
     </div>
   </details>
-  <div class="merch-soon merch-caps merch-drop02">
+  <div class="merch-soon merch-caps merch-drop02" id="merch-drop02">
     <p class="merch-archive-title">Drop 02 · Próximamente</p>
     <p class="merch-caps-intro">Tres poleras y la nueva línea CSL Hybrid para el próximo drop. Súmate a la lista de lo que quieras: se produce primero lo que junte más interesados.</p>
     <div class="merch-caps-grid">
@@ -2589,7 +2612,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
           <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
         </div>
       </article>
-      <article class="merch-cap" data-polera="CSL Hybrid" data-linea>
+      <article class="merch-cap" data-polera="CSL Hybrid" data-linea id="merch-hybrid">
         <img src="assets/images/merch-hybrid-linea.webp" loading="lazy" alt="Línea CSL Hybrid: polera negra con CSL Endurance 8 × 1 km + 8 stations en la espalda, musculosa, jockey running bordado y parche velcro" />
         <div class="merch-cap-body">
           <h3>Línea CSL Hybrid</h3>
@@ -2599,10 +2622,10 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </article>
     </div>
   </div>
-  <div class="merch-soon merch-caps">
-    <p class="merch-archive-title">Jockeys trucker · Próximamente</p>
-    <p class="merch-caps-intro">Tres modelos con bordado y parche, malla atrás y cierre snapback. Precio por confirmar: súmate a la lista y te aviso primero.</p>
-    <div class="merch-caps-grid">
+  <div class="merch-soon merch-caps" id="merch-jockeys">
+    <p class="merch-archive-title">Jockeys · Próximamente</p>
+    <p class="merch-caps-intro">Cuatro modelos: tres trucker con malla atrás y cierre snapback, y uno running, liviano y perforado, para correr. Precio por confirmar: súmate a la lista y te aviso primero.</p>
+    <div class="merch-caps-grid merch-grid4">
       <article class="merch-cap" data-cap="Parche CSL">
         <img src="assets/images/merch-jockey-parche-csl.webp" loading="lazy" alt="Jockey trucker gris carbón con malla negra y parche redondo tejido con el isotipo CSL" />
         <div class="merch-cap-body">
@@ -2627,11 +2650,19 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
           <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
         </div>
       </article>
+      <article class="merch-cap" data-cap="CSL Hybrid running">
+        <img src="assets/images/merch-jockey-hybrid.webp" loading="lazy" alt="Jockey negro con CSL HYBRID bordado en blanco y una barra lima" />
+        <div class="merch-cap-body">
+          <h3>CSL Hybrid running</h3>
+          <p>Bordado CSL HYBRID con barra lima. Liviano y perforado, con hebilla atrás.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
     </div>
   </div>
-  <div class="merch-soon merch-caps">
+  <div class="merch-soon merch-caps" id="merch-parches">
     <p class="merch-archive-title">Parches con velcro · Próximamente</p>
-    <p class="merch-caps-intro">Cuatro parches para mochila, chaqueta o jockey con panel de velcro. Precio por confirmar: súmate a la lista y te aviso primero.</p>
+    <p class="merch-caps-intro">Cinco parches para mochila, chaqueta o jockey con panel de velcro. Precio por confirmar: súmate a la lista y te aviso primero.</p>
     <div class="merch-caps-grid merch-patches-grid">
       <article class="merch-cap" data-parche="Isotipo CSL">
         <img src="assets/images/merch-parche-isotipo.webp" loading="lazy" alt="Parche redondo con el isotipo CSL en negro, blanco y lima" />
@@ -2665,14 +2696,44 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
           <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
         </div>
       </article>
+      <article class="merch-cap" data-parche="CSL Hybrid">
+        <img src="assets/images/merch-parche-hybrid.webp" loading="lazy" alt="Parche rectangular negro con borde lima: CSL HYBRID y 8 × 1 km + 8 stations" />
+        <div class="merch-cap-body">
+          <h3>CSL Hybrid</h3>
+          <p>Rectangular de 9 × 5 cm. Negro con borde lima: 8 × 1 km + 8 stations.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
     </div>
   </div>
-  <div class="merch-soon">
+  <div class="merch-soon merch-caps merch-drop02" id="merch-mas">
     <p class="merch-archive-title">Más adelante</p>
-    <div class="merch-soon-grid">
-      <figure><img src="assets/images/merch-prox-stacked.webp" loading="lazy" alt="Polera Stacked Weightlifting, próximo drop" /><figcaption>Stacked Weightlifting</figcaption></figure>
-      <figure><img src="assets/images/merch-prox-athlete.webp" loading="lazy" alt="Polera Athlete, próximo drop" /><figcaption>Athlete</figcaption></figure>
-      <figure><img src="assets/images/merch-prox-guard.webp" loading="lazy" alt="Polera Guard Your Life, próximo drop" /><figcaption>Guard Your Life</figcaption></figure>
+    <p class="merch-caps-intro">Diseños listos para los drops siguientes. Si alguno te gusta, súmate a su lista: los que junten más interesados se adelantan.</p>
+    <div class="merch-caps-grid merch-grid3">
+      <article class="merch-cap" data-polera="Stacked Weightlifting" data-drop="próximo drop">
+        <img src="assets/images/merch-stacked.webp" loading="lazy" alt="Polera negra Stacked Weightlifting: CSL Program Weightlifting al frente y el sello CSL en la espalda" />
+        <div class="merch-cap-body">
+          <h3>Stacked Weightlifting</h3>
+          <p>CSL Program Weightlifting al frente y el sello CSL en la espalda. Negro.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+      <article class="merch-cap" data-polera="Athlete" data-drop="próximo drop">
+        <img src="assets/images/merch-athlete.webp" loading="lazy" alt="Polera gris acid wash con ATHLETE y CSL Program al frente" />
+        <div class="merch-cap-body">
+          <h3>Athlete</h3>
+          <p>ATHLETE y CSL Program al frente, un guiño a la polera de 2019. Gris acid wash.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
+      <article class="merch-cap" data-polera="Guard Your Life" data-drop="próximo drop">
+        <img src="assets/images/merch-guard.webp" loading="lazy" alt="Polera negra Guard Your Life con una cruz lima y CSL-FIT al frente" />
+        <div class="merch-cap-body">
+          <h3>Guard Your Life</h3>
+          <p>Guard Your Life en arco, cruz lima y CSL-FIT al frente. Negro.</p>
+          <a href="https://wa.me/56977095712" class="merch-cap-cta" target="_blank" rel="noopener">Avísame cuando salga →</a>
+        </div>
+      </article>
     </div>
   </div>
   <div class="merch-archive">
@@ -2924,10 +2985,11 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       const link = card.querySelector('.merch-cap-cta'); const modelo = card.dataset.polera;
       link.href = WA + encodeURIComponent('linea' in card.dataset
         ? `Hola Luis, quiero estar en la lista de espera de la línea ${modelo} (Drop 02). Me interesa: polera / musculosa / jockey / parche (deja las que quieras).`
-        : `Hola Luis, quiero estar en la lista de espera de la polera ${modelo} (Drop 02). Avísame cuando salga.`);
+        : `Hola Luis, quiero estar en la lista de espera de la polera ${modelo} (${card.dataset.drop || 'Drop 02'}). Avísame cuando salga.`);
+      const tipo = card.dataset.drop ? 'lista_espera_mas_adelante' : 'lista_espera_drop02';
       link.addEventListener('click', () => {
-        if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_drop02', item_name: 'Polera ' + modelo });
-        if (window.fbq) fbq('track', 'Lead', { content_name: 'Polera ' + modelo, content_category: 'lista_espera_drop02' });
+        if (window.gtag) gtag('event', 'generate_lead', { lead_type: tipo, item_name: 'Polera ' + modelo });
+        if (window.fbq) fbq('track', 'Lead', { content_name: 'Polera ' + modelo, content_category: tipo });
       });
     });
 
