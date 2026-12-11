@@ -56,6 +56,7 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
 .cfoot{position:absolute;left:20mm;right:20mm;bottom:20mm;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #333;padding-top:5mm;font-family:'Barlow Condensed';text-transform:uppercase;letter-spacing:1.5px;color:#bbb;font-size:10pt;font-weight:600}
 .cfoot b{display:block;color:#fff;font-size:16pt;letter-spacing:.5px}
 .cfoot em{font-style:normal;color:#CCFF00}
+.tight td,.tight th{padding:1.7mm 3mm}.tight .cards{margin:2mm 0 3mm}.tight h3{margin:3.5mm 0 1.5mm}.tight .box{margin:2mm 0 0}
 </style></head><body>
 
 <!-- 1 PORTADA -->
@@ -102,7 +103,7 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
 </section>
 
 <!-- 3 PLANES -->
-<section class="pg">
+<section class="pg tight">
  <h2><span class="n">03</span>Planes y precios</h2>
  <p>Todos los planes son <b>anuales</b> y dan acceso a las 4 clases semanales de su rama. Los valores están en UF para que se ajusten solos con la inflación.</p>
  <div class="cards">
@@ -112,24 +113,24 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
  </div>
  <p class="small muted">Montos en pesos calculados con una UF de referencia de $41.500. Al cobrar se usa el valor de la UF del día de pago.</p>
 
- <h3>Precio de socio fundador (primeros 30 días)</h3>
+ <h3 style="margin-top:3mm">Precio de socio fundador (primeros 30 días)</h3>
  <table>
   <tr><th>Plan</th><th class="num">Fundador</th><th class="num">Regular</th></tr>
   <tr><td>HYROX anual</td><td class="num"><span class="hl">8 UF</span></td><td class="num">9 UF</td></tr>
   <tr><td>Upgrade para alumnos CrossFit</td><td class="num"><span class="hl">4 UF</span></td><td class="num">5 UF</td></tr>
   <tr><td>Combo CrossFit + HYROX (nuevos)</td><td class="num">20 UF</td><td class="num">20 UF</td></tr>
  </table>
- <p>El precio fundador le pone una fecha límite real a la decisión y premia a los primeros en entrar. Los fundadores reciben además una polera "HYROX EIM · Founding Member".</p>
+ <p class="small muted">Los fundadores reciben además una polera "HYROX EIM · Founding Member".</p>
 
- <h3>Cómo se ve por clase</h3>
- <p>Con una asistencia de 2 clases por semana durante 48 semanas (96 clases al año):</p>
+ <h3>Fundamento del precio: proporción con CrossFit</h3>
  <table>
-  <tr><th>Plan</th><th class="num">Valor por clase</th></tr>
-  <tr><td>HYROX anual (9 UF)</td><td class="num">≈ 0,094 UF · $3.900</td></tr>
-  <tr><td>Upgrade para alumnos CrossFit (5 UF)</td><td class="num">≈ 0,052 UF · $2.200</td></tr>
+  <tr><th>Criterio</th><th class="num">CrossFit · 15 UF · 22 h</th><th class="num">HYROX · 9 UF · 4 h</th></tr>
+  <tr><td>Valor por hora ofrecida en el horario</td><td class="num">0,68 UF</td><td class="num">2,25 UF</td></tr>
+  <tr><td>Asistencia de un alumno tipo</td><td class="num">3 clases/sem · 144/año</td><td class="num">2 clases/sem · 96/año</td></tr>
+  <tr><td><b>Valor por clase asistida</b></td><td class="num"><b>0,104 UF · $4.300</b></td><td class="num"><b>0,094 UF · $3.900</b></td></tr>
  </table>
-
- <div class="box"><b>Regla de coherencia entre planes.</b> El combo para socios nuevos (20 UF) debe costar lo mismo que <b>CrossFit anual + upgrade</b>. Así, quien ya es alumno de CrossFit nunca paga más que alguien nuevo por las mismas dos ramas. Con el upgrade en 5 UF, esto funciona si el <b>CrossFit anual vale cerca de 15 UF</b>. Si el valor actual es distinto, conviene ajustar el combo a <span class="hl">[CrossFit anual] + 5 UF</span>.</div>
+ <p>El alumno no paga por las horas que aparecen en el horario, sino por las clases a las que realmente va. De las 22 horas de CrossFit, un alumno tipo usa 3 a la semana; de las 4 de HYROX, usa 2. <b>Medido por clase asistida, HYROX a 9 UF queda un 10 % por debajo de CrossFit</b>, aunque usa equipamiento específico y trabaja con un cupo más acotado. Un precio proporcional solo a las horas (2,7 UF) no cubriría el equipamiento ni la clase especializada.</p>
+ <div class="box"><b>Coherencia entre planes.</b> CrossFit anual (15 UF) + upgrade (5 UF) = <b>combo 20 UF</b>. El alumno actual y el socio nuevo pagan lo mismo por las dos ramas, con 4 UF de ahorro frente a contratarlas por separado (24 UF). El precio se revisará cuando la rama crezca a 6 clases semanales.</div>
  <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>3</span></div>
 </section>
 
@@ -188,7 +189,7 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
 
  <h2 style="margin-top:4mm"><span class="n">08</span>Próximos pasos</h2>
  <ol style="margin-left:5mm">
-  <li>Reunión de revisión de esta propuesta y validación del precio de CrossFit anual (para fijar el combo).</li>
+  <li>Reunión de revisión de esta propuesta.</li>
   <li>Aprobación de planes, inversión y fecha de lanzamiento.</li>
   <li>Compra del equipamiento (plazo estimado de 1 a 2 semanas, según stock).</li>
   <li>Puesta en marcha del plan de lanzamiento.</li>
