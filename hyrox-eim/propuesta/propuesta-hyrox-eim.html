@@ -164,16 +164,25 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
 <section class="pg tight">
  <h2><span class="n">06</span>Cuánto paga el alumno por clase</h2>
  <p><b>Regla:</b> una clase al día por rama. El año se calcula con <b>48 semanas</b> (se descuentan vacaciones y feriados). Mes = precio anual ÷ 12. Semana = precio anual ÷ 48.</p>
- <h3>Si viene todos los días que puede</h3>
+ <h3>Si viene todos los días que puede (cada clase dura 1 hora)</h3>
  <table style="font-size:9.2pt">
-  <tr><th>Plan</th><th class="num">Anual</th><th class="num">Días/sem</th><th class="num">Clases/año</th><th class="num">Al mes</th><th class="num">Semana</th><th class="num">Por clase</th></tr>
-  <tr><td><b>CrossFit</b></td><td class="num">15 UF · $622.500</td><td class="num">6</td><td class="num">6 × 48 = 288</td><td class="num">$51.875</td><td class="num">$12.969</td><td class="num"><b>$2.161</b></td></tr>
-  <tr><td><b>HYROX</b></td><td class="num">9 UF · $373.500</td><td class="num">4</td><td class="num">4 × 48 = 192</td><td class="num">$31.125</td><td class="num">$7.781</td><td class="num"><b>$1.945</b></td></tr>
-  <tr><td style="white-space:nowrap"><b>Suma HYROX</b>*</td><td class="num">+5 UF · $207.500</td><td class="num">4</td><td class="num">4 × 48 = 192</td><td class="num">$17.292</td><td class="num">$4.323</td><td class="num"><b>$1.081</b></td></tr>
-  <tr><td style="white-space:nowrap"><b>Plan conjunto</b></td><td class="num">20 UF · $830.000</td><td class="num">6 + 4 = 10</td><td class="num">10 × 48 = 480</td><td class="num">$69.167</td><td class="num">$17.292</td><td class="num"><b>$1.729</b></td></tr>
+  <tr><th>Socio</th><th class="num">Paga al año</th><th class="num">Clases/sem</th><th class="num">Clases/año</th><th class="num">Al mes</th><th class="num">Por clase</th></tr>
+  <tr><td>Solo CrossFit</td><td class="num">15 UF · $622.500</td><td class="num">6</td><td class="num">288</td><td class="num">$51.875</td><td class="num"><b>$2.161</b></td></tr>
+  <tr><td>Solo HYROX</td><td class="num">9 UF · $373.500</td><td class="num">4</td><td class="num">192</td><td class="num">$31.125</td><td class="num"><b>$1.945</b></td></tr>
+  <tr><td>Alumno CrossFit que suma HYROX</td><td class="num">15 + 5 = 20 UF · $830.000</td><td class="num">6 + 4 = 10</td><td class="num">480</td><td class="num">$69.167</td><td class="num"><b>$1.729</b></td></tr>
+  <tr><td>Socio nuevo en plan conjunto</td><td class="num">20 UF · $830.000</td><td class="num">6 + 4 = 10</td><td class="num">480</td><td class="num">$69.167</td><td class="num"><b>$1.729</b></td></tr>
  </table>
- <p class="small muted">* Solo los 5 UF que paga el alumno de CrossFit por sumar HYROX. CrossFit: lunes a sábado. HYROX: lunes a jueves. Plan conjunto: 6 clases de CrossFit + 4 de HYROX.</p>
- <p>El plan conjunto es el de <b>menor valor por clase</b> ($1.729): suma las clases de las dos ramas por menos de lo que costarían por separado. El cálculo supone que el socio del plan conjunto puede ir a CrossFit y a HYROX el mismo día (una clase de cada rama).</p>
+
+ <div style="background:#0d0d0d;color:#fff;padding:5mm 6mm;margin:3mm 0 3mm">
+  <div class="bc" style="color:#CCFF00;font-weight:800;font-size:13pt;letter-spacing:1px;margin-bottom:2.5mm">Ejemplo: alumno de CrossFit que suma HYROX</div>
+  <table style="margin:0;color:#fff;font-size:9.6pt">
+   <tr><td style="border-color:#333;color:#bbb">Hoy, solo CrossFit</td><td class="num" style="border-color:#333">15 UF ($622.500) ÷ 288 clases</td><td class="num" style="border-color:#333"><b>$2.161 por clase</b></td></tr>
+   <tr><td style="border-color:#333;color:#bbb">Las clases de HYROX que suma</td><td class="num" style="border-color:#333">5 UF ($207.500) ÷ 192 clases</td><td class="num" style="border-color:#333"><b>$1.081 por clase</b></td></tr>
+   <tr><td style="border-color:#333;color:#bbb">Con CrossFit + HYROX</td><td class="num" style="border-color:#333">20 UF ($830.000) ÷ 480 clases</td><td class="num" style="border-color:#333"><b style="color:#CCFF00">$1.729 por clase</b></td></tr>
+  </table>
+  <div style="margin-top:3mm;font-size:10pt">Paga <b style="color:#CCFF00">33 % más</b> (de 15 a 20 UF) y puede ir a <b style="color:#CCFF00">67 % más clases</b> (de 288 a 480 al año). <b>Cada clase le sale un 20 % más barata.</b></div>
+ </div>
+ <p class="small muted">Año de 48 semanas. CrossFit: lunes a sábado. HYROX: lunes a jueves. Supone que quien tiene las dos ramas puede ir a CrossFit y a HYROX el mismo día (una clase de cada una).</p>
  <h3>Si viene menos días</h3>
  <table>
   <tr><th>Clases por semana</th><th class="num">1</th><th class="num">2</th><th class="num">3</th><th class="num">4</th><th class="num">5</th><th class="num">6</th></tr>
