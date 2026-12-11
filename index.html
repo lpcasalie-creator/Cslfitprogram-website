@@ -618,6 +618,69 @@
 
     .curso .prog-cta { margin-top: auto; padding-top: 1.8rem; align-self: flex-start; }
 
+    .curso-precio {
+      border-top: 1px solid var(--border);
+      margin-top: 1.3rem;
+      padding-top: 1.1rem;
+    }
+
+    .cp-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.3rem 0;
+    }
+
+    .cp-k {
+      font-family: var(--font-condensed);
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #888;
+    }
+
+    .cp-v {
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #C8C8C8;
+      white-space: nowrap;
+    }
+
+    .cp-row.cp-early .cp-k { color: var(--accent); }
+    .cp-row.cp-early .cp-v { color: var(--accent); font-size: 1.3rem; }
+
+    .curso-datos {
+      list-style: none;
+      margin: 1.1rem 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .curso-datos li {
+      font-size: 0.84rem;
+      color: #9A9A9A;
+      line-height: 1.5;
+      display: flex;
+      gap: 0.55rem;
+    }
+
+    .curso-datos li b {
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #6F6F6F;
+      flex: none;
+      min-width: 5.6rem;
+      padding-top: 0.08rem;
+    }
+
     .curso-sede-box {
       border: 1px solid var(--border);
       border-left: 3px solid var(--accent);
@@ -2414,8 +2477,16 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </div>
       <div class="curso-dia">20–21</div>
       <div class="curso-mes">Marzo 2027</div>
-      <p class="curso-sede">Quito · <b>Naru CrossFit</b></p>
-      <p class="curso-idioma">100% en español</p>
+      <p class="curso-sede">Quito · <b>Naru CrossFit</b><br>Av. 10 de Agosto N33-83 y Rumipamba</p>
+      <div class="curso-precio" data-early-hasta="2027-02-07">
+        <div class="cp-row cp-early"><span class="cp-k">Hasta el 7 de febrero</span><span class="cp-v">USD 535,50</span></div>
+        <div class="cp-row"><span class="cp-k cp-normal">Precio normal</span><span class="cp-v">USD 595</span></div>
+      </div>
+      <ul class="curso-datos">
+        <li><b>Requisito</b><span>Haber hecho el Curso de Halterofilia Burgener</span></li>
+        <li><b>Acredita</b><span>14 CEUs al completarlo</span></li>
+        <li><b>Idioma</b><span>100% en español</span></li>
+      </ul>
       <a href="https://wa.me/56977095712?text=Hola%20Luis,%20me%20interesa%20el%20curso%20Burgener%20Nivel%202%20en%20Quito" data-programa="Curso Burgener L2 · Quito" class="prog-cta" target="_blank">Consultar por WhatsApp →</a>
     </article>
 
@@ -2427,7 +2498,12 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       <div class="curso-dia">3–4</div>
       <div class="curso-mes">Abril 2027</div>
       <p class="curso-sede">Santiago · <b>Nirvana CrossFit</b></p>
-      <p class="curso-idioma">100% en español</p>
+      <!-- Falta confirmar el valor de Santiago en burgenerstrength.com -->
+      <ul class="curso-datos" style="margin-top:1.3rem">
+        <li><b>Requisito</b><span>Haber hecho el Curso de Halterofilia Burgener</span></li>
+        <li><b>Acredita</b><span>14 CEUs al completarlo</span></li>
+        <li><b>Idioma</b><span>100% en español</span></li>
+      </ul>
       <a href="https://wa.me/56977095712?text=Hola%20Luis,%20me%20interesa%20el%20curso%20Burgener%20Nivel%202%20en%20Santiago" data-programa="Curso Burgener L2 · Santiago" class="prog-cta" target="_blank">Consultar por WhatsApp →</a>
     </article>
 
@@ -3180,6 +3256,17 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       pack.addEventListener('click', () => track(tipo, 'Pack 2 poleras', PACK));
     }
   })();
+
+  // El precio anticipado desaparece solo el día que vence, para que la web
+  // no siga ofreciendo un descuento que ya no existe.
+  document.querySelectorAll('[data-early-hasta]').forEach(caja => {
+    const limite = new Date(caja.dataset.earlyHasta + 'T23:59:59');
+    if (isNaN(limite) || new Date() <= limite) return;
+    const fila = caja.querySelector('.cp-early');
+    if (fila) fila.remove();
+    const etiqueta = caja.querySelector('.cp-normal');
+    if (etiqueta) etiqueta.textContent = 'Valor';
+  });
 
   document.querySelectorAll('a[data-programa]').forEach(link => {
     link.addEventListener('click', function() {
