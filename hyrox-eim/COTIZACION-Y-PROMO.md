@@ -60,7 +60,7 @@ Precios referenciales obtenidos de las webs de los proveedores en diciembre de 2
 
 ### Acciones de mayor impacto (primeras 2 semanas)
 1. **Stand "Prueba el sled" en el estadio.** Un sábado o domingo, en la hora de más público, se pone la pista de turf y un trineo en una zona de paso. Cada persona empuja un carril de 12,5 m, se le toma el tiempo y queda en una tabla. Quien deja su WhatsApp recibe una clase de prueba. Es la acción que más leads genera, porque llega a socios que no van al box.
-2. **Precio de socio fundador.** Los primeros 20 inscritos mantienen el precio de lanzamiento y reciben una polera "HYROX EIM · Founding Member" (con tu merch CSL-FIT). Le pone fecha límite real a la decisión.
+2. **Polera para los primeros inscritos.** Los primeros 20 inscritos reciben una polera "HYROX EIM · Founding Member" (con tu merch CSL-FIT). No cambia el precio: es un reconocimiento que genera urgencia y contenido.
 3. **"Trae a tu dupla".** HYROX Doubles es la puerta de entrada más fácil. Ofrecer un precio por pareja (amigos, matrimonios, padre e hijo) y armar desde el inicio el objetivo de "correr juntos un HYROX".
 4. **HYROX Finisher en las clases de CrossFit.** Durante la semana de lanzamiento, cerrar algunas clases de CrossFit con 5 minutos de estaciones HYROX. Esos alumnos ya están en el box: es la conversión más barata.
 5. **Ramas del estadio.** Ofrecer una clase exclusiva para las ramas de running, triatlón, fútbol, básquetbol, pádel y tenis, presentada como preparación física complementaria. Basta con hablar con un entrenador de cada rama para conseguir un grupo completo.
@@ -91,7 +91,7 @@ Siempre con alumnos reales del EIM y con su autorización. **Mientras no tengas 
 | Semana | Acción |
 |---|---|
 | -2 | Teaser, comunidad de WhatsApp abierta y reunión con los entrenadores de las ramas |
-| -1 | Llega el equipo (unboxing), post con el flyer y el carrusel de formato, y apertura de los cupos de socio fundador |
+| -1 | Llega el equipo (unboxing), post con el flyer y el carrusel de formato, y apertura de inscripciones |
 | 0 | Stand "Prueba el sled" el fin de semana y entrenamiento de lanzamiento |
 | 1 | Benchmark, HYROX Finisher en las clases de CrossFit y primer desafío semanal |
 | 2–7 | Desafío semanal, tips de coach, reels de alumnos y referidos |
