@@ -56,7 +56,7 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
 .cfoot{position:absolute;left:20mm;right:20mm;bottom:20mm;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #333;padding-top:5mm;font-family:'Barlow Condensed';text-transform:uppercase;letter-spacing:1.5px;color:#bbb;font-size:10pt;font-weight:600}
 .cfoot b{display:block;color:#fff;font-size:16pt;letter-spacing:.5px}
 .cfoot em{font-style:normal;color:#CCFF00}
-.tight td,.tight th{padding:1.7mm 3mm}.tight .cards{margin:2mm 0 3mm}.tight h3{margin:3.5mm 0 1.5mm}.tight .box{margin:2mm 0 0}
+.tight td,.tight th{padding:1.7mm 3mm}.tight .cards{margin:2mm 0 3mm}.tight h3{margin:3.5mm 0 1.5mm}.tight .box{margin:2mm 0 0}.tight .card .p{font-size:32pt}.tight .card .t{min-height:0}.tight p{margin-bottom:2mm}
 </style></head><body>
 
 <!-- 1 PORTADA -->
@@ -70,12 +70,12 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
 <!-- 2 RESUMEN + FORMATO -->
 <section class="pg">
  <h2><span class="n">01</span>Resumen</h2>
- <p>Proponemos abrir la <b>Rama HYROX</b> dentro de CrossTrain EIM con <b>4 clases semanales</b>, un <b>plan anual</b> como producto principal y una <b>tarifa preferente para quienes ya están en CrossFit</b>. El objetivo es sumar socios nuevos al box y aumentar el valor que reciben los alumnos actuales, usando el mismo espacio y una inversión acotada en equipamiento.</p>
+ <p>Proponemos abrir la <b>Rama HYROX</b> dentro de CrossTrain EIM con <b>4 clases semanales</b> y un <b>plan anual de 9 UF</b>. Para quien quiera CrossFit y HYROX juntos, proponemos un <b>plan conjunto de 20 UF</b> en vez de los 24 UF que costarían ambas ramas por separado. El objetivo es sumar socios nuevos al box y aumentar el valor que reciben los alumnos actuales, usando el mismo espacio y una inversión acotada en equipamiento.</p>
  <div class="kpis">
-  <div class="kpi"><b>4</b><span>Clases por semana</span></div>
-  <div class="kpi"><b>9 UF</b><span>Plan anual HYROX</span></div>
-  <div class="kpi"><b>+5 UF</b><span>HYROX para alumnos CrossFit</span></div>
-  <div class="kpi"><b>20 UF</b><span>Plan anual CrossFit + HYROX</span></div>
+  <div class="kpi"><b>15 UF</b><span>CrossFit anual (precio actual)</span></div>
+  <div class="kpi"><b>9 UF</b><span>HYROX anual (nuevo)</span></div>
+  <div class="kpi"><b>24 UF</b><span>Ambas por separado</span></div>
+  <div class="kpi"><b>20 UF</b><span>Plan conjunto CrossFit + HYROX</span></div>
  </div>
 
  <h3>Qué es HYROX</h3>
@@ -105,53 +105,76 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
 <!-- 3 PLANES -->
 <section class="pg tight">
  <h2><span class="n">03</span>Planes y precios</h2>
- <p>Todos los planes son <b>anuales</b> y dan acceso a las 4 clases semanales de su rama. Los valores están en UF para que se ajusten solos con la inflación.</p>
- <div class="cards">
-  <div class="card"><div class="t">HYROX<br>anual</div><div class="p">9 <small>UF</small></div><div class="s">Para socios que se suman solo a HYROX</div><div class="f">≈ $373.500 al año<br>≈ $31.100 al mes</div></div>
-  <div class="card feat"><span class="badge">Alumnos CrossFit</span><div class="t">Upgrade<br>CrossFit + HYROX</div><div class="p">+5 <small>UF</small></div><div class="s">Para quien ya paga CrossFit anual</div><div class="f">≈ $207.500 al año<br>≈ $17.300 al mes</div></div>
-  <div class="card"><span class="badge">Mejor valor</span><div class="t">Combo anual<br>CrossFit + HYROX</div><div class="p">20 <small>UF</small></div><div class="s">Para quien entra nuevo a ambas ramas</div><div class="f">≈ $830.000 al año<br>≈ $69.200 al mes</div></div>
- </div>
- <p class="small muted">Montos en pesos calculados con una UF de referencia de $41.500. Al cobrar se usa el valor de la UF del día de pago.</p>
+ <p>Todos los planes son <b>anuales</b>, en UF.</p>
 
- <h3 style="margin-top:3mm">Precio de socio fundador (primeros 30 días)</h3>
+ <h3>Paso 1 · Precio de cada rama por separado</h3>
+ <div class="cards" style="grid-template-columns:1fr 1fr">
+  <div class="card"><div class="t">CrossFit anual<br><span class="muted" style="font-weight:600">Precio actual · sin cambios</span></div><div class="p">15 <small>UF</small></div><div class="s">22 horas de clase a la semana</div><div class="f">≈ $622.500 al año · ≈ $51.900 al mes</div></div>
+  <div class="card"><span class="badge">Nuevo</span><div class="t">HYROX anual<br><span class="muted" style="font-weight:600">Nueva rama</span></div><div class="p">9 <small>UF</small></div><div class="s">4 horas de clase a la semana</div><div class="f">≈ $373.500 al año · ≈ $31.100 al mes</div></div>
+ </div>
+ <p>Si una persona contratara las dos ramas por separado, pagaría <b>15 + 9 = 24 UF</b> al año. <span class="small muted">(Pesos con UF de referencia $41.500; al cobrar se usa la UF del día de pago.)</span></p>
+
+ <h3>Paso 2 · Plan conjunto CrossFit + HYROX</h3>
+ <div style="background:#0d0d0d;color:#fff;padding:5mm 6mm;margin:2mm 0 3mm;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:4mm">
+  <div><div class="bc" style="color:#bbb;font-weight:600;letter-spacing:1px">Por separado</div><div style="font-family:'Bebas Neue';font-size:30pt;line-height:1;text-decoration:line-through;color:#888">15 + 9 = 24 UF</div></div>
+  <div style="font-family:'Bebas Neue';font-size:30pt;color:#CCFF00">→</div>
+  <div><div class="bc" style="color:#bbb;font-weight:600;letter-spacing:1px">Plan conjunto</div><div style="font-family:'Bebas Neue';font-size:30pt;line-height:1">15 + <span style="color:#CCFF00">5</span> = <span style="color:#CCFF00">20 UF</span></div><div class="bc" style="color:#CCFF00;font-weight:700;font-size:10pt;letter-spacing:1px;margin-top:1mm">Ahorro de 4 UF al año</div></div>
+ </div>
+ <p>Quien tiene CrossFit suma HYROX por <b>5 UF</b> en vez de 9. El plan conjunto cuesta lo mismo para un alumno actual de CrossFit que para un socio nuevo.</p>
+
+ <h3>Paso 3 · Cuánto paga cada socio</h3>
+ <table>
+  <tr><th>Situación del socio</th><th>Plan</th><th class="num">Paga al año</th></tr>
+  <tr><td>Quiere solo CrossFit</td><td>CrossFit anual</td><td class="num">15 UF</td></tr>
+  <tr><td>Quiere solo HYROX</td><td>HYROX anual</td><td class="num"><b>9 UF</b></td></tr>
+  <tr><td>Ya paga CrossFit y quiere sumar HYROX</td><td>Suma HYROX con descuento</td><td class="num"><b>+5 UF</b> (total 20 UF)</td></tr>
+  <tr><td>Es nuevo y quiere las dos ramas</td><td>Plan conjunto</td><td class="num"><b>20 UF</b></td></tr>
+ </table>
+
+ <h3>Precio de socio fundador (primeros 30 días)</h3>
  <table>
   <tr><th>Plan</th><th class="num">Fundador</th><th class="num">Regular</th></tr>
   <tr><td>HYROX anual</td><td class="num"><span class="hl">8 UF</span></td><td class="num">9 UF</td></tr>
-  <tr><td>Upgrade para alumnos CrossFit</td><td class="num"><span class="hl">4 UF</span></td><td class="num">5 UF</td></tr>
-  <tr><td>Combo CrossFit + HYROX (nuevos)</td><td class="num">20 UF</td><td class="num">20 UF</td></tr>
+  <tr><td>Alumno CrossFit que suma HYROX</td><td class="num"><span class="hl">+4 UF</span> (total 19)</td><td class="num">+5 UF (total 20)</td></tr>
+  <tr><td>Plan conjunto para socios nuevos</td><td class="num"><span class="hl">19 UF</span></td><td class="num">20 UF</td></tr>
  </table>
  <p class="small muted">Los fundadores reciben además una polera "HYROX EIM · Founding Member".</p>
+ <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>3</span></div>
+</section>
 
- <h3>Fundamento del precio: proporción con CrossFit</h3>
+<!-- 3B FUNDAMENTO -->
+<section class="pg">
+ <h2><span class="n">04</span>Por qué HYROX vale 9 UF</h2>
+ <p>Si el precio de HYROX se calculara solo por horas, con la misma tasa de CrossFit (15 UF ÷ 22 h = 0,68 UF por hora semanal), las 4 horas de HYROX costarían <b>2,7 UF</b>. Ese valor no cubre el equipamiento específico ni una clase especializada con cupo acotado.</p>
+ <p>La comparación justa es por <b>clase a la que el alumno realmente asiste</b>. Nadie usa las 22 horas de CrossFit: un alumno tipo va 3 veces por semana. En HYROX, con 4 clases disponibles, va 2.</p>
  <table>
   <tr><th>Criterio</th><th class="num">CrossFit · 15 UF · 22 h</th><th class="num">HYROX · 9 UF · 4 h</th></tr>
   <tr><td>Valor por hora ofrecida en el horario</td><td class="num">0,68 UF</td><td class="num">2,25 UF</td></tr>
   <tr><td>Asistencia de un alumno tipo</td><td class="num">3 clases/sem · 144/año</td><td class="num">2 clases/sem · 96/año</td></tr>
   <tr><td><b>Valor por clase asistida</b></td><td class="num"><b>0,104 UF · $4.300</b></td><td class="num"><b>0,094 UF · $3.900</b></td></tr>
  </table>
- <p>El alumno no paga por las horas que aparecen en el horario, sino por las clases a las que realmente va. De las 22 horas de CrossFit, un alumno tipo usa 3 a la semana; de las 4 de HYROX, usa 2. <b>Medido por clase asistida, HYROX a 9 UF queda un 10 % por debajo de CrossFit</b>, aunque usa equipamiento específico y trabaja con un cupo más acotado. Un precio proporcional solo a las horas (2,7 UF) no cubriría el equipamiento ni la clase especializada.</p>
- <div class="box"><b>Coherencia entre planes.</b> CrossFit anual (15 UF) + upgrade (5 UF) = <b>combo 20 UF</b>. El alumno actual y el socio nuevo pagan lo mismo por las dos ramas, con 4 UF de ahorro frente a contratarlas por separado (24 UF). El precio se revisará cuando la rama crezca a 6 clases semanales.</div>
- <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>3</span></div>
+ <div class="box"><b>Medido por clase asistida, HYROX a 9 UF queda un 10 % por debajo de CrossFit.</b> Y para el alumno de CrossFit que suma HYROX por 5 UF, cada clase de HYROX le sale ≈ 0,052 UF ($2.200). El precio de HYROX se revisará cuando la rama crezca a 6 clases semanales.</div>
+ <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>4</span></div>
 </section>
 
 <!-- 4 PROYECCIÓN + INVERSIÓN -->
 <section class="pg">
- <h2><span class="n">04</span>Proyección de ingresos (año 1)</h2>
+ <h2><span class="n">05</span>Proyección de ingresos (año 1)</h2>
  <p>Tres escenarios según la cantidad de inscritos en cada plan, calculados a precio regular:</p>
  <table>
   <tr><th>Plan</th><th class="num">Conservador</th><th class="num">Medio</th><th class="num">Optimista</th></tr>
   <tr><td>HYROX anual (9 UF)</td><td class="num">10 → 90 UF</td><td class="num">20 → 180 UF</td><td class="num">30 → 270 UF</td></tr>
-  <tr><td>Upgrade para alumnos CrossFit (5 UF)</td><td class="num">10 → 50 UF</td><td class="num">15 → 75 UF</td><td class="num">25 → 125 UF</td></tr>
-  <tr><td>Combo para socios nuevos (20 UF)</td><td class="num">3 → 60 UF</td><td class="num">6 → 120 UF</td><td class="num">10 → 200 UF</td></tr>
+  <tr><td>Alumnos CrossFit que suman HYROX (+5 UF)</td><td class="num">10 → 50 UF</td><td class="num">15 → 75 UF</td><td class="num">25 → 125 UF</td></tr>
+  <tr><td>Socios nuevos en plan conjunto (20 UF)</td><td class="num">3 → 60 UF</td><td class="num">6 → 120 UF</td><td class="num">10 → 200 UF</td></tr>
   <tr class="tot"><td>Total anual</td><td class="num">200 UF</td><td class="num">375 UF</td><td class="num">595 UF</td></tr>
   <tr><td class="muted">En pesos (UF $41.500)</td><td class="num muted">≈ $8,3 M</td><td class="num muted">≈ $15,6 M</td><td class="num muted">≈ $24,7 M</td></tr>
  </table>
- <p class="small muted">Los ingresos del combo incluyen la parte de CrossFit, que también es un ingreso nuevo para el box. Si se aplica el precio fundador a los primeros inscritos, el total baja levemente.</p>
+ <p class="small muted">Los ingresos del plan conjunto incluyen la parte de CrossFit, que también es un ingreso nuevo para el box. Si se aplica el precio fundador a los primeros inscritos, el total baja levemente.</p>
 
  <h3>Capacidad</h3>
  <p>Con 4 clases de 14 cupos hay 56 cupos semanales. Si cada alumno viene en promedio 2 veces por semana, la rama da cómodamente para unos <b>30–35 alumnos activos</b>. El escenario optimista (65 inscritos) supone <b>abrir una 5.ª y una 6.ª clase</b>, por ejemplo el sábado en la mañana, cuando se llegue a un 80 % de ocupación sostenida.</p>
 
- <h2 style="margin-top:7mm"><span class="n">05</span>Inversión en equipamiento</h2>
+ <h2 style="margin-top:7mm"><span class="n">06</span>Inversión en equipamiento</h2>
  <table>
   <tr><th>Ítem</th><th>Especificación</th><th class="num">Ref. CLP</th></tr>
   <tr><td>Turf para el carril de trineo</td><td>16 × 2 m, 2 carriles, alta densidad y sin relleno</td><td class="num">≈ $1.100.000</td></tr>
@@ -162,15 +185,15 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
  </table>
  <p class="small muted">Valores de referencia tomados de proveedores nacionales en diciembre de 2026, sujetos a cotización formal, stock e IVA. Se asume que el box ya tiene SkiErg, remos, kettlebells, wall balls y discos.</p>
  <div class="box">La inversión equivale a unas <b>45–55 UF</b>, y se recupera dentro del primer año incluso en el escenario conservador (200 UF).</div>
- <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>4</span></div>
+ <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>5</span></div>
 </section>
 
 <!-- 5 LANZAMIENTO + PRÓXIMOS PASOS -->
 <section class="pg">
- <h2><span class="n">06</span>Plan de lanzamiento</h2>
+ <h2><span class="n">07</span>Plan de lanzamiento</h2>
  <table class="tl">
   <tr><th>Semana</th><th>Acción</th></tr>
-  <tr><td>−2</td><td>Aprobación de la propuesta, compra del equipamiento y aviso a los alumnos de CrossFit con el precio de upgrade fundador.</td></tr>
+  <tr><td>−2</td><td>Aprobación de la propuesta, compra del equipamiento y aviso a los alumnos de CrossFit con el precio fundador para sumar HYROX.</td></tr>
   <tr><td>−1</td><td>Instalación del turf, contenido en redes ("llegó el equipo") y difusión por los canales del estadio. Se abren los cupos de socio fundador.</td></tr>
   <tr><td>0</td><td><b>Stand "Prueba el sled"</b> un fin de semana en una zona de alto tránsito del estadio: cada socio empuja un carril de 12,5 m, entra a un ranking y gana una clase de prueba.</td></tr>
   <tr><td>1</td><td>Inicio de clases, evaluación inicial y clase de prueba gratuita para los interesados.</td></tr>
@@ -178,7 +201,7 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
   <tr><td>8</td><td><b>Sim Day EIM</b>: mini-carrera interna individual y en dobles, abierta a todos los socios, con la que se cierra el primer ciclo.</td></tr>
  </table>
 
- <h2 style="margin-top:4mm"><span class="n">07</span>Qué necesitamos del estadio</h2>
+ <h2 style="margin-top:4mm"><span class="n">08</span>Qué necesitamos del estadio</h2>
  <ul>
   <li><b>Aprobar los planes y precios</b> de esta propuesta e incorporarlos al sistema de cobro del estadio (pago anual, con opción de cuotas si el estadio la ofrece).</li>
   <li><b>Definir el modelo de inversión</b> en equipamiento: si lo compra el estadio, el box, o si se hace un esquema compartido.</li>
@@ -187,7 +210,7 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
   <li><b>Stand de lanzamiento:</b> un espacio y una fecha de fin de semana de alto tránsito para el "Prueba el sled".</li>
  </ul>
 
- <h2 style="margin-top:4mm"><span class="n">08</span>Próximos pasos</h2>
+ <h2 style="margin-top:4mm"><span class="n">09</span>Próximos pasos</h2>
  <ol style="margin-left:5mm">
   <li>Reunión de revisión de esta propuesta.</li>
   <li>Aprobación de planes, inversión y fecha de lanzamiento.</li>
@@ -198,6 +221,6 @@ tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
  <div style="margin-top:5mm;display:flex;justify-content:space-between;align-items:flex-end">
   <div><div class="bc" style="font-weight:800;font-size:14pt">Luis Casali</div><div class="muted">Head Coach · CrossTrain EIM<br>CF-L3 · CCFT · USAW L1 · HYROX Official Coach<br>+56 9 7709 5712 · @luis_casali</div></div>
  </div>
- <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>5</span></div>
+ <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>6</span></div>
 </section>
 </body></html>
