@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Rama HYROX · EIM</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:1920px 1080px;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0d0d0d;color:#fff;font-family:'Barlow',sans-serif}
+.s{width:1920px;height:1080px;position:relative;overflow:hidden;background:#0d0d0d;padding:110px 130px;page-break-after:always}
+.s:last-child{page-break-after:auto}
+.s::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,rgba(204,255,0,.03) 0 2px,transparent 2px 34px)}
+.s>*{position:relative;z-index:1}
+.k{font-family:'Barlow Condensed';font-weight:800;font-size:30px;letter-spacing:6px;text-transform:uppercase;color:#CCFF00}
+.t{font-family:'Bebas Neue';font-size:120px;line-height:.92;letter-spacing:1px;margin-top:14px}
+.t .l{color:#CCFF00}
+.lead{font-size:34px;color:#bbb;margin-top:22px;max-width:1450px;line-height:1.35}
+.lead b{color:#fff;font-weight:600}
+.foot{position:absolute;left:130px;right:130px;bottom:56px;z-index:1;display:flex;justify-content:space-between;font-family:'Barlow Condensed';font-weight:600;font-size:22px;letter-spacing:3px;text-transform:uppercase;color:#666}
+.foot em{font-style:normal;color:#CCFF00}
+/* cover */
+.cover::after{content:"";position:absolute;right:-300px;top:-300px;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(204,255,0,.16),transparent 65%)}
+.tag{display:inline-block;background:#CCFF00;color:#0d0d0d;font-family:'Barlow Condensed';font-weight:800;font-size:30px;letter-spacing:6px;padding:12px 26px;text-transform:uppercase}
+.big{font-family:'Bebas Neue';font-size:260px;line-height:.82;margin-top:60px}
+.big span{color:#CCFF00;display:block}
+.place{margin-top:50px;font-family:'Barlow Condensed';font-weight:700;font-size:52px;text-transform:uppercase;letter-spacing:2px;border-left:10px solid #CCFF00;padding-left:28px;line-height:1.05}
+.place small{display:block;color:#bbb;font-weight:500;font-size:30px;letter-spacing:4px;margin-top:8px}
+/* stations */
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:60px}
+.st div{border:2px solid #2c2c2c;padding:26px 28px;background:rgba(255,255,255,.02)}
+.st i{font-style:normal;font-family:'Bebas Neue';font-size:54px;color:#CCFF00;line-height:1;display:block}
+.st b{font-family:'Barlow Condensed';font-weight:800;font-size:38px;text-transform:uppercase;display:block;line-height:1.05;margin-top:6px}
+.st small{color:#bbb;font-size:26px}
+/* schedule */
+.grid{display:grid;grid-template-columns:120px repeat(6,1fr);gap:10px;margin-top:46px}
+.grid .h{font-family:'Barlow Condensed';font-weight:700;font-size:26px;letter-spacing:3px;color:#888;text-align:center;text-transform:uppercase;padding-bottom:4px}
+.grid .tm{font-family:'Barlow Condensed';font-weight:700;font-size:24px;color:#888;display:flex;align-items:center}
+.grid .c{height:58px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed';font-weight:800;font-size:22px;letter-spacing:2px;text-transform:uppercase}
+.cf{background:#262626;color:#888}
+.hx{background:#CCFF00;color:#0d0d0d;font-size:26px!important}
+.e{border:1px dashed #222}
+.legend{display:flex;gap:40px;margin-top:26px;font-family:'Barlow Condensed';font-weight:700;font-size:28px;text-transform:uppercase;letter-spacing:2px}
+.legend span::before{content:"";display:inline-block;width:26px;height:26px;border-radius:4px;vertical-align:-4px;margin-right:12px}
+.legend .a::before{background:#262626}.legend .b::before{background:#CCFF00}
+/* prices */
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:60px}
+.card{border:3px solid #333;padding:50px 54px;position:relative}
+.card.on{border-color:#CCFF00}
+.card .n{font-family:'Barlow Condensed';font-weight:800;font-size:44px;text-transform:uppercase;letter-spacing:2px}
+.card .n small{display:block;color:#888;font-size:26px;letter-spacing:4px;font-weight:600}
+.card .p{font-family:'Bebas Neue';font-size:230px;line-height:.9;margin-top:20px}
+.card .p small{font-size:80px}
+.card.on .p{color:#CCFF00}
+.card .d{font-size:32px;color:#bbb;margin-top:10px;line-height:1.4}
+.card .d b{color:#fff;font-weight:600}
+.badge{position:absolute;top:-24px;right:40px;background:#CCFF00;color:#0d0d0d;font-family:'Barlow Condensed';font-weight:800;font-size:26px;letter-spacing:4px;padding:8px 20px;text-transform:uppercase}
+/* combo */
+.eq{display:grid;grid-template-columns:1fr 120px 1.15fr;align-items:center;margin-top:34px}
+.eq .x{font-family:'Bebas Neue';font-size:110px;line-height:1;color:#555;text-decoration:line-through;text-decoration-thickness:8px}
+.eq .y{font-family:'Bebas Neue';font-size:130px;line-height:1}
+.eq .y span{color:#CCFF00}
+.eq .arrow{font-family:'Bebas Neue';font-size:120px;color:#CCFF00;text-align:center}
+.eq small{display:block;font-family:'Barlow Condensed';font-weight:700;font-size:30px;letter-spacing:4px;text-transform:uppercase;color:#888;margin-bottom:6px}
+.save{display:inline-block;background:#CCFF00;color:#0d0d0d;font-family:'Barlow Condensed';font-weight:800;font-size:34px;letter-spacing:3px;padding:10px 24px;margin-top:14px;text-transform:uppercase}
+table{width:100%;border-collapse:collapse;margin-top:30px;font-size:32px}
+td{padding:12px 26px;border-bottom:2px solid #262626}
+td.v{text-align:right;font-family:'Bebas Neue';font-size:48px;letter-spacing:1px;white-space:nowrap}
+td.v.l{color:#CCFF00}
+td small{color:#888;font-size:26px;margin-left:14px;font-family:'Barlow'}
+/* benefits */
+.ben{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:36px}
+.ben h3{font-family:'Barlow Condensed';font-weight:800;font-size:36px;letter-spacing:3px;text-transform:uppercase;color:#0d0d0d;background:#CCFF00;display:inline-block;padding:6px 20px;margin-bottom:14px}
+.ben li{list-style:none;font-size:27px;line-height:1.3;color:#bbb;padding:12px 0 12px 46px;border-bottom:1px solid #222;position:relative}
+.ben li::before{content:"";position:absolute;left:0;top:26px;width:22px;height:6px;background:#CCFF00}
+.ben li b{color:#fff;font-weight:600;display:block;font-size:31px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:70px}
+.steps div{border-top:6px solid #CCFF00;padding-top:26px}
+.steps i{font-style:normal;font-family:'Bebas Neue';font-size:80px;color:#CCFF00;line-height:1}
+.steps b{display:block;font-family:'Barlow Condensed';font-weight:800;font-size:40px;text-transform:uppercase;line-height:1.05;margin-top:8px}
+.steps p{color:#bbb;font-size:28px;margin-top:10px;line-height:1.35}
+.sign{position:absolute;left:130px;bottom:130px;z-index:1}
+.sign b{font-family:'Barlow Condensed';font-weight:800;font-size:46px;text-transform:uppercase;letter-spacing:1px;display:block}
+.sign span{color:#bbb;font-size:28px;line-height:1.5}
+</style></head><body>
+
+<!-- 1 -->
+<section class="s cover">
+ <span class="tag">Propuesta · CrossTrain EIM</span>
+ <div class="big">Nueva rama<span>HYROX</span></div>
+ <div class="place">Estadio Israelita Maccabi<small>Head Coach Luis Casali · CF-L3 · CCFT · USAW L1 · HYROX Official Coach</small></div>
+ <div class="foot"><span>Diciembre 2026</span><span><em>@luis_casali</em></span></div>
+</section>
+
+<!-- 2 -->
+<section class="s">
+ <div class="k">Qué es HYROX</div>
+ <div class="t">8 × 1 km <span class="l">+ 8 estaciones</span></div>
+ <div class="lead">Una carrera de fitness con formato fijo: después de cada kilómetro de carrera viene una estación funcional. Es la misma en todo el mundo, así que <b>cualquier persona puede entrenar con un objetivo claro y medir su progreso</b>.</div>
+ <div class="st">
+  <div><i>01</i><b>SkiErg</b><small>1000 m</small></div><div><i>02</i><b>Sled Push</b><small>50 m</small></div>
+  <div><i>03</i><b>Sled Pull</b><small>50 m</small></div><div><i>04</i><b>Burpee Broad Jumps</b><small>80 m</small></div>
+  <div><i>05</i><b>Remo</b><small>1000 m</small></div><div><i>06</i><b>Farmers Carry</b><small>200 m</small></div>
+  <div><i>07</i><b>Sandbag Lunges</b><small>100 m</small></div><div><i>08</i><b>Wall Balls</b><small>75 o 100 reps</small></div>
+ </div>
+ <div class="foot"><span>Rama HYROX · Estadio Israelita Maccabi</span><span>2</span></div>
+</section>
+
+<!-- 3 -->
+<section class="s">
+ <div class="k">Horario de inicio</div>
+ <div class="t">4 clases <span class="l">a la semana</span></div>
+ <div class="lead"><b>Lunes y miércoles 18:30 · martes y jueves 13:15.</b> Ninguna coincide con CrossFit: HYROX usa el box en horarios que hoy están libres. Clases de 60 minutos, máximo 12 personas.</div>
+ <div class="grid">
+  <div></div><div class="h">Lun</div><div class="h">Mar</div><div class="h">Mié</div><div class="h">Jue</div><div class="h">Vie</div><div class="h">Sáb</div>
+  <div class="tm">07:15</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c e"></div>
+  <div class="tm">08:15</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c e"></div>
+  <div class="tm">9–11</div><div class="c e"></div><div class="c e"></div><div class="c e"></div><div class="c e"></div><div class="c e"></div><div class="c cf">CrossFit ×3</div>
+  <div class="tm">13:15</div><div class="c cf">CrossFit</div><div class="c hx">HYROX</div><div class="c cf">CrossFit</div><div class="c hx">HYROX</div><div class="c cf">CrossFit</div><div class="c e"></div>
+  <div class="tm">17:30</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c cf">CrossFit</div><div class="c e"></div><div class="c e"></div>
+  <div class="tm">18:30</div><div class="c hx">HYROX</div><div class="c cf">CrossFit</div><div class="c hx">HYROX</div><div class="c cf">CrossFit</div><div class="c e"></div><div class="c e"></div>
+ </div>
+ <div class="legend"><span class="a">CrossFit · 22 h (actual)</span><span class="b">HYROX · 4 h (nuevo)</span></div>
+ <div class="foot"><span>Rama HYROX · Estadio Israelita Maccabi</span><span>3</span></div>
+</section>
+
+<!-- 4 -->
+<section class="s">
+ <div class="k">Precios anuales</div>
+ <div class="t">Cada rama <span class="l">por separado</span></div>
+ <div class="pr">
+  <div class="card"><div class="n">CrossFit<small>Precio actual · sin cambios</small></div><div class="p">15 <small>UF</small></div><div class="d"><b>22 horas a la semana</b>, de lunes a sábado<br>$622.500 al año · $51.875 al mes</div></div>
+  <div class="card on"><span class="badge">Nuevo</span><div class="n">HYROX<small>Nueva rama</small></div><div class="p">9 <small>UF</small></div><div class="d"><b>4 horas a la semana</b>, de lunes a jueves<br>$373.500 al año · $31.125 al mes</div></div>
+ </div>
+ <div class="foot"><span>Pesos calculados con UF $41.500</span><span>4</span></div>
+</section>
+
+<!-- 5 -->
+<section class="s">
+ <div class="k">La oferta</div>
+ <div class="t">Plan conjunto <span class="l">CrossFit + HYROX</span></div>
+ <div class="eq">
+  <div><small>Por separado</small><div class="x">15 + 9 = 24 UF</div></div>
+  <div class="arrow">→</div>
+  <div><small>Plan conjunto</small><div class="y">15 + <span>5</span> = <span>20 UF</span></div><span class="save">Ahorro de 4 UF al año</span></div>
+ </div>
+ <table>
+  <tr><td>Quiere solo CrossFit</td><td class="v">15 UF<small>$622.500</small></td></tr>
+  <tr><td>Quiere solo HYROX</td><td class="v l">9 UF<small>$373.500</small></td></tr>
+  <tr><td>Ya paga CrossFit y quiere sumar HYROX</td><td class="v l">+5 UF<small>$207.500</small></td></tr>
+  <tr><td>Es nuevo y quiere las dos ramas</td><td class="v l">20 UF<small>$830.000</small></td></tr>
+ </table>
+ <div class="foot"><span>Pesos calculados con UF $41.500</span><span>5</span></div>
+</section>
+
+<!-- 6 -->
+<section class="s">
+ <div class="k">Beneficios</div>
+ <div class="t">Qué gana cada uno <span class="l">al sumar HYROX</span></div>
+ <div class="ben">
+  <div><h3>Para el socio</h3><ul>
+   <li><b>Un objetivo concreto</b>Entrenar para una carrera con formato fijo y medir su progreso.</li>
+   <li><b>Complemento para CrossFit</b>Más resistencia y capacidad de carrera, en horarios que no chocan con sus clases.</li>
+   <li><b>Ahorro de 4 UF</b>HYROX por 5 UF en vez de 9 para quien ya entrena CrossFit.</li>
+   <li><b>Comunidad y competencia</b>Desafíos internos, Sim Day y un Team EIM que corre carreras oficiales.</li>
+  </ul></div>
+  <div><h3>Para el estadio</h3><ul>
+   <li><b>Socios nuevos en el box</b>Atrae a quienes corren, juegan pádel, tenis o fútbol y no hacen CrossFit.</li>
+   <li><b>Más ingresos con el mismo espacio</b>Usa horarios hoy libres, sin quitarle clases ni cupos a CrossFit.</li>
+   <li><b>Retención de alumnos de CrossFit</b>Un objetivo nuevo para quienes ya entrenan en el box.</li>
+   <li><b>Identidad de club</b>Un equipo que representa al EIM en un deporte en crecimiento.</li>
+  </ul></div>
+ </div>
+ <div class="foot"><span>Rama HYROX · Estadio Israelita Maccabi</span><span>6</span></div>
+</section>
+
+<!-- 7 -->
+<section class="s">
+ <div class="k">Próximos pasos</div>
+ <div class="t">Para partir</div>
+ <div class="steps">
+  <div><i>01</i><b>Aprobar precios</b><p>9 UF HYROX y plan conjunto de 20 UF.</p></div>
+  <div><i>02</i><b>Fecha de inicio</b><p>Definir el lunes de partida de las clases.</p></div>
+  <div><i>03</i><b>Equipamiento</b><p>Turf, 2 trineos, cuerdas y sandbags.</p></div>
+  <div><i>04</i><b>Lanzamiento</b><p>Stand "Prueba el sled" en el estadio y clase de prueba gratis.</p></div>
+ </div>
+ <div class="sign"><b>Luis Casali</b><span>Head Coach · CrossTrain EIM<br>+56 9 7709 5712 · @luis_casali</span></div>
+ <div class="foot"><span>Rama HYROX · Estadio Israelita Maccabi</span><span>7</span></div>
+</section>
+</body></html>
