@@ -2102,7 +2102,8 @@
         top: 100%;
         left: 0;
         right: 0;
-        background: rgba(8, 8, 8, 0.98);
+        background: #080808;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.75);
         border-top: 1px solid var(--border);
         padding: 0.5rem 2rem 1.5rem;
         max-height: 0;
@@ -2141,4 +2142,97 @@
       #app { padding: 5rem 2rem !important; }
       .app-grid { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
       footer { flex-direction: column; gap: 1rem; text-align: center; }
+    }
+
+    /* ─────────── MULTIPÁGINA ─────────── */
+
+    .nav-logo a, a.nav-logo { text-decoration: none; color: inherit; }
+
+    .nav-links a.nav-cta {
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      padding: 0.42rem 0.9rem;
+    }
+
+    .nav-links a.nav-cta:hover { background: var(--accent); color: #0d0d0d; }
+
+    .nav-links a[aria-current="page"] { color: var(--accent); }
+
+    /* primera sección de una página interior: deja aire bajo el nav fijo */
+    .page-top { padding-top: 11rem; }
+
+    .page-volver {
+      display: inline-block;
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #777;
+      text-decoration: none;
+      margin-bottom: 1.6rem;
+    }
+
+    .page-volver:hover { color: var(--accent); }
+
+    /* accesos de la portada */
+    .accesos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.3rem;
+    }
+
+    .acceso {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      padding: 2rem 1.7rem 1.6rem;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      min-height: 230px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .acceso:hover { background: #1b1b1b; transform: translateY(-3px); }
+
+    .acceso .a-num {
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      color: #5F5F5F;
+      margin-bottom: 1.2rem;
+    }
+
+    .acceso .a-t {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      line-height: 0.95;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 0.7rem;
+    }
+
+    .acceso .a-d {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: #A5A5A5;
+    }
+
+    .acceso .a-go {
+      margin-top: auto;
+      padding-top: 1.4rem;
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.74rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    @media (max-width: 768px) {
+      .page-top { padding-top: 8.5rem; }
+      .acceso { min-height: 0; padding: 1.5rem 1.3rem 1.3rem; }
+      .acceso .a-t { font-size: 1.8rem; }
     }
