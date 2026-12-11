@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Propuesta Rama HYROX · EIM</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Barlow',sans-serif;color:#1a1a1a;font-size:10.5pt;line-height:1.45}
+.pg{width:210mm;height:297mm;padding:20mm 18mm 16mm;position:relative;page-break-after:always;overflow:hidden;background:#fff}
+.pg:last-child{page-break-after:auto}
+h1,h2,h3,.bc{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase}
+h2{font-size:24pt;font-weight:800;letter-spacing:.5px;line-height:1;margin-bottom:5mm}
+h2 .n{display:inline-block;background:#0d0d0d;color:#CCFF00;font-size:13pt;padding:1.2mm 2.6mm;margin-right:3mm;vertical-align:middle;letter-spacing:1px}
+h3{font-size:12.5pt;font-weight:800;letter-spacing:.6px;margin:5mm 0 2mm}
+p{margin-bottom:2.6mm}
+ul{margin:0 0 3mm 5mm}li{margin-bottom:1.3mm}
+.hl{background:#CCFF00;padding:0 1.2mm}
+.muted{color:#666}
+.small{font-size:8.6pt}
+.foot{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font-family:'Barlow Condensed';font-weight:600;font-size:8.5pt;letter-spacing:1.2px;text-transform:uppercase;color:#888;border-top:1px solid #e3e3e3;padding-top:2.5mm}
+table{width:100%;border-collapse:collapse;margin:2mm 0 4mm}
+th{background:#0d0d0d;color:#CCFF00;font-family:'Barlow Condensed';font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:9.5pt;text-align:left;padding:2.4mm 3mm}
+td{padding:2.4mm 3mm;border-bottom:1px solid #e3e3e3;vertical-align:top}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;border-top:2px solid #0d0d0d;border-bottom:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin:3mm 0 5mm}
+.card{border:1.5px solid #0d0d0d;padding:4mm;position:relative}
+.card.feat{background:#0d0d0d;color:#fff}
+.card .t{font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase;font-size:12pt;letter-spacing:.5px;line-height:1.1;min-height:10mm}
+.card .p{font-family:'Bebas Neue';font-size:40pt;line-height:1;margin-top:2mm}
+.card .p small{font-size:14pt}
+.card.feat .p{color:#CCFF00}
+.card .s{font-size:8.8pt;color:#666;margin-top:1mm}
+.card.feat .s{color:#bbb}
+.card .f{margin-top:3mm;font-size:9pt;border-top:1px solid #ddd;padding-top:2.5mm}
+.card.feat .f{border-color:#333}
+.badge{position:absolute;top:-3mm;right:3mm;background:#CCFF00;color:#0d0d0d;font-family:'Barlow Condensed';font-weight:800;font-size:8pt;letter-spacing:1px;padding:.8mm 2mm;text-transform:uppercase}
+.box{border-left:4px solid #CCFF00;background:#f5f5f2;padding:3.5mm 4.5mm;margin:3mm 0 4mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:7mm}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:3mm 0 5mm}
+.kpi{background:#0d0d0d;color:#fff;padding:3.5mm}
+.kpi b{display:block;font-family:'Bebas Neue';font-size:26pt;color:#CCFF00;line-height:1;font-weight:400}
+.kpi span{font-family:'Barlow Condensed';font-weight:600;font-size:9pt;text-transform:uppercase;letter-spacing:.8px;color:#bbb}
+.sched{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:2mm 0 4mm}
+.sched div{border:1.5px solid #0d0d0d;padding:3mm;text-align:center;font-family:'Barlow Condensed';font-weight:700;text-transform:uppercase}
+.sched b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:22pt;line-height:1}
+.tl td:first-child{font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase;white-space:nowrap;width:24mm}
+/* cover */
+.cover{background:#0d0d0d;color:#fff;padding:26mm 20mm}
+.cover::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,rgba(204,255,0,.035) 0 2px,transparent 2px 22px)}
+.cover::after{content:"";position:absolute;right:-60mm;top:-60mm;width:170mm;height:170mm;border-radius:50%;background:radial-gradient(circle,rgba(204,255,0,.15),transparent 65%)}
+.cover>*{position:relative;z-index:1}
+.ctag{display:inline-block;background:#CCFF00;color:#0d0d0d;font-family:'Barlow Condensed';font-weight:800;letter-spacing:3px;font-size:11pt;padding:1.6mm 4mm;text-transform:uppercase}
+.ctitle{font-family:'Bebas Neue';font-size:96pt;line-height:.84;margin-top:16mm}
+.ctitle span{color:#CCFF00;display:block}
+.csub{font-family:'Barlow Condensed';font-weight:700;font-size:20pt;text-transform:uppercase;letter-spacing:1px;margin-top:8mm;border-left:5px solid #CCFF00;padding-left:5mm;line-height:1.1}
+.csub small{display:block;color:#bbb;font-weight:500;font-size:12pt;letter-spacing:2px;margin-top:1.5mm}
+.cfoot{position:absolute;left:20mm;right:20mm;bottom:20mm;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #333;padding-top:5mm;font-family:'Barlow Condensed';text-transform:uppercase;letter-spacing:1.5px;color:#bbb;font-size:10pt;font-weight:600}
+.cfoot b{display:block;color:#fff;font-size:16pt;letter-spacing:.5px}
+.cfoot em{font-style:normal;color:#CCFF00}
+</style></head><body>
+
+<!-- 1 PORTADA -->
+<section class="pg cover">
+ <span class="ctag">Propuesta · CrossTrain EIM</span>
+ <div class="ctitle">Rama<span>HYROX</span></div>
+ <div class="csub">Estadio Israelita Maccabi<small>Modelo de clases, planes anuales y lanzamiento</small></div>
+ <div class="cfoot"><div><b>Head Coach Luis Casali</b>CF-L3 · CCFT · USAW L1 · HYROX Official Coach</div><div style="text-align:right">Diciembre 2026<br><em>Documento para revisión</em></div></div>
+</section>
+
+<!-- 2 RESUMEN + FORMATO -->
+<section class="pg">
+ <h2><span class="n">01</span>Resumen</h2>
+ <p>Proponemos abrir la <b>Rama HYROX</b> dentro de CrossTrain EIM con <b>4 clases semanales</b>, un <b>plan anual</b> como producto principal y una <b>tarifa preferente para quienes ya están en CrossFit</b>. El objetivo es sumar socios nuevos al box y aumentar el valor que reciben los alumnos actuales, usando el mismo espacio y una inversión acotada en equipamiento.</p>
+ <div class="kpis">
+  <div class="kpi"><b>4</b><span>Clases por semana</span></div>
+  <div class="kpi"><b>9 UF</b><span>Plan anual HYROX</span></div>
+  <div class="kpi"><b>+5 UF</b><span>HYROX para alumnos CrossFit</span></div>
+  <div class="kpi"><b>20 UF</b><span>Plan anual CrossFit + HYROX</span></div>
+ </div>
+
+ <h3>Qué es HYROX</h3>
+ <p>HYROX es una carrera de fitness con formato fijo: <b>8 × 1 km de carrera</b>, cada uno seguido de una estación funcional (SkiErg, sled push, sled pull, burpee broad jumps, remo, farmers carry, sandbag lunges y wall balls). Al ser un formato estandarizado, cualquier persona puede entrenar con un objetivo concreto y medir su progreso, desde su primera carrera hasta la categoría Pro.</p>
+
+ <h3>Por qué en el EIM</h3>
+ <ul>
+  <li><b>Público nuevo:</b> atrae a socios que corren, juegan pádel o tenis o hacen fútbol y que no se sienten cómodos con el levantamiento técnico del CrossFit.</li>
+  <li><b>Complemento para CrossFit:</b> les da a los alumnos actuales un objetivo de resistencia y competencia, lo que ayuda a retenerlos.</li>
+  <li><b>Infraestructura existente:</b> se usa el box actual y los espacios del estadio para correr, con equipamiento específico de bajo costo relativo.</li>
+  <li><b>Identidad de club:</b> permite armar un "Team EIM" que compita en carreras oficiales y en eventos internos.</li>
+ </ul>
+
+ <h2 style="margin-top:7mm"><span class="n">02</span>Formato de la rama</h2>
+ <div class="sched">
+  <div>Lunes<b>18:30</b></div><div>Martes<b>13:15</b></div><div>Miércoles<b>18:30</b></div><div>Jueves<b>13:15</b></div>
+ </div>
+ <ul>
+  <li><b>Clase de 60 min:</b> warm-up, técnica de estación, bloque principal de carrera más estaciones, y cooldown con registro de resultados.</li>
+  <li><b>Tres niveles en la misma clase</b> (Inicial, Intermedio y Open), con cargas y volumen ajustados para que sirva a cualquier nivel.</li>
+  <li><b>Cupo sugerido: 14 personas por clase</b> (56 cupos a la semana).</li>
+  <li><b>Ciclos de 8 semanas</b> con evaluación al inicio y al final, más un "Sim Day" interno al cierre de cada ciclo.</li>
+ </ul>
+ <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>2</span></div>
+</section>
+
+<!-- 3 PLANES -->
+<section class="pg">
+ <h2><span class="n">03</span>Planes y precios</h2>
+ <p>Todos los planes son <b>anuales</b> y dan acceso a las 4 clases semanales de su rama. Los valores están en UF para que se ajusten solos con la inflación.</p>
+ <div class="cards">
+  <div class="card"><div class="t">HYROX<br>anual</div><div class="p">9 <small>UF</small></div><div class="s">Para socios que se suman solo a HYROX</div><div class="f">≈ $373.500 al año<br>≈ $31.100 al mes</div></div>
+  <div class="card feat"><span class="badge">Alumnos CrossFit</span><div class="t">Upgrade<br>CrossFit + HYROX</div><div class="p">+5 <small>UF</small></div><div class="s">Para quien ya paga CrossFit anual</div><div class="f">≈ $207.500 al año<br>≈ $17.300 al mes</div></div>
+  <div class="card"><span class="badge">Mejor valor</span><div class="t">Combo anual<br>CrossFit + HYROX</div><div class="p">20 <small>UF</small></div><div class="s">Para quien entra nuevo a ambas ramas</div><div class="f">≈ $830.000 al año<br>≈ $69.200 al mes</div></div>
+ </div>
+ <p class="small muted">Montos en pesos calculados con una UF de referencia de $41.500. Al cobrar se usa el valor de la UF del día de pago.</p>
+
+ <h3>Precio de socio fundador (primeros 30 días)</h3>
+ <table>
+  <tr><th>Plan</th><th class="num">Fundador</th><th class="num">Regular</th></tr>
+  <tr><td>HYROX anual</td><td class="num"><span class="hl">8 UF</span></td><td class="num">9 UF</td></tr>
+  <tr><td>Upgrade para alumnos CrossFit</td><td class="num"><span class="hl">4 UF</span></td><td class="num">5 UF</td></tr>
+  <tr><td>Combo CrossFit + HYROX (nuevos)</td><td class="num">20 UF</td><td class="num">20 UF</td></tr>
+ </table>
+ <p>El precio fundador le pone una fecha límite real a la decisión y premia a los primeros en entrar. Los fundadores reciben además una polera "HYROX EIM · Founding Member".</p>
+
+ <h3>Cómo se ve por clase</h3>
+ <p>Con una asistencia de 2 clases por semana durante 48 semanas (96 clases al año):</p>
+ <table>
+  <tr><th>Plan</th><th class="num">Valor por clase</th></tr>
+  <tr><td>HYROX anual (9 UF)</td><td class="num">≈ 0,094 UF · $3.900</td></tr>
+  <tr><td>Upgrade para alumnos CrossFit (5 UF)</td><td class="num">≈ 0,052 UF · $2.200</td></tr>
+ </table>
+
+ <div class="box"><b>Regla de coherencia entre planes.</b> El combo para socios nuevos (20 UF) debe costar lo mismo que <b>CrossFit anual + upgrade</b>. Así, quien ya es alumno de CrossFit nunca paga más que alguien nuevo por las mismas dos ramas. Con el upgrade en 5 UF, esto funciona si el <b>CrossFit anual vale cerca de 15 UF</b>. Si el valor actual es distinto, conviene ajustar el combo a <span class="hl">[CrossFit anual] + 5 UF</span>.</div>
+ <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>3</span></div>
+</section>
+
+<!-- 4 PROYECCIÓN + INVERSIÓN -->
+<section class="pg">
+ <h2><span class="n">04</span>Proyección de ingresos (año 1)</h2>
+ <p>Tres escenarios según la cantidad de inscritos en cada plan, calculados a precio regular:</p>
+ <table>
+  <tr><th>Plan</th><th class="num">Conservador</th><th class="num">Medio</th><th class="num">Optimista</th></tr>
+  <tr><td>HYROX anual (9 UF)</td><td class="num">10 → 90 UF</td><td class="num">20 → 180 UF</td><td class="num">30 → 270 UF</td></tr>
+  <tr><td>Upgrade para alumnos CrossFit (5 UF)</td><td class="num">10 → 50 UF</td><td class="num">15 → 75 UF</td><td class="num">25 → 125 UF</td></tr>
+  <tr><td>Combo para socios nuevos (20 UF)</td><td class="num">3 → 60 UF</td><td class="num">6 → 120 UF</td><td class="num">10 → 200 UF</td></tr>
+  <tr class="tot"><td>Total anual</td><td class="num">200 UF</td><td class="num">375 UF</td><td class="num">595 UF</td></tr>
+  <tr><td class="muted">En pesos (UF $41.500)</td><td class="num muted">≈ $8,3 M</td><td class="num muted">≈ $15,6 M</td><td class="num muted">≈ $24,7 M</td></tr>
+ </table>
+ <p class="small muted">Los ingresos del combo incluyen la parte de CrossFit, que también es un ingreso nuevo para el box. Si se aplica el precio fundador a los primeros inscritos, el total baja levemente.</p>
+
+ <h3>Capacidad</h3>
+ <p>Con 4 clases de 14 cupos hay 56 cupos semanales. Si cada alumno viene en promedio 2 veces por semana, la rama da cómodamente para unos <b>30–35 alumnos activos</b>. El escenario optimista (65 inscritos) supone <b>abrir una 5.ª y una 6.ª clase</b>, por ejemplo el sábado en la mañana, cuando se llegue a un 80 % de ocupación sostenida.</p>
+
+ <h2 style="margin-top:7mm"><span class="n">05</span>Inversión en equipamiento</h2>
+ <table>
+  <tr><th>Ítem</th><th>Especificación</th><th class="num">Ref. CLP</th></tr>
+  <tr><td>Turf para el carril de trineo</td><td>16 × 2 m, 2 carriles, alta densidad y sin relleno</td><td class="num">≈ $1.100.000</td></tr>
+  <tr><td>2 trineos</td><td>Uso comercial, capacidad ≥ 200 kg</td><td class="num">≈ $560.000</td></tr>
+  <tr><td>2 cuerdas de sled pull</td><td>15 m, con mosquetón</td><td class="num">≈ $130.000</td></tr>
+  <tr><td>10 sandbags</td><td>4 × 10 kg · 4 × 20 kg · 2 × 30 kg</td><td class="num">a cotizar</td></tr>
+  <tr class="tot"><td>Total estimado</td><td></td><td class="num">≈ $1,8–2,2 M</td></tr>
+ </table>
+ <p class="small muted">Valores de referencia tomados de proveedores nacionales en diciembre de 2026, sujetos a cotización formal, stock e IVA. Se asume que el box ya tiene SkiErg, remos, kettlebells, wall balls y discos.</p>
+ <div class="box">La inversión equivale a unas <b>45–55 UF</b>, y se recupera dentro del primer año incluso en el escenario conservador (200 UF).</div>
+ <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>4</span></div>
+</section>
+
+<!-- 5 LANZAMIENTO + PRÓXIMOS PASOS -->
+<section class="pg">
+ <h2><span class="n">06</span>Plan de lanzamiento</h2>
+ <table class="tl">
+  <tr><th>Semana</th><th>Acción</th></tr>
+  <tr><td>−2</td><td>Aprobación de la propuesta, compra del equipamiento y aviso a los alumnos de CrossFit con el precio de upgrade fundador.</td></tr>
+  <tr><td>−1</td><td>Instalación del turf, contenido en redes ("llegó el equipo") y difusión por los canales del estadio. Se abren los cupos de socio fundador.</td></tr>
+  <tr><td>0</td><td><b>Stand "Prueba el sled"</b> un fin de semana en una zona de alto tránsito del estadio: cada socio empuja un carril de 12,5 m, entra a un ranking y gana una clase de prueba.</td></tr>
+  <tr><td>1</td><td>Inicio de clases, evaluación inicial y clase de prueba gratuita para los interesados.</td></tr>
+  <tr><td>1–4</td><td>Ventana de precio fundador (30 días). Clases abiertas para las ramas deportivas del estadio: running, fútbol, pádel y tenis.</td></tr>
+  <tr><td>8</td><td><b>Sim Day EIM</b>: mini-carrera interna individual y en dobles, abierta a todos los socios, con la que se cierra el primer ciclo.</td></tr>
+ </table>
+
+ <h2 style="margin-top:4mm"><span class="n">07</span>Qué necesitamos del estadio</h2>
+ <ul>
+  <li><b>Aprobar los planes y precios</b> de esta propuesta e incorporarlos al sistema de cobro del estadio (pago anual, con opción de cuotas si el estadio la ofrece).</li>
+  <li><b>Definir el modelo de inversión</b> en equipamiento: si lo compra el estadio, el box, o si se hace un esquema compartido.</li>
+  <li><b>Espacio:</b> autorización para instalar el turf de forma permanente en el box y para usar una ruta medida para la carrera (pista o circuito interno).</li>
+  <li><b>Difusión:</b> acceso a la newsletter, las pantallas, los grupos de socios y la recepción del estadio, y autorización para usar el nombre del estadio en las piezas de comunicación.</li>
+  <li><b>Stand de lanzamiento:</b> un espacio y una fecha de fin de semana de alto tránsito para el "Prueba el sled".</li>
+ </ul>
+
+ <h2 style="margin-top:4mm"><span class="n">08</span>Próximos pasos</h2>
+ <ol style="margin-left:5mm">
+  <li>Reunión de revisión de esta propuesta y validación del precio de CrossFit anual (para fijar el combo).</li>
+  <li>Aprobación de planes, inversión y fecha de lanzamiento.</li>
+  <li>Compra del equipamiento (plazo estimado de 1 a 2 semanas, según stock).</li>
+  <li>Puesta en marcha del plan de lanzamiento.</li>
+ </ol>
+
+ <div style="margin-top:5mm;display:flex;justify-content:space-between;align-items:flex-end">
+  <div><div class="bc" style="font-weight:800;font-size:14pt">Luis Casali</div><div class="muted">Head Coach · CrossTrain EIM<br>CF-L3 · CCFT · USAW L1 · HYROX Official Coach<br>+56 9 7709 5712 · @luis_casali</div></div>
+ </div>
+ <div class="foot"><span>Propuesta Rama HYROX · Estadio Israelita Maccabi</span><span>5</span></div>
+</section>
+</body></html>
