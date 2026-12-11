@@ -520,6 +520,110 @@
 
     .about-text strong { color: var(--text); font-weight: 600; }
 
+    /* ── CURSOS BURGENER ── */
+    #cursos { border-top: 1px solid var(--border); }
+
+    .cursos-intro {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: #C4C4C4;
+      max-width: 60ch;
+      margin: -1.5rem 0 3rem;
+    }
+
+    .cursos-intro strong { color: var(--text); font-weight: 600; }
+
+    .cursos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      max-width: 1000px;
+    }
+
+    .curso {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      padding: 2rem 1.9rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .curso-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+
+    .curso-pais {
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .curso-nivel {
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 0.2rem 0.55rem;
+      white-space: nowrap;
+    }
+
+    .curso-dia {
+      font-family: var(--font-display);
+      font-size: 3.4rem;
+      line-height: 0.88;
+      color: var(--accent);
+    }
+
+    .curso-mes {
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-top: 0.45rem;
+    }
+
+    .curso-sede {
+      font-size: 0.92rem;
+      color: #ABABAB;
+      line-height: 1.55;
+      margin-top: 1.2rem;
+    }
+
+    .curso-sede b { color: var(--text); font-weight: 600; }
+
+    .curso-idioma {
+      font-family: var(--font-condensed);
+      font-weight: 600;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #777;
+      margin-top: 0.8rem;
+    }
+
+    .curso .prog-cta { margin-top: auto; padding-top: 1.8rem; align-self: flex-start; }
+
+    @media (max-width: 768px) {
+      .cursos-intro { margin-bottom: 2.2rem; }
+      .curso { padding: 1.6rem 1.4rem 1.4rem; }
+      .curso-dia { font-size: 2.9rem; }
+    }
+
     .credentials-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -2073,6 +2177,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
   </button>
   <ul class="nav-links" id="nav-links">
     <li><a href="#program">Programa</a></li>
+    <li><a href="#cursos">Cursos</a></li>
     <li><a href="#how">Cómo funciona</a></li>
     <li><a href="#about">Sobre mí</a></li>
     <li><a href="#guia">Guía gratis</a></li>
@@ -2260,6 +2365,40 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
         <a href="https://wa.me/56977095712?text=Hola%20Luis,%20me%20interesa%20CSL%20Mentor%C3%ADas" data-programa="CSL Mentorías" class="prog-cta" target="_blank">Consultar por WhatsApp →</a>
       </div></div>
     </div>
+  </div>
+</section>
+
+<!-- CURSOS BURGENER -->
+<section id="cursos">
+  <p class="section-label">Burgener Strength</p>
+  <h2 class="section-title">Cursos<br><em>de halterofilia</em></h2>
+  <p class="cursos-intro">Soy <strong>Lead Coach de Burgener Strength para Latinoamérica</strong>. Dicto los cursos oficiales de la metodología de Mike Burgener, el sistema de enseñanza de halterofilia con el que se formaron buena parte de los coaches de CrossFit del mundo. Dos días presenciales, íntegramente en español.</p>
+  <div class="cursos-grid">
+
+    <article class="curso">
+      <div class="curso-top">
+        <span class="curso-pais">Ecuador</span>
+        <span class="curso-nivel">Nivel 2</span>
+      </div>
+      <div class="curso-dia">20–21</div>
+      <div class="curso-mes">Marzo 2027</div>
+      <p class="curso-sede">Quito · <b>Naru CrossFit</b></p>
+      <p class="curso-idioma">100% en español</p>
+      <a href="https://wa.me/56977095712?text=Hola%20Luis,%20me%20interesa%20el%20curso%20Burgener%20Nivel%202%20en%20Quito" data-programa="Curso Burgener L2 · Quito" class="prog-cta" target="_blank">Consultar por WhatsApp →</a>
+    </article>
+
+    <article class="curso">
+      <div class="curso-top">
+        <span class="curso-pais">Chile</span>
+        <span class="curso-nivel">Nivel 2</span>
+      </div>
+      <div class="curso-dia">3–4</div>
+      <div class="curso-mes">Abril 2027</div>
+      <p class="curso-sede">Santiago · <b>Nirvana CrossFit</b></p>
+      <p class="curso-idioma">100% en español</p>
+      <a href="https://wa.me/56977095712?text=Hola%20Luis,%20me%20interesa%20el%20curso%20Burgener%20Nivel%202%20en%20Santiago" data-programa="Curso Burgener L2 · Santiago" class="prog-cta" target="_blank">Consultar por WhatsApp →</a>
+    </article>
+
   </div>
 </section>
 
