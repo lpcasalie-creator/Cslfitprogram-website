@@ -1,0 +1,106 @@
+# CSL Fit Program — sitio web
+
+Sitio estático de Luis Casali (CSL-Fit). Sin framework, sin build: lo que está
+en el repo es lo que se publica.
+
+**Despliegue:** Netlify, continuo desde `main`. Un push a `main` publica.
+
+---
+
+## Estructura
+
+El sitio era una sola página hasta el 15 de diciembre de 2026. Hoy es una
+portada más una página por producto:
+
+```
+/                      index.html          hero · accesos · sobre mí · credenciales
+                                           galería · guía gratis · contacto
+/entrenamiento/        entrenamiento/      1:1, CSL-Fit Program, Weightlifting Focus
+                                           cómo funciona · app de entrenamiento
+/mentorias/            mentorias/          CSL Mentorías (grupo de estudio para coaches)
+/cursos/               cursos/             cursos Burgener Strength
+/merch/                merch/index.html    colección CSL-FIT
+/gracias.html                              destino del formulario de la guía
+/poleras/                                  redirección de campaña a /merch/
+```
+
+> **El merch se mudó.** Estaba en `index.html` como `<section id="merch">` y
+> ahora vive en `merch/index.html`. Los enlaces a `/#merch` ya no funcionan:
+> apuntan a `/merch/`. La carpeta `merch/` además guarda las imágenes de
+> producto y de lanzamiento, que ya estaban ahí.
+
+## Archivos compartidos
+
+| Archivo | Qué es |
+|---|---|
+| `assets/css/site.css` | Todo el estilo del sitio. Las cinco páginas lo enlazan. |
+| `assets/js/site.js` | Menú móvil, acordeones, estado del merch, rastreo de clics. |
+
+Antes estaban embebidos en `index.html`. Se sacaron para que las páginas
+compartan diseño sin duplicarlo. **Un cambio de color o de tipografía se hace
+una vez en `site.css` y afecta a todo el sitio.**
+
+## Convenciones
+
+- **Rutas absolutas siempre:** `/assets/images/foo.webp`, no `assets/...`. Una
+  ruta relativa funciona en la raíz y se rompe desde `/cursos/`.
+- Cada página tiene su `<title>`, su `description`, su `canonical` y sus etiquetas
+  Open Graph propias. No se copian de otra.
+- El menú es el mismo en las cinco páginas; el enlace de la página actual lleva
+  `aria-current="page"`.
+
+## Medición
+
+GA4 (`G-JZTSQQKQC2`) y pixel de Meta (`984152100780445`) están en el `<head>` de
+cada página.
+
+Los enlaces de contacto y de compra llevan `data-programa`. `site.js` distingue
+dos acciones:
+
+| Atributo | GA4 | Meta |
+|---|---|---|
+| `data-programa` solo | `contacto_whatsapp` | `Contact` |
+| `+ data-accion="inscripcion"` | `inicio_inscripcion` | `InitiateCheckout` |
+
+Si agregas un enlace de compra o inscripción, ponle `data-accion="inscripcion"`
+o quedará contado como una consulta.
+
+## Fechas que caducan
+
+El sitio ya quedó dos veces anunciando fechas vencidas. Dos defensas:
+
+- **Precios con vencimiento automático:** `.curso-precio[data-early-hasta="AAAA-MM-DD"]`.
+  `site.js` esconde la fila del precio anticipado al pasar esa fecha y cambia la
+  etiqueta a "Valor". Cada curso tiene la suya.
+- **Mentorías no anuncia fecha de grupo.** El bloque `.prog-cohorte`, con fecha,
+  horarios por país y cierre de postulaciones, está en el historial de
+  `mentorias/index.html` por si hay que reponerlo.
+
+Si agregas algo con fecha, dale una forma de expirar solo.
+
+## Contenido
+
+El dueño del contenido es Luis. Al escribir copy para este sitio:
+
+- **No inventar datos.** Precios, fechas, certificaciones, cifras de alumnos y
+  afirmaciones técnicas salen de él, no del conocimiento general. Si falta un
+  dato, se pregunta o se deja fuera.
+- **Nada de escasez artificial.** "Solo quedan X cupos" y anuncios de rebaja de
+  precio están descartados por decisión suya. Un máximo real de formato, como
+  los cinco coaches de las mentorías, sí se puede decir.
+- **Tono consultativo:** ofrecer, invitar a escribir y coordinar juntos. No
+  presionar ni dejar gente fuera.
+- **Español de Chile**, de "tú". Directo, sin modismos argentinos ni mexicanos.
+
+## Verificar antes de publicar
+
+No hay tests. Antes de hacer push conviene levantar el sitio y revisarlo:
+
+```bash
+python3 -m http.server 8099 --bind 127.0.0.1
+```
+
+Con rutas absolutas el sitio **no** se puede abrir con `file://`: hay que
+servirlo por HTTP. Vale la pena comprobar, en 1440 y 390 px: que no haya scroll
+horizontal, anclas rotas, recursos 404 ni errores de JavaScript, y que el menú
+móvil y los acordeones sigan abriendo.
