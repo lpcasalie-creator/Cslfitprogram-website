@@ -1,0 +1,74 @@
+# Preparación de la reunión: Rama HYROX EIM
+
+Para presentar usa la presentación de 9 láminas. Lleva la propuesta de 8 páginas como respaldo, por si piden detalle.
+
+---
+
+## 1. Decide esto antes de entrar
+
+| # | Decisión | Mi recomendación |
+|---|---|---|
+| 1 | ¿Quien tiene el plan conjunto puede ir a CrossFit y a HYROX el mismo día? | **Sí, una clase de cada rama.** El ejemplo de la lámina 6 ($1.729 por clase) depende de esto. Si no se permite, el plan conjunto no da más clases y el argumento se cae. |
+| 2 | ¿Quién paga el equipamiento (52–57 UF)? | Llega con una posición propia: **que lo compre el estadio** y quede como activo del club. Si no aceptan, propón un esquema compartido. |
+| 3 | ¿Cómo se reparte el ingreso de la rama y cómo se te paga? | No está en la presentación, y te lo van a preguntar. Ten claro tu número mínimo (fijo, porcentaje o mixto) antes de entrar. |
+| 4 | ¿Qué pasa si alguien entra a mitad de año? | **Prorrateo por meses restantes.** Ejemplo: quien entra en julio paga 9 UF × 6/12 = 4,5 UF. Lo mismo para sumar HYROX: 5 UF × 6/12 = 2,5 UF. |
+| 5 | Fecha de inicio | Ver el punto 3.2 sobre el verano. |
+| 6 | Uso de la marca HYROX | Ver el punto 3.1. |
+
+---
+
+## 2. Preguntas probables y cómo responderlas
+
+**"¿Cuántos alumnos esperas?"**
+Sin comprometer una proyección: la fase 1 tiene 48 cupos semanales. Con 2 a 3 clases por persona, eso da para unos 15 a 20 alumnos de HYROX. Con 6 alumnos de solo HYROX (54 UF) ya se cubre la inversión en equipamiento.
+
+**"¿Por qué HYROX cuesta 9 UF si tiene solo 4 horas y CrossFit tiene 22?"**
+Porque nadie puede usar las 22 horas: una persona va a una clase al día. CrossFit permite hasta 6 clases por semana y HYROX hasta 4, es decir, 4/6 del acceso. A precio proporcional costaría 10 UF, y se propone 9. A igual cantidad de clases, HYROX es un 40 % más barato por clase.
+
+**"¿No le quita espacio a CrossFit?"**
+No. Los 4 horarios están libres hoy (martes y jueves 13:15, lunes y miércoles 18:30). Ninguna clase de CrossFit cambia ni pierde cupos.
+
+**"¿Por qué solo plan anual?"**
+Es el mismo formato que CrossFit hoy y simplifica el cobro del estadio. Si insisten en algo más flexible, ten lista esta alternativa: **semestral a 5 UF** (5,5 % más caro que la mitad del anual), solo para quien toma solo HYROX.
+
+**"¿Y si no se llena?"**
+Propón una **evaluación a los 3 meses** con criterios claros (por ejemplo, ocupación media sobre 50 %). Al estadio le da control del riesgo y a ti te da tiempo para que el lanzamiento funcione.
+
+**"¿Dónde corren?"**
+Hay que definir una ruta medida dentro del estadio (pista o circuito). Llévala pensada, idealmente con la distancia medida, y que no cruce zonas con niños o tránsito.
+
+**"Los precios del sector, ¿de dónde salen?"**
+De los sitios web de LevelUP (Las Condes), CrossFit La Dehesa (BoxMagic) y Time 2 Fit, revisados en diciembre de 2026. La lámina 7 ahora también dice que, contra un box que incluye ambas disciplinas en un plan ($90.000), el plan conjunto queda un 23 % más barato. Es el dato más defendible si alguien lo cuestiona.
+
+**"¿Y la cuota social?"**
+Los precios del EIM no la incluyen. Ten a mano su valor por si alguien la suma a la comparación.
+
+---
+
+## 3. Riesgos que conviene resolver (no están en la presentación)
+
+### 3.1 Uso de la marca HYROX
+HYROX es una marca registrada. Para que un gimnasio ofrezca clases con el nombre HYROX de forma oficial existe el programa **HYROX Training Club**, una afiliación que paga el gimnasio. Según una fuente de noviembre de 2026, cuesta **USD 130 al mes o USD 1.500 al año**.
+- Como HYROX Official Coach, confirma con HYROX si llamar "Rama HYROX" a la clase del estadio exige la afiliación.
+- Si la exige y el estadio no quiere pagarla, la alternativa es nombrar la rama de forma genérica (por ejemplo "Entrenamiento Híbrido / preparación HYROX").
+- Si se paga, también es un argumento a favor: sello oficial, aparecer en el buscador de HYROX y poder organizar eventos con la marca.
+
+### 3.2 Verano
+- Hoy es diciembre. En enero y febrero muchos socios salen de vacaciones.
+- Las clases de martes y jueves a las 13:15 implican correr con mucho calor. Define un protocolo para esos días: carrera en sombra, intervalos más cortos o reemplazar los km por SkiErg o remo en las semanas de calor extremo.
+- **Recomendación:** hacer el stand "Prueba el sled" y abrir inscripciones en enero, cuando el estadio está lleno de familias. Las clases parten la primera semana de marzo, con la vuelta a la rutina.
+
+### 3.3 Medidas del box
+- El carril oficial mide 12,5 m y el turf cotizado mide 16 × 2 m. **Mide el box antes de la reunión.**
+- Si no hay 16 m en línea recta, se puede usar un carril más corto (por ejemplo, 10 m × 5 pasadas para los 50 m). En ese caso, ajusta el turf y el presupuesto.
+
+### 3.4 CrossFit La Dehesa en la lámina de comparación
+Aparece con nombre en la nota al pie. Como haces clínicas ahí, si prefieres no nombrarlo, cámbialo por "box de La Dehesa".
+
+---
+
+## 4. Lo que revisé y está correcto
+
+- Todos los cálculos están verificados: precios en pesos, valor por clase, porcentajes de la comparación y totales de la inversión.
+- Los precios son coherentes entre la presentación y la propuesta.
+- Ninguna de las dos versiones tiene precio de socio fundador.
