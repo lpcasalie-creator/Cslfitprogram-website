@@ -2248,3 +2248,22 @@
     }
 
     .prog-proximo b { color: var(--text); font-weight: 600; }
+
+    .curso-acciones {
+      margin-top: auto;
+      padding-top: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .curso-acciones .curso-inscribir {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      padding: 0.85rem 1.4rem;
+      text-align: center;
+      width: 100%;
+    }
+
+    .curso-acciones .prog-cta { padding-top: 0; }

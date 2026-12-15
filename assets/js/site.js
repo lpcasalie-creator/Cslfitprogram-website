@@ -145,10 +145,18 @@ function toggleProgram(el) {
     if (etiqueta) etiqueta.textContent = 'Valor';
   });
 
+  // Dos tipos de clic: abrir conversación o empezar una inscripción.
+  // Se miden por separado; contarlos juntos ensucia el dato de contactos.
   document.querySelectorAll('a[data-programa]').forEach(link => {
     link.addEventListener('click', function() {
       const programa = this.dataset.programa;
-      if (window.gtag) gtag('event', 'contacto_whatsapp', { programa: programa });
-      if (window.fbq) fbq('track', 'Contact', { content_name: programa });
+      const inscripcion = this.dataset.accion === 'inscripcion';
+      if (window.gtag) {
+        gtag('event', inscripcion ? 'inicio_inscripcion' : 'contacto_whatsapp', { programa: programa });
+      }
+      if (window.fbq) {
+        if (inscripcion) fbq('track', 'InitiateCheckout', { content_name: programa });
+        else fbq('track', 'Contact', { content_name: programa });
+      }
     });
   });
