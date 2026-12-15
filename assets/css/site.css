@@ -2236,3 +2236,15 @@
       .acceso { min-height: 0; padding: 1.5rem 1.3rem 1.3rem; }
       .acceso .a-t { font-size: 1.8rem; }
     }
+
+    .prog-proximo {
+      border-left: 2px solid var(--accent);
+      padding-left: 0.9rem;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: #B8B8B8;
+      max-width: 52ch;
+      margin: 0 0 1.6rem;
+    }
+
+    .prog-proximo b { color: var(--text); font-weight: 600; }
