@@ -29,7 +29,7 @@ Porque nadie puede usar las 22 horas: una persona va a una clase al día. CrossF
 No. Los 4 horarios están libres hoy (martes y jueves 13:15, lunes y miércoles 18:30). Ninguna clase de CrossFit cambia ni pierde cupos.
 
 **"¿Por qué solo plan anual?"**
-Es el mismo formato que CrossFit hoy y simplifica el cobro del estadio. Si insisten en algo más flexible, ten lista esta alternativa: **semestral a 5 UF** (5,5 % más caro que la mitad del anual), solo para quien toma solo HYROX.
+Es el mismo formato que CrossFit hoy y simplifica el cobro del estadio. Si insisten en algo más flexible, ten lista esta alternativa: **semestral a 5 UF** (11 % más caro que la mitad del anual, 4,5 UF), solo para quien toma solo HYROX.
 
 **"¿Y si no se llena?"**
 Propón una **evaluación a los 3 meses** con criterios claros (por ejemplo, ocupación media sobre 50 %). Al estadio le da control del riesgo y a ti te da tiempo para que el lanzamiento funcione.
