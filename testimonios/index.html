@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuéntame cómo te fue — CSL Fit Program</title>
+  <meta name="description" content="Comparte tu experiencia entrenando con Luis Casali. Tres preguntas cortas, dos minutos." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#111111" />
+
+  <link rel="canonical" href="https://cslfitprogram.com/testimonios/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CSL Fit Program" />
+  <meta property="og:title" content="Cuéntame cómo te fue entrenando conmigo" />
+  <meta property="og:description" content="Tres preguntas cortas sobre tu experiencia. Te toma dos minutos." />
+  <meta property="og:url" content="https://cslfitprogram.com/testimonios/" />
+  <meta property="og:image" content="https://cslfitprogram.com/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_CL" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;1,300&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/assets/css/site.css" />
+</head>
+<body>
+
+<div class="tst-wrap">
+  <a href="/" class="tst-marca">CSL-Fit · Luis Casali</a>
+
+  <h1>Cuéntame<br><em>cómo te fue</em></h1>
+  <p class="tst-lead">Quiero que quien entre a mi página lea experiencias reales, no solo mis certificaciones. Son tres preguntas y te toma un par de minutos. Responde como hables, sin formalidad — yo no corrijo nada sin mostrártelo antes.</p>
+
+  <form name="testimonio" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/testimonios/gracias.html">
+    <input type="hidden" name="form-name" value="testimonio" />
+    <p hidden><label>No llenar este campo: <input name="bot-field" /></label></p>
+
+    <div class="tst-campo">
+      <label for="nombre">¿Cómo te llamas?</label>
+      <input id="nombre" type="text" name="nombre" placeholder="Nombre y apellido" required />
+    </div>
+
+    <div class="tst-campo">
+      <label for="antes">1. ¿Cómo estabas cuando empezaste a entrenar conmigo?</label>
+      <p class="tst-ayuda">Tu nivel, qué te costaba, qué querías lograr. Lo que te acuerdes.</p>
+      <textarea id="antes" name="antes" rows="4" placeholder="Cuando llegué…" required></textarea>
+    </div>
+
+    <div class="tst-campo">
+      <label for="cambio">2. ¿Qué cambió?</label>
+      <p class="tst-ayuda">En tu entrenamiento, en tus marcas, en cómo te sientes o en cómo entiendes lo que haces.</p>
+      <textarea id="cambio" name="cambio" rows="4" placeholder="Lo que más cambió fue…" required></textarea>
+    </div>
+
+    <div class="tst-campo">
+      <label for="dudando">3. ¿Qué le dirías a alguien que está dudando?</label>
+      <p class="tst-ayuda">Alguien parecido a como eras tú antes de empezar.</p>
+      <textarea id="dudando" name="dudando" rows="4" placeholder="Le diría que…" required></textarea>
+    </div>
+
+    <div class="tst-campo">
+      <label for="logro">¿Hay algún logro o competencia que quieras mencionar?</label>
+      <p class="tst-ayuda">Opcional. Un campeonato, una categoría, una marca personal, un objetivo que cumpliste.</p>
+      <input id="logro" type="text" name="logro" placeholder="Opcional" />
+    </div>
+
+    <div class="tst-campo">
+      <label>¿Cómo quieres que aparezca tu nombre?</label>
+      <div class="tst-opciones">
+        <label><input type="radio" name="permiso" value="Nombre y apellido" required /><span>Con mi nombre y apellido</span></label>
+        <label><input type="radio" name="permiso" value="Solo nombre de pila" /><span>Solo mi nombre de pila</span></label>
+        <label><input type="radio" name="permiso" value="Solo iniciales" /><span>Solo mis iniciales</span></label>
+        <label><input type="radio" name="permiso" value="Prefiere que Luis le escriba antes" /><span>Prefiero que me escribas antes de publicarlo</span></label>
+      </div>
+    </div>
+
+    <div class="tst-campo">
+      <label for="contacto">¿Por dónde te ubico?</label>
+      <p class="tst-ayuda">Opcional. WhatsApp o Instagram, por si necesito preguntarte algo.</p>
+      <input id="contacto" type="text" name="contacto" placeholder="Opcional" />
+    </div>
+
+    <button type="submit" class="tst-enviar">Enviar →</button>
+
+    <p class="tst-nota">Nada se publica tal cual sin que lo veas antes. Si en algún momento quieres que lo saque, me dices y lo saco.</p>
+  </form>
+
+  <div class="tst-audio">
+    <p>¿Prefieres contármelo hablando? Mándame un audio por <a href="https://wa.me/56977095712?text=Hola%20Luis,%20te%20mando%20mi%20testimonio%20por%20audio" target="_blank" rel="noopener">WhatsApp</a> y yo lo paso a texto. Igual te lo muestro antes de publicar nada.</p>
+  </div>
+</div>
+
+</body>
+</html>
