@@ -97,25 +97,32 @@ El rango defendible es **8,5 a 10 UF**. 9 UF queda al medio. **Mantener 9 UF.**
 
 **Ojo con el horario.** Las 4 clases están en dos bloques distintos (13:15 y 18:30). La mayoría solo va a poder ir a un bloque, o sea, a 2 clases por semana. Por eso en la reunión conviene argumentar con 2 clases semanales y no con "hasta 4".
 
-### El riesgo real es el +5 UF, no el 9 UF
+### Alumnos necesarios para pagar a los coaches
 
-Al principio, lo más probable es que la mayoría de los inscritos sean socios de CrossFit que suman HYROX. Cada uno de ellos aporta 5 UF, no 9.
+Base: 4 clases a la semana × 48 semanas = 192 clases al año. UF a $41.500.
 
-Punto de equilibrio aproximado. **Supuesto: un coach a $20.000 por clase. Reemplázalo por tu número real.**
-- Coach: 4 clases × 48 semanas × $20.000 = $3.840.000 = 92,5 UF al año.
-- Equipamiento: 55 UF amortizado en 3 años = 18 UF al año.
-- Costo anual de la rama: unas 110 UF.
+| Pago por clase | Costo coach al año | Solo HYROX (9 UF) | Solo CrossFit + HYROX (+5 UF) |
+|---|---|---|---|
+| $25.000 | $4.800.000 = 115,7 UF | 13 alumnos | 24 alumnos |
+| $30.000 | $5.760.000 = 138,8 UF | 16 alumnos | 28 alumnos |
 
-| Si los inscritos pagan… | Alumnos para cubrir el costo |
-|---|---|
-| 9 UF (solo HYROX) | 12 |
-| 5 UF (CrossFit que suma HYROX) | 22 |
-| Mezcla mitad y mitad (7 UF promedio) | 16 |
+Si además se recupera el equipamiento en 3 años (55 UF ÷ 3 = 18,3 UF al año): con $25.000 se necesitan 15 o 27 alumnos, y con $30.000, 18 o 32.
 
-La capacidad real de la fase 1 es de unos 20 a 24 alumnos: 48 cupos con 2 a 2,5 clases por persona. **Si la rama se llena casi solo con socios de CrossFit a +5 UF, apenas se cubre el costo, incluso a plena capacidad.**
+**Combinaciones (solo pago de coach):**
 
-**Recomendación:**
-1. Mantener 9 UF y +5 UF para el lanzamiento. El +5 es el gancho para llenar rápido con la base que ya existe, y además ayuda a que esos socios renueven CrossFit.
-2. Enfocar la promoción del stand en **socios que no hacen CrossFit**: los que pagan 9 UF son los que hacen rentable la rama.
-3. En la evaluación de los 3 meses, revisar la mezcla. Si más del 70 % son socios de CrossFit que suman HYROX, proponer subir el +5 a **+6 UF** para el año 2. Con eso el plan conjunto queda en 21 UF, sigue con 3 UF de ahorro (12,5 %), y el punto de equilibrio baja de 22 a 18 alumnos.
-4. Antes de la reunión, reemplaza los $20.000 por clase por tu costo real y revisa si las cifras de la tabla siguen en pie.
+| Alumnos solo HYROX | $25.000: + CF que suman HYROX | Total | $30.000: + CF que suman HYROX | Total |
+|---|---|---|---|---|
+| 12 | 2 | 14 | 7 | 19 |
+| 10 | 6 | 16 | 10 | 20 |
+| 8 | 9 | 17 | 14 | 22 |
+| 5 | 15 | 20 | 19 | 24 |
+| 0 | 24 | 24 | 28 | 28 |
+
+Regla práctica: **1 alumno solo HYROX equivale a 1,8 alumnos de CrossFit que suman HYROX.** Quien entra nuevo al plan conjunto (20 UF) cuenta como "CF que suma HYROX": a la rama le aporta 5 UF.
+
+**Capacidad fase 1:** 48 cupos por semana. Si cada alumno va 2 veces por semana, se llenan con 24 alumnos. Con ausencias normales caben algo más inscritos.
+
+**Lectura:**
+- Con $25.000 por clase, la rama se paga con unos 16 a 20 alumnos con una mezcla razonable. Es alcanzable dentro de la capacidad.
+- Con $30.000 por clase se necesitan unos 20 a 24 alumnos, y al menos 5 a 8 deben ser solo HYROX. Si son todos socios de CrossFit, se necesitarían 28, más que la capacidad.
+- La promoción del stand debe apuntar a socios que hoy no hacen CrossFit: son los que más aportan a la rama.
