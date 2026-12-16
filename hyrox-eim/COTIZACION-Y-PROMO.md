@@ -8,13 +8,13 @@ Precios referenciales obtenidos de las webs de los proveedores en diciembre de 2
 
 | Ítem | Especificación HYROX | Qué pedir al proveedor |
 |---|---|---|
-| **Turf** | Carril de **12,5 m** de largo (50 m = 4 pasadas). El turf oficial para 2 carriles mide 2 m de ancho y 12,5 m de largo, o 16,2 m con zonas de fondo | Turf deportivo de alta densidad, fibra corta (~15–25 mm), **sin relleno de arena**, con base de goma o backing reforzado, apto para el arrastre de trineos. Medida mínima **14 × 2 m**; ideal **16 × 2 m** |
+| **Turf** | Carril de **12,5 m** de largo (50 m = 4 pasadas). El turf oficial para 2 carriles mide 2 m de ancho y 12,5 m de largo, o 16,2 m con zonas de fondo | Turf deportivo de alta densidad, fibra corta (~15–25 mm), **sin relleno de arena**, con base de goma o backing reforzado, apto para el arrastre de trineos. Medida elegida: **12 × 2 m** |
 | **Trineo** | Peso total con trineo: Push 102 kg (Women Open) / 152 kg (Men Open y Women Pro) / 202 kg (Men Pro). Pull 78 / 103 / 153 kg | Trineo de empuje con postes verticales, ojal delantero para la cuerda, uso comercial y capacidad **≥ 200 kg**. Preguntar el peso del trineo vacío para calcular la carga en discos |
 | **Cuerda** | La cuerda debe quedar dentro del box del atleta | Cuerda de sled pull de **15 m**, con mosquetón compatible con el ojal del trineo |
 | **Sandbags** | **10 kg** (Women Open) · **20 kg** (Men Open y Women Pro) · **30 kg** (Men Pro) | Sandbag de uso comercial con peso fijo (o con relleno y peso verificado), costuras reforzadas y asas |
 
 **Cantidades recomendadas para partir** (clases de ~10–12 personas con rotación por estaciones):
-- Turf: 1 pista de 2 carriles (16 × 2 m)
+- Turf: 1 pista de 2 carriles (12 × 2 m, decidido)
 - Trineos: 2
 - Cuerdas: 2
 - Sandbags: 4 × 10 kg, 4 × 20 kg, 2 × 30 kg
@@ -27,7 +27,7 @@ Precios referenciales obtenidos de las webs de los proveedores en diciembre de 2
 
 | Ítem | Proveedor | Precio ref. (CLP) | Nota |
 |---|---|---|---|
-| Turf | [Ironside: Gym Turf Negro 12 × 2 m](https://www.ironside.cl/products/gym-turf-negro-ironside-12x2-m) | $824.900 (~$34.400/m²) | **12 m queda corto para un carril de 12,5 m.** Preguntar si fabrican a medida 16 × 2 m |
+| Turf | [Ironside: Gym Turf Negro 12 × 2 m](https://www.ironside.cl/products/gym-turf-negro-ironside-12x2-m) | $824.900 (~$34.400/m²) | **Opción elegida.** El carril oficial mide 12,5 m; con 12 m se entrena sin problema |
 | Turf | [Artegrass](https://www.artegrass.cl/), [Winter Chile](https://www.winterchile.cl/productos/pasto-sintetico) | A cotizar | Instaladores de pasto deportivo. Pedir turf para el arrastre de trineos, no pasto de fútbol con relleno |
 | Trineo | [Kineglobal: Power Sled](https://kineglobal.cl/producto/trineo-multifuncional-power-sled/) | $269.990 | Estilo HYROX |
 | Trineo | [Fisioworkout: Trineo de arrastre y empuje](https://fisioworkout.cl/trineo-de-arrastre-y-empuje) | $293.990 | Uso comercial, capacidad 226 kg |
@@ -39,15 +39,15 @@ Precios referenciales obtenidos de las webs de los proveedores en diciembre de 2
 | Sandbag oficial | [Centr x HYROX Competition Sandbag](https://centr.com/products/centr-x-hyrox-competition-sandbag) | USD 132 (10 kg) / USD 153 (20 kg) | Importado: se vende sin arena y hay que sumar envío e impuestos |
 
 **Presupuesto preliminar** (2 trineos, 2 cuerdas, turf de 2 carriles):
-- Turf 16 × 2 m (32 m² × ~$34.400): **~$1.100.000**
+- Turf 12 × 2 m: **$824.900**
 - 2 trineos: **~$540.000–$590.000**
 - 2 cuerdas: **~$130.000**
 - Sandbags: a cotizar (precio local por peso)
-- **Total sin sandbags ni instalación: ~$1,8–1,9 millones**
+- **Total sin sandbags: ~$1,5 millones** ($1.494.860 con los trineos Kineglobal)
 
 ### Mensaje para pedir cotización (WhatsApp o correo)
 > Hola, estoy equipando una sala de entrenamiento HYROX en el Estadio Israelita Maccabi y necesito cotizar:
-> 1. Turf deportivo para el arrastre de trineos, 16 × 2 m (o la medida más cercana), alta densidad, sin relleno de arena.
+> 1. Turf deportivo para el arrastre de trineos, 12 × 2 m, alta densidad, sin relleno de arena.
 > 2. 2 trineos de empuje y arrastre de uso comercial, con capacidad ≥ 200 kg y ojal para cuerda. Indicar el peso del trineo vacío.
 > 3. 2 cuerdas de sled pull de 15 m con mosquetón.
 > 4. Sandbags de 10 kg (×4), 20 kg (×4) y 30 kg (×2).
@@ -59,7 +59,7 @@ Precios referenciales obtenidos de las webs de los proveedores en diciembre de 2
 ## 3. Promoción: cómo hacer que funcione rápido
 
 ### Acciones de mayor impacto (primeras 2 semanas)
-1. **Stand "Prueba el sled" en el estadio.** Un sábado o domingo, en la hora de más público, se pone la pista de turf y un trineo en una zona de paso. Cada persona empuja un carril de 12,5 m, se le toma el tiempo y queda en una tabla. Quien deja su WhatsApp recibe una clase de prueba. Es la acción que más leads genera, porque llega a socios que no van al box.
+1. **Stand "Prueba el sled" en el estadio.** Un sábado o domingo, en la hora de más público, se pone la pista de turf y un trineo en una zona de paso. Cada persona empuja un carril de 12 m, se le toma el tiempo y queda en una tabla. Quien deja su WhatsApp recibe una clase de prueba. Es la acción que más leads genera, porque llega a socios que no van al box.
 2. **Polera para los primeros inscritos.** Los primeros 20 inscritos reciben una polera "HYROX EIM · Founding Member" (con tu merch CSL-FIT). No cambia el precio: es un reconocimiento que genera urgencia y contenido.
 3. **"Trae a tu dupla".** HYROX Doubles es la puerta de entrada más fácil. Ofrecer un precio por pareja (amigos, matrimonios, padre e hijo) y armar desde el inicio el objetivo de "correr juntos un HYROX".
 4. **HYROX Finisher en las clases de CrossFit.** Durante la semana de lanzamiento, cerrar algunas clases de CrossFit con 5 minutos de estaciones HYROX. Esos alumnos ya están en el box: es la conversión más barata.

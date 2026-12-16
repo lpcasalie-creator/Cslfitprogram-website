@@ -9,7 +9,7 @@ Para presentar usa la presentación de 9 láminas. Lleva la propuesta de 8 pági
 | # | Decisión | Mi recomendación |
 |---|---|---|
 | 1 | ¿Quien tiene el plan conjunto puede ir a CrossFit y a HYROX el mismo día? | **Sí, una clase de cada rama.** El ejemplo de la lámina 6 ($1.729 por clase) depende de esto. Si no se permite, el plan conjunto no da más clases y el argumento se cae. |
-| 2 | ¿Quién paga el equipamiento (52–57 UF)? | Llega con una posición propia: **que lo compre el estadio** y quede como activo del club. Si no aceptan, propón un esquema compartido. |
+| 2 | ¿Quién paga el equipamiento (46–50 UF)? | Llega con una posición propia: **que lo compre el estadio** y quede como activo del club. Si no aceptan, propón un esquema compartido. |
 | 3 | ¿Cómo se reparte el ingreso de la rama y cómo se te paga? | No está en la presentación, y te lo van a preguntar. Ten claro tu número mínimo (fijo, porcentaje o mixto) antes de entrar. |
 | 4 | ¿Qué pasa si alguien entra a mitad de año? | **Prorrateo por meses restantes.** Ejemplo: quien entra en julio paga 9 UF × 6/12 = 4,5 UF. Lo mismo para sumar HYROX: 5 UF × 6/12 = 2,5 UF. |
 | 5 | Fecha de inicio | Ver el punto 3.2 sobre el verano. |
@@ -63,8 +63,8 @@ HYROX es una marca registrada. Para que un gimnasio ofrezca clases con el nombre
 - **Recomendación:** hacer el stand "Prueba el sled" y abrir inscripciones en enero, cuando el estadio está lleno de familias. Las clases parten la primera semana de marzo, con la vuelta a la rutina.
 
 ### 3.3 Medidas del box
-- El carril oficial mide 12,5 m y el turf cotizado mide 16 × 2 m. **Mide el box antes de la reunión.**
-- Si no hay 16 m en línea recta, se puede usar un carril más corto (por ejemplo, 10 m × 5 pasadas para los 50 m). En ese caso, ajusta el turf y el presupuesto.
+- El turf cotizado mide 12 × 2 m (el carril oficial mide 12,5 m). **Mide el box antes de la reunión:** se necesitan 12 m en línea recta, más espacio en los extremos para girar y cargar los trineos.
+- Con carriles de 12 m, los 50 m de competencia son 4 pasadas más 2 m. En clase basta con 4 pasadas (48 m).
 
 ### 3.4 CrossFit La Dehesa en la lámina de comparación
 Aparece con nombre en la nota al pie. Como haces clínicas ahí, si prefieres no nombrarlo, cámbialo por "box de La Dehesa".
@@ -106,7 +106,7 @@ Base: 4 clases a la semana × 48 semanas = 192 clases al año. UF a $41.500.
 | $25.000 | $4.800.000 = 115,7 UF | 13 alumnos | 24 alumnos |
 | $30.000 | $5.760.000 = 138,8 UF | 16 alumnos | 28 alumnos |
 
-Si además se recupera el equipamiento en 3 años (55 UF ÷ 3 = 18,3 UF al año): con $25.000 se necesitan 15 o 27 alumnos, y con $30.000, 18 o 32.
+Si además se recupera el equipamiento en 3 años (48 UF ÷ 3 = 16 UF al año): con $25.000 se necesitan 15 o 27 alumnos, y con $30.000, 18 o 31.
 
 **Combinaciones (solo pago de coach):**
 
