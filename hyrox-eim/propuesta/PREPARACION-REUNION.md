@@ -23,7 +23,11 @@ Para presentar usa la presentación de 9 láminas. Lleva la propuesta de 8 pági
 Sin comprometer una proyección: la fase 1 tiene 48 cupos semanales. Con 2 a 3 clases por persona, eso da para unos 15 a 20 alumnos de HYROX. Con 6 alumnos de solo HYROX (54 UF) ya se cubre la inversión en equipamiento.
 
 **"¿Por qué HYROX cuesta 9 UF si tiene solo 4 horas y CrossFit tiene 22?"**
-Porque nadie puede usar las 22 horas: una persona va a una clase al día. CrossFit permite hasta 6 clases por semana y HYROX hasta 4, es decir, 4/6 del acceso. A precio proporcional costaría 10 UF, y se propone 9. A igual cantidad de clases, HYROX es un 40 % más barato por clase.
+Porque nadie puede usar las 22 horas: una persona va a una clase al día. Lo que se compara es cuántas clases usa el alumno, no cuántas horas ofrece el horario. Responde con el caso real:
+- Quien trabaja y solo puede ir lunes y miércoles a las 18:30 hace 2 clases a la semana: paga **$3.891 por clase**.
+- Un alumno de CrossFit que va 3 o 4 veces a la semana paga **$4.323 o $3.242 por clase**.
+- Es decir, por clase usada, HYROX queda en el mismo rango que CrossFit.
+Si insisten: con el máximo de cada rama (6 clases de CrossFit, 4 de HYROX), el precio proporcional sería 10 UF, y se propone 9.
 
 **"¿No le quita espacio a CrossFit?"**
 No. Los 4 horarios están libres hoy (martes y jueves 13:15, lunes y miércoles 18:30). Ninguna clase de CrossFit cambia ni pierde cupos.
@@ -72,3 +76,46 @@ Aparece con nombre en la nota al pie. Como haces clínicas ahí, si prefieres no
 - Todos los cálculos están verificados: precios en pesos, valor por clase, porcentajes de la comparación y totales de la inversión.
 - Los precios son coherentes entre la presentación y la propuesta.
 - Ninguna de las dos versiones tiene precio de socio fundador.
+
+---
+
+## Anexo (uso interno, no presentar): ¿el 9 UF está bien calculado?
+
+**Por horas ofrecidas, no.** 4 de 22 horas es el 18 %, o sea 2,7 UF. Ese es el número que puede sacar alguien del directorio. No sirve, porque el alumno usa una clase al día, no 22 horas.
+
+**Por clases que el alumno puede usar, sí.** Tres formas de medirlo:
+
+| Criterio | Proporción HYROX / CrossFit | Precio equivalente |
+|---|---|---|
+| Máximo de clases (4 vs 6 por semana) | 67 % | 10 UF |
+| Uso real (2 vs 3 por semana) | 67 % | 10 UF |
+| Uso real (2 vs 3,5 por semana) | 57 % | 8,6 UF |
+
+El rango defendible es **8,5 a 10 UF**. 9 UF queda al medio. **Mantener 9 UF.**
+
+**Por qué no tiene que ser proporcional exacto.** Los costos fijos de la rama (coach, equipamiento, mantención) se reparten en solo 4 clases semanales, no en 22. Por eso el precio por hora ofrecida de HYROX es más alto (2,25 UF contra 0,68 UF en CrossFit), y eso es correcto. Una clase de HYROX cuesta lo mismo de dictar que una de CrossFit, pero tiene menos horarios entre los que repartir ese costo.
+
+**Ojo con el horario.** Las 4 clases están en dos bloques distintos (13:15 y 18:30). La mayoría solo va a poder ir a un bloque, o sea, a 2 clases por semana. Por eso en la reunión conviene argumentar con 2 clases semanales y no con "hasta 4".
+
+### El riesgo real es el +5 UF, no el 9 UF
+
+Al principio, lo más probable es que la mayoría de los inscritos sean socios de CrossFit que suman HYROX. Cada uno de ellos aporta 5 UF, no 9.
+
+Punto de equilibrio aproximado. **Supuesto: un coach a $20.000 por clase. Reemplázalo por tu número real.**
+- Coach: 4 clases × 48 semanas × $20.000 = $3.840.000 = 92,5 UF al año.
+- Equipamiento: 55 UF amortizado en 3 años = 18 UF al año.
+- Costo anual de la rama: unas 110 UF.
+
+| Si los inscritos pagan… | Alumnos para cubrir el costo |
+|---|---|
+| 9 UF (solo HYROX) | 12 |
+| 5 UF (CrossFit que suma HYROX) | 22 |
+| Mezcla mitad y mitad (7 UF promedio) | 16 |
+
+La capacidad real de la fase 1 es de unos 20 a 24 alumnos: 48 cupos con 2 a 2,5 clases por persona. **Si la rama se llena casi solo con socios de CrossFit a +5 UF, apenas se cubre el costo, incluso a plena capacidad.**
+
+**Recomendación:**
+1. Mantener 9 UF y +5 UF para el lanzamiento. El +5 es el gancho para llenar rápido con la base que ya existe, y además ayuda a que esos socios renueven CrossFit.
+2. Enfocar la promoción del stand en **socios que no hacen CrossFit**: los que pagan 9 UF son los que hacen rentable la rama.
+3. En la evaluación de los 3 meses, revisar la mezcla. Si más del 70 % son socios de CrossFit que suman HYROX, proponer subir el +5 a **+6 UF** para el año 2. Con eso el plan conjunto queda en 21 UF, sigue con 3 UF de ahorro (12,5 %), y el punto de equilibrio baja de 22 a 18 alumnos.
+4. Antes de la reunión, reemplaza los $20.000 por clase por tu costo real y revisa si las cifras de la tabla siguen en pie.
