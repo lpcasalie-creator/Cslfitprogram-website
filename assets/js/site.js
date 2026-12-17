@@ -113,6 +113,15 @@ function toggleProgram(el) {
       });
     });
 
+    sec.querySelectorAll('.merch-cap[data-crystal]').forEach(card => {
+      const link = card.querySelector('.merch-cap-cta'); const color = card.dataset.crystal;
+      link.href = WA + encodeURIComponent(`Hola Luis, quiero estar en la lista de espera de la Skull & Bones Crystal Dye en ${color.toLowerCase()}. Mi talla: `);
+      link.addEventListener('click', () => {
+        if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_crystal', item_name: 'Polera Skull & Bones Crystal Dye ' + color });
+        if (window.fbq) fbq('track', 'Lead', { content_name: 'Polera Skull & Bones Crystal Dye ' + color, content_category: 'lista_espera_crystal' });
+      });
+    });
+
     sec.querySelectorAll('.merch-cap[data-polera]').forEach(card => {
       const link = card.querySelector('.merch-cap-cta'); const modelo = card.dataset.polera;
       link.href = WA + encodeURIComponent('linea' in card.dataset
