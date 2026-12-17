@@ -1651,6 +1651,9 @@
 
     .merch-patches-grid { grid-template-columns: repeat(5, 1fr); }
     .merch-grid4 { grid-template-columns: repeat(4, 1fr); }
+    .merch-grid2 { grid-template-columns: repeat(2, 1fr); }
+    .merch-grid2 .merch-cap img { height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; }
+    @media (max-width: 640px) { .merch-grid2 { grid-template-columns: 1fr; } }
     .merch-drop02 .merch-grid3 { grid-template-columns: repeat(3, 1fr); }
     @media (max-width: 1000px) { .merch-grid4, .merch-drop02 .merch-grid3 { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 640px) { .merch-grid4 { grid-template-columns: 1fr 1fr; gap: 0.8rem; } .merch-grid4 .merch-cap-body p { display: none; } .merch-grid4 .merch-cap-body h3 { font-size: 1.15rem; } .merch-grid4 .merch-cap-cta { font-size: 0.7rem; padding: 0.6rem 0.4rem; margin-top: auto; } }
