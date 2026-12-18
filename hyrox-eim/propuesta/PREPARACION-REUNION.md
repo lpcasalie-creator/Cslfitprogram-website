@@ -38,6 +38,13 @@ Es el mismo formato que CrossFit hoy y simplifica el cobro del estadio. Si insis
 **"¿Y si no se llena?"**
 Propón una **evaluación a los 3 meses** con criterios claros (por ejemplo, ocupación media sobre 50 %). Al estadio le da control del riesgo y a ti te da tiempo para que el lanzamiento funcione.
 
+**"¿Y una clase el sábado?"** (opción en estudio, no comprometer en la reunión)
+Hay dos alternativas:
+- **Agregar HYROX el sábado de 12:00 a 13:00**, después de la última clase de CrossFit. HYROX pasa a 5 clases y 60 cupos por semana, y CrossFit no pierde nada. Cuesta 48 clases más de coach al año: $1.200.000 (29 UF) a $25.000 por clase, o $1.440.000 (35 UF) a $30.000. Para cubrirlo se necesitan unos 4 alumnos más de solo HYROX, o 6 a 7 socios de CrossFit más que sumen HYROX.
+- **Reemplazar la clase de CrossFit de las 11:00 por HYROX.** No suma costo de coach, pero CrossFit baja de 22 a 21 horas y pierde una clase de sábado. Contradice lo que se presenta ("CrossFit mantiene sus 22 horas").
+
+**Recomendación:** si se hace, que sea la clase de 12:00 a 13:00, y abrirla cuando se confirme la demanda (por ejemplo, en la evaluación de los 3 meses). El sábado sirve para quien trabaja en la semana y para sesiones más largas tipo Sim Day. Con 5 días de clase, el precio de 9 UF se defiende todavía mejor: 5 de 6 días daría 12,5 UF proporcional.
+
 **"¿Dónde corren?"**
 Hay que definir una ruta medida dentro del estadio (pista o circuito). Llévala pensada, idealmente con la distancia medida, y que no cruce zonas con niños o tránsito.
 
