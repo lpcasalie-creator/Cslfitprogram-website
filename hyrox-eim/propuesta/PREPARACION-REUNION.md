@@ -8,7 +8,7 @@ Para presentar usa la presentación de 9 láminas. Lleva la propuesta de 8 pági
 
 | # | Decisión | Mi recomendación |
 |---|---|---|
-| 1 | ¿Quien tiene el plan conjunto puede ir a CrossFit y a HYROX el mismo día? | **Sí, una clase de cada rama.** El ejemplo de la lámina 6 ($1.729 por clase) depende de esto. Si no se permite, el plan conjunto no da más clases y el argumento se cae. |
+| 1 | ¿Quien tiene el plan conjunto puede ir a CrossFit y a HYROX el mismo día? | **Sí, una clase de cada rama.** El ejemplo de la lámina 6 ($1.921 por clase) depende de esto. Si no se permite, el plan conjunto no da más clases y el argumento se cae. |
 | 2 | ¿Quién paga el equipamiento (46–50 UF)? | Llega con una posición propia: **que lo compre el estadio** y quede como activo del club. Si no aceptan, propón un esquema compartido. |
 | 3 | ¿Cómo se reparte el ingreso de la rama y cómo se te paga? | No está en la presentación, y te lo van a preguntar. Ten claro tu número mínimo (fijo, porcentaje o mixto) antes de entrar. |
 | 4 | ¿Qué pasa si alguien entra a mitad de año? | **Prorrateo por meses restantes.** Ejemplo: quien entra en julio paga 9 UF × 6/12 = 4,5 UF. Lo mismo para sumar HYROX: 5 UF × 6/12 = 2,5 UF. |
@@ -24,13 +24,13 @@ Sin comprometer una proyección: la fase 1 tiene 48 cupos semanales. Con 2 a 3 c
 
 **"¿Por qué HYROX cuesta 9 UF si tiene solo 4 horas y CrossFit tiene 22?"**
 Porque nadie puede usar las 22 horas: una persona va a una clase al día. Lo que se compara es cuántas clases usa el alumno, no cuántas horas ofrece el horario. Responde con el caso real:
-- Quien trabaja y solo puede ir lunes y miércoles a las 18:30 hace 2 clases a la semana: paga **$3.891 por clase**.
+- Quien trabaja y solo puede ir lunes y miércoles a las 18:30 (o miércoles y viernes a las 13:15) hace 2 clases a la semana: paga **$3.891 por clase**.
 - Un alumno de CrossFit que va 3 o 4 veces a la semana paga **$4.323 o $3.242 por clase**.
 - Es decir, por clase usada, HYROX queda en el mismo rango que CrossFit.
-Si insisten: con el máximo de cada rama (6 clases de CrossFit, 4 de HYROX), el precio proporcional sería 10 UF, y se propone 9.
+No argumentes con el máximo de clases: HYROX permite hasta 3 por semana y CrossFit 6, y esa proporción (50 %) daría 7,5 UF. Si lo plantean, responde que casi nadie va a todas las clases y que HYROX reparte el costo del coach y del equipamiento en solo 4 clases semanales.
 
 **"¿No le quita espacio a CrossFit?"**
-No. Los 4 horarios están libres hoy (martes y jueves 13:15, lunes y miércoles 18:30). Ninguna clase de CrossFit cambia ni pierde cupos.
+No. CrossFit mantiene sus 22 horas y sus cupos. Lo único que cambia es el bloque de las 13:15: CrossFit pasa a lunes, martes y jueves, y HYROX queda miércoles y viernes. Avisa con tiempo a los alumnos que hoy van miércoles o viernes a esa hora.
 
 **"¿Por qué solo plan anual?"**
 Es el mismo formato que CrossFit hoy y simplifica el cobro del estadio. Si insisten en algo más flexible, ten lista esta alternativa: **semestral a 5 UF** (11 % más caro que la mitad del anual, 4,5 UF), solo para quien toma solo HYROX.
@@ -59,7 +59,7 @@ HYROX es una marca registrada. Para que un gimnasio ofrezca clases con el nombre
 
 ### 3.2 Verano
 - Hoy es diciembre. En enero y febrero muchos socios salen de vacaciones.
-- Las clases de martes y jueves a las 13:15 implican correr con mucho calor. Define un protocolo para esos días: carrera en sombra, intervalos más cortos o reemplazar los km por SkiErg o remo en las semanas de calor extremo.
+- Las clases de miércoles y viernes a las 13:15 implican correr con mucho calor. Define un protocolo para esos días: carrera en sombra, intervalos más cortos o reemplazar los km por SkiErg o remo en las semanas de calor extremo.
 - **Recomendación:** hacer el stand "Prueba el sled" y abrir inscripciones en enero, cuando el estadio está lleno de familias. Las clases parten la primera semana de marzo, con la vuelta a la rutina.
 
 ### 3.3 Medidas del box
@@ -87,15 +87,15 @@ Aparece con nombre en la nota al pie. Como haces clínicas ahí, si prefieres no
 
 | Criterio | Proporción HYROX / CrossFit | Precio equivalente |
 |---|---|---|
-| Máximo de clases (4 vs 6 por semana) | 67 % | 10 UF |
+| Máximo de clases (3 vs 6 por semana) | 50 % | 7,5 UF |
 | Uso real (2 vs 3 por semana) | 67 % | 10 UF |
 | Uso real (2 vs 3,5 por semana) | 57 % | 8,6 UF |
 
-El rango defendible es **8,5 a 10 UF**. 9 UF queda al medio. **Mantener 9 UF.**
+Con el horario nuevo, HYROX tiene clase 3 días (lunes, miércoles y viernes; el miércoles en dos horarios), así que el máximo baja a 3 clases por semana y el criterio del máximo da 7,5 UF. El uso real sigue dando 8,6 a 10 UF, porque casi todos van a un solo bloque (2 clases por semana). **Mantener 9 UF y argumentar siempre con el uso real, no con el máximo.**
 
 **Por qué no tiene que ser proporcional exacto.** Los costos fijos de la rama (coach, equipamiento, mantención) se reparten en solo 4 clases semanales, no en 22. Por eso el precio por hora ofrecida de HYROX es más alto (2,25 UF contra 0,68 UF en CrossFit), y eso es correcto. Una clase de HYROX cuesta lo mismo de dictar que una de CrossFit, pero tiene menos horarios entre los que repartir ese costo.
 
-**Ojo con el horario.** Las 4 clases están en dos bloques distintos (13:15 y 18:30). La mayoría solo va a poder ir a un bloque, o sea, a 2 clases por semana. Por eso en la reunión conviene argumentar con 2 clases semanales y no con "hasta 4".
+**Ojo con el horario.** Las 4 clases están en dos bloques distintos: lunes y miércoles 18:30, y miércoles y viernes 13:15. La mayoría solo va a poder ir a un bloque, o sea, a 2 clases por semana. Por eso en la reunión conviene argumentar con 2 clases semanales y no con el máximo de 3.
 
 ### Alumnos necesarios para pagar a los coaches
 
