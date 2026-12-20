@@ -42,15 +42,22 @@ function toggleProgram(el) {
     });
   });
 
+  // Aviso de la portada con fecha: pasado data-hero-hasta vuelve a un texto neutro.
+  document.querySelectorAll('[data-hero-hasta]').forEach(a => {
+    if (Date.now() > new Date(a.dataset.heroHasta + ':00-03:00')) a.lastChild.textContent = 'Merch CSL-FIT · Ver la colección →';
+  });
+
   // Merch Drop 01. Para abrir la preventa: en <section id="merch"> poner
   // data-estado="abierta" y data-cierre="AAAA-MM-DDTHH:MM" (hora de Chile).
   (() => {
     const sec = document.getElementById('merch');
     if (!sec) return;
     const WA = 'https://wa.me/56977095712?text=';
-    const PRECIO = 22990, PACK = 44990;
-    const abierta = sec.dataset.estado === 'abierta';
+    const PRECIO = 25000, PACK = 48000;
     const cierre = sec.dataset.cierre ? new Date(sec.dataset.cierre + ':00-03:00') : null;
+    // Pasada la fecha de cierre, la página vuelve sola al modo lista de espera.
+    const cerrada = cierre && Date.now() > cierre;
+    const abierta = sec.dataset.estado === 'abierta' && !cerrada;
     const fechaTxt = cierre ? cierre.toLocaleDateString('es-CL', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'America/Santiago' }) : '';
     const track = (tipo, item, valor) => {
       if (window.gtag) gtag('event', 'generate_lead', { lead_type: tipo, item_name: item, value: valor, currency: 'CLP' });
@@ -66,7 +73,7 @@ function toggleProgram(el) {
       sec.querySelectorAll('.merch-tag').forEach(el => el.textContent = 'Preventa');
       sec.querySelectorAll('.merch-reserve, [data-merch-pack]').forEach(el => el.textContent = 'Reservar por WhatsApp →');
       const hero = document.querySelector('[data-hero-drop]');
-      if (hero) hero.lastChild.textContent = 'Preventa Skull & Bones abierta' + (fechaTxt ? ' hasta el ' + fechaTxt : '') + ' →';
+      if (hero) hero.lastChild.textContent = 'Preventa Road to Level 4 abierta' + (fechaTxt ? ' hasta el ' + fechaTxt : '') + ' →';
       const cd = sec.querySelector('[data-merch-countdown]');
       if (cd) {
         const tick = () => {
@@ -77,6 +84,17 @@ function toggleProgram(el) {
         };
         tick(); setInterval(tick, 30000);
       }
+    } else if (cerrada) {
+      sec.querySelector('[data-merch-titulo]').textContent = 'La preventa Road to Level 4 cerró el ' + fechaTxt + '.';
+      sec.querySelector('[data-merch-texto]').textContent = 'Gracias a todos los que reservaron. Elige tu talla y súmate a la lista para la próxima producción.';
+      const extra = sec.querySelector('.merch-road-extra');
+      if (extra) extra.remove();
+    }
+
+    const aporte = sec.querySelector('[data-merch-aporte]');
+    if (aporte) {
+      aporte.href = WA + encodeURIComponent('Hola Luis, quiero hacer un aporte voluntario para tu curso CrossFit Level 4.');
+      aporte.addEventListener('click', () => track('aporte_level4', 'Aporte voluntario Level 4', 0));
     }
 
     sec.querySelectorAll('.merch-card[data-modelo]').forEach(card => {
@@ -86,8 +104,8 @@ function toggleProgram(el) {
       const modelo = card.dataset.modelo;
       const update = () => {
         const msg = abierta
-          ? `Hola Luis, quiero reservar la polera CSL-FIT ${modelo} en talla ${sel.value} (preventa Drop 01).`
-          : `Hola Luis, quiero estar en la lista de espera de la polera CSL-FIT ${modelo}, talla ${sel.value}. Avísame cuando abra la preventa del Drop 01.`;
+          ? `Hola Luis, quiero reservar la polera CSL-FIT ${modelo} en talla ${sel.value} (preventa Road to Level 4).`
+          : `Hola Luis, quiero estar en la lista de espera de la polera CSL-FIT ${modelo}, talla ${sel.value}. Avísame cuando abra la próxima preventa.`;
         link.href = WA + encodeURIComponent(msg);
       };
       sel.addEventListener('change', update);
@@ -137,8 +155,8 @@ function toggleProgram(el) {
     const pack = sec.querySelector('[data-merch-pack]');
     if (pack) {
       pack.href = WA + encodeURIComponent(abierta
-        ? 'Hola Luis, quiero reservar el pack de 2 poleras Skull & Bones (preventa Drop 01). Tallas: '
-        : 'Hola Luis, quiero estar en la lista de espera del pack de 2 poleras Skull & Bones (Drop 01). Tallas: ');
+        ? 'Hola Luis, quiero reservar el pack de 2 poleras (preventa Road to Level 4). Modelos y tallas: '
+        : 'Hola Luis, quiero estar en la lista de espera del pack de 2 poleras. Modelos y tallas: ');
       pack.addEventListener('click', () => track(tipo, 'Pack 2 poleras', PACK));
     }
   })();
