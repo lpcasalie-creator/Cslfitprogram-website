@@ -98,19 +98,29 @@ function toggleProgram(el) {
     }
 
     sec.querySelectorAll('.merch-card[data-modelo]').forEach(card => {
-      const sel = card.querySelector('select');
+      // Talla: el select con data-talla, o el único select de la tarjeta.
+      // Diseño opcional (crop top): select con data-variante, que además cambia la foto.
+      const sel = card.querySelector('select[data-talla]') || card.querySelector('select:not([data-variante])');
+      const variante = card.querySelector('select[data-variante]');
       const link = card.querySelector('.merch-reserve');
       if (!sel || !link) return;
-      const modelo = card.dataset.modelo;
+      const prenda = card.dataset.prenda || 'la polera';
+      const modelo = () => variante ? variante.value : card.dataset.modelo;
       const update = () => {
         const msg = abierta
-          ? `Hola Luis, quiero reservar la polera CSL-FIT ${modelo} en talla ${sel.value} (preventa Road to Level 4).`
-          : `Hola Luis, quiero estar en la lista de espera de la polera CSL-FIT ${modelo}, talla ${sel.value}. Avísame cuando abra la próxima preventa.`;
+          ? `Hola Luis, quiero reservar ${prenda} CSL-FIT ${modelo()} en talla ${sel.value} (preventa Road to Level 4).`
+          : `Hola Luis, quiero estar en la lista de espera de ${prenda} CSL-FIT ${modelo()}, talla ${sel.value}. Avísame cuando abra la próxima preventa.`;
         link.href = WA + encodeURIComponent(msg);
       };
       sel.addEventListener('change', update);
+      if (variante) variante.addEventListener('change', () => {
+        const img = card.querySelector('[data-crop-img]');
+        const src = variante.selectedOptions[0].dataset.img;
+        if (img && src) img.src = src;
+        update();
+      });
       update();
-      link.addEventListener('click', () => track(tipo, `${modelo} · ${sel.value}`, PRECIO));
+      link.addEventListener('click', () => track(tipo, `${variante ? 'Crop ' : ''}${modelo()} · ${sel.value}`, PRECIO));
     });
 
     sec.querySelectorAll('.merch-cap[data-cap]').forEach(card => {
@@ -155,9 +165,9 @@ function toggleProgram(el) {
     const pack = sec.querySelector('[data-merch-pack]');
     if (pack) {
       pack.href = WA + encodeURIComponent(abierta
-        ? 'Hola Luis, quiero reservar el pack de 2 poleras (preventa Road to Level 4). Modelos y tallas: '
-        : 'Hola Luis, quiero estar en la lista de espera del pack de 2 poleras. Modelos y tallas: ');
-      pack.addEventListener('click', () => track(tipo, 'Pack 2 poleras', PACK));
+        ? 'Hola Luis, quiero reservar el pack de 2 (preventa Road to Level 4). Prendas, modelos y tallas: '
+        : 'Hola Luis, quiero estar en la lista de espera del pack de 2. Prendas, modelos y tallas: ');
+      pack.addEventListener('click', () => track(tipo, 'Pack de 2', PACK));
     }
   })();
 

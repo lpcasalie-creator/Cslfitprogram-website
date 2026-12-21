@@ -2471,3 +2471,7 @@
       .tst-card { padding: 1.6rem 1.4rem 1.4rem; }
       .tst-card blockquote { font-size: 0.94rem; }
     }
+
+    /* Crop top: precio arriba y los dos selectores (diseño y talla) debajo, para que quepan en celular. */
+    .merch-card[data-prenda] .merch-buy { flex-wrap: wrap; justify-content: flex-start; row-gap: 0.8rem; column-gap: 1.4rem; }
+    .merch-card[data-prenda] .merch-price { flex-basis: 100%; }
