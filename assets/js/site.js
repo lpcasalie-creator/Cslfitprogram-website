@@ -73,7 +73,7 @@ function toggleProgram(el) {
       sec.querySelectorAll('.merch-tag').forEach(el => el.textContent = 'Preventa');
       sec.querySelectorAll('.merch-reserve, [data-merch-pack]').forEach(el => el.textContent = 'Reservar por WhatsApp →');
       const hero = document.querySelector('[data-hero-drop]');
-      if (hero) hero.lastChild.textContent = 'Preventa Road to Level 4 abierta' + (fechaTxt ? ' hasta el ' + fechaTxt : '') + ' →';
+      if (hero) hero.lastChild.textContent = 'Preventa de poleras y crop tops abierta' + (fechaTxt ? ' hasta el ' + fechaTxt : '') + ' →';
       const cd = sec.querySelector('[data-merch-countdown]');
       if (cd) {
         const tick = () => {
@@ -85,16 +85,8 @@ function toggleProgram(el) {
         tick(); setInterval(tick, 30000);
       }
     } else if (cerrada) {
-      sec.querySelector('[data-merch-titulo]').textContent = 'La preventa Road to Level 4 cerró el ' + fechaTxt + '.';
+      sec.querySelector('[data-merch-titulo]').textContent = 'La preventa cerró el ' + fechaTxt + '.';
       sec.querySelector('[data-merch-texto]').textContent = 'Gracias a todos los que reservaron. Elige tu talla y súmate a la lista para la próxima producción.';
-      const extra = sec.querySelector('.merch-road-extra');
-      if (extra) extra.remove();
-    }
-
-    const aporte = sec.querySelector('[data-merch-aporte]');
-    if (aporte) {
-      aporte.href = WA + encodeURIComponent('Hola Luis, quiero hacer un aporte voluntario para tu curso CrossFit Level 4.');
-      aporte.addEventListener('click', () => track('aporte_level4', 'Aporte voluntario Level 4', 0));
     }
 
     sec.querySelectorAll('.merch-card[data-modelo]').forEach(card => {
@@ -108,7 +100,7 @@ function toggleProgram(el) {
       const modelo = () => variante ? variante.value : card.dataset.modelo;
       const update = () => {
         const msg = abierta
-          ? `Hola Luis, quiero reservar ${prenda} CSL-FIT ${modelo()} en talla ${sel.value} (preventa Road to Level 4).`
+          ? `Hola Luis, quiero reservar ${prenda} CSL-FIT ${modelo()} en talla ${sel.value} (preventa Drop 01).`
           : `Hola Luis, quiero estar en la lista de espera de ${prenda} CSL-FIT ${modelo()}, talla ${sel.value}. Avísame cuando abra la próxima preventa.`;
         link.href = WA + encodeURIComponent(msg);
       };
@@ -165,7 +157,7 @@ function toggleProgram(el) {
     const pack = sec.querySelector('[data-merch-pack]');
     if (pack) {
       pack.href = WA + encodeURIComponent(abierta
-        ? 'Hola Luis, quiero reservar el pack de 2 (preventa Road to Level 4). Prendas, modelos y tallas: '
+        ? 'Hola Luis, quiero reservar el pack de 2 (preventa Drop 01). Prendas, modelos y tallas: '
         : 'Hola Luis, quiero estar en la lista de espera del pack de 2. Prendas, modelos y tallas: ');
       pack.addEventListener('click', () => track(tipo, 'Pack de 2', PACK));
     }
