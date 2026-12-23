@@ -1,5 +1,11 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+    /* Las imágenes llevan width/height en el HTML para que el navegador
+       reserve su espacio y la página no salte al cargar. Esta regla deja
+       que el alto lo siga decidiendo el diseño; las reglas con clase, que
+       fijan un alto concreto, mandan sobre esta por especificidad. */
+    img { height: auto; }
+
     :root {
       --black: #111111;
       --dark: #181818;
