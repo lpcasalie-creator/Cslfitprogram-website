@@ -20,6 +20,29 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="es_CL" />
 
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JZTSQQKQC2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JZTSQQKQC2');
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '984152100780445');
+    fbq('track', 'PageView');
+  </script>
+
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
@@ -30,6 +53,9 @@
   <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
 <body>
+
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript=1" /></noscript>
 
 <div class="tst-wrap">
   <a href="/" class="tst-marca">CSL-Fit · Luis Casali</a>
@@ -98,9 +124,10 @@
   </form>
 
   <div class="tst-audio">
-    <p>¿Prefieres contármelo hablando? Mándame un audio por <a href="https://wa.me/56977095712?text=Hola%20Luis,%20te%20mando%20mi%20testimonio%20por%20audio" target="_blank" rel="noopener">WhatsApp</a> y yo lo paso a texto.</p>
+    <p>¿Prefieres contármelo hablando? Mándame un audio por <a data-programa="Testimonio por audio" href="https://wa.me/56977095712?text=Hola%20Luis,%20te%20mando%20mi%20testimonio%20por%20audio" target="_blank" rel="noopener">WhatsApp</a> y yo lo paso a texto.</p>
   </div>
 </div>
 
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

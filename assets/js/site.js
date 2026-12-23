@@ -14,24 +14,30 @@ function toggleProgram(el) {
   const nav = document.querySelector('nav');
   const navToggle = document.querySelector('.nav-toggle');
 
+  // Páginas como /testimonios/, /gracias.html o la 404 no llevan menú.
+  // Sin estas guardas, el script se cae ahí y deja de ejecutarse todo lo que
+  // viene después, incluida la medición de clics.
   function cerrarMenu() {
+    if (!nav || !navToggle) return;
     nav.classList.remove('abierto');
     navToggle.setAttribute('aria-expanded', 'false');
     navToggle.setAttribute('aria-label', 'Abrir menú');
   }
 
-  navToggle.addEventListener('click', () => {
-    const abierto = nav.classList.toggle('abierto');
-    navToggle.setAttribute('aria-expanded', String(abierto));
-    navToggle.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
-  });
+  if (nav && navToggle) {
+    navToggle.addEventListener('click', () => {
+      const abierto = nav.classList.toggle('abierto');
+      navToggle.setAttribute('aria-expanded', String(abierto));
+      navToggle.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+    });
 
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && nav.classList.contains('abierto')) {
-      cerrarMenu();
-      navToggle.focus();
-    }
-  });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && nav.classList.contains('abierto')) {
+        cerrarMenu();
+        navToggle.focus();
+      }
+    });
+  }
 
   document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', function(e) {
