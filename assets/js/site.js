@@ -44,7 +44,11 @@ function toggleProgram(el) {
       e.preventDefault();
       cerrarMenu();
       const target = document.querySelector(this.getAttribute('href'));
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (!target) return;
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      // Sin esto el teclado sigue donde estaba: la página se mueve pero el
+      // siguiente Tab vuelve al menú en vez de continuar en el destino.
+      if (target.hasAttribute('tabindex')) target.focus({ preventScroll: true });
     });
   });
 

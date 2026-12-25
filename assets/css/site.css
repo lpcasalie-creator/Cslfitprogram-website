@@ -20,6 +20,38 @@
       --font-body: 'Barlow', sans-serif;
     }
 
+    /* ── Navegación por teclado ──
+       Quien usa Tab tiene que ver dónde está parado. :focus-visible solo se
+       activa con teclado, así que el clic del ratón no dibuja el recuadro. */
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    /* El enlace para saltar el menú: invisible hasta que se le da foco. */
+    .saltar {
+      position: absolute;
+      left: 1rem;
+      top: -100px;
+      z-index: 200;
+      background: var(--accent);
+      color: #0d0d0d;
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.85rem 1.4rem;
+      text-decoration: none;
+      transition: top 0.15s ease;
+    }
+
+    .saltar:focus { top: 1rem; }
+
+    /* El destino del salto no debe dibujar recuadro al recibir el foco. */
+    [tabindex="-1"]:focus { outline: none; }
+
     html { scroll-behavior: smooth; background: #111111; }
 
     body {
