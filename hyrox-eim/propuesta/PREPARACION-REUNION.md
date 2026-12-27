@@ -1,4 +1,4 @@
-# Preparación de la reunión: Rama HYROX EIM
+# Preparación de la reunión: Hybrid EIM
 
 Para presentar usa la presentación de 9 láminas. Lleva la propuesta de 8 páginas como respaldo, por si piden detalle.
 
@@ -60,9 +60,8 @@ Los precios del EIM no la incluyen. Ten a mano su valor por si alguien la suma a
 
 ### 3.1 Uso de la marca HYROX
 HYROX es una marca registrada. Para que un gimnasio ofrezca clases con el nombre HYROX de forma oficial existe el programa **HYROX Training Club**, una afiliación que paga el gimnasio. Según una fuente de noviembre de 2026, cuesta **USD 130 al mes o USD 1.500 al año**.
-- Como HYROX Official Coach, confirma con HYROX si llamar "Rama HYROX" a la clase del estadio exige la afiliación.
-- Si la exige y el estadio no quiere pagarla, la alternativa es nombrar la rama de forma genérica (por ejemplo "Entrenamiento Híbrido / preparación HYROX").
-- Si se paga, también es un argumento a favor: sello oficial, aparecer en el buscador de HYROX y poder organizar eventos con la marca.
+- **Decidido:** la rama se llama **Hybrid EIM**. HYROX se usa solo para describir la carrera ("entrenamiento para carreras HYROX") y en tu credencial de HYROX Official Coach. Como HYROX Official Coach, confirma igual con HYROX que ese uso descriptivo está permitido sin afiliación.
+- Si a futuro quieren usar el nombre HYROX de forma oficial, la afiliación como Training Club suma argumentos: sello oficial, aparecer en el buscador de HYROX y poder organizar eventos con la marca.
 
 ### 3.2 Verano
 - Hoy es diciembre. En enero y febrero muchos socios salen de vacaciones.

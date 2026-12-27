@@ -1,6 +1,8 @@
-# HYROX Training · Estadio Israelita Maccabi (EIM)
+# Hybrid EIM · Estadio Israelita Maccabi (EIM)
 
-Kit de lanzamiento de la nueva clase de HYROX en el EIM: formato de clase, plan de promoción, copy y flyers.
+> **Nombre de la rama: Hybrid EIM.** HYROX es una marca registrada: se usa solo para describir la carrera ("entrenamiento para carreras HYROX") y en la credencial HYROX Official Coach, nunca como nombre de la rama ni en un logo.
+
+Kit de lanzamiento de Hybrid EIM, la nueva rama de entrenamiento para carreras HYROX en el EIM: formato de clase, plan de promoción, copy y flyers.
 
 **Archivos**
 - `flyer-feed-1080x1350.png`: post de Instagram (4:5)
@@ -69,20 +71,20 @@ Con 4 clases, conviene que el alumno tipo venga 2 veces (un bloque AM y uno PM).
 ## 3. Copy listo para usar
 
 ### Caption para el post (feed)
-> **Nueva clase de HYROX en el Estadio Israelita Maccabi.**
+> **Nueva rama Hybrid EIM en el Estadio Israelita Maccabi: entrenamiento para carreras HYROX.**
 >
 > 8 km de carrera y 8 estaciones: SkiErg, sled push, sled pull, burpee broad jumps, row, farmers carry, sandbag lunges y wall balls. Es una carrera que se gana en las transiciones, y eso se entrena.
 >
-> Clases guiadas por un HYROX Official Coach, con escalamiento para todos los niveles, desde tu primera carrera hasta tu mejor tiempo.
+> Clases guiadas por Luis Casali, HYROX Official Coach, con escalamiento para todos los niveles, desde tu primera carrera hasta tu mejor tiempo.
 >
 > 📍 Estadio Israelita Maccabi
 > 🗓 Lunes y miércoles 18:30 · Martes y viernes 13:15
-> 🎟 Primera clase gratis: escríbeme *HYROX* al WhatsApp +56 9 7709 5712
+> 🎟 Primera clase gratis: escríbeme *HYBRID* al WhatsApp +56 9 7709 5712
 >
 > Guarda este post y etiqueta a quien vas a arrastrar contigo 👇
 > ¿Ya corriste un HYROX o sería tu primera vez?
 >
-> #HYROX #HYROXChile #HYROXTraining #Maccabi #CSLFIT
+> #HybridEIM #HybridTraining #FitnessRacing #Maccabi #CSLFIT
 
 ### Secuencia de stories (día de lanzamiento)
 1. Video del sled push o de wall balls + texto "Nueva clase en el EIM 👀"
@@ -91,10 +93,10 @@ Con 4 clases, conviene que el alumno tipo venga 2 veces (un bloque AM y uno PM).
 4. Caja de preguntas: "Pregúntame lo que quieras de HYROX"
 
 ### Mensaje de WhatsApp (respuesta a interesados)
-> ¡Hola! Gracias por escribir. La clase de HYROX en el Estadio Israelita Maccabi es los lunes y miércoles a las 18:30, y los martes y viernes a las 13:15. La primera clase es gratis y está escalada para todos los niveles, así que no necesitas experiencia previa. ¿Te reservo un cupo para el [FECHA]? Trae zapatillas de running, agua y ropa cómoda.
+> ¡Hola! Gracias por escribir. La clase de Hybrid EIM (entrenamiento para carreras HYROX) en el Estadio Israelita Maccabi es los lunes y miércoles a las 18:30, y los martes y viernes a las 13:15. La primera clase es gratis y está escalada para todos los niveles, así que no necesitas experiencia previa. ¿Te reservo un cupo para el [FECHA]? Trae zapatillas de running, agua y ropa cómoda.
 
 ### Texto para la comunicación interna del club
-> **Nueva actividad: HYROX Training.** Entrenamiento funcional de resistencia que combina carrera y 8 estaciones de fuerza. Clases guiadas por Luis Casali, HYROX Official Coach y CF-L3, abiertas a todos los niveles. Lunes y miércoles 18:30 · martes y jueves 13:15. La primera clase es gratis. Inscripciones al +56 9 7709 5712.
+> **Nueva rama: Hybrid EIM.** Entrenamiento para carreras HYROX. Entrenamiento funcional de resistencia que combina carrera y 8 estaciones de fuerza. Clases guiadas por Luis Casali, HYROX Official Coach y CF-L3, abiertas a todos los niveles. Lunes y miércoles 18:30 · martes y jueves 13:15. La primera clase es gratis. Inscripciones al +56 9 7709 5712.
 
 ---
 

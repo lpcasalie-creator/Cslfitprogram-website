@@ -1,4 +1,4 @@
-# HYROX EIM: cotización de equipamiento + plan de promoción rápida
+# Hybrid EIM: cotización de equipamiento + plan de promoción rápida
 
 Precios referenciales obtenidos de las webs de los proveedores en diciembre de 2026. No incluyen envío y en la mayoría no está claro si incluyen IVA. Varios productos aparecen agotados. **Se debe pedir cotización formal antes de comprar.**
 
@@ -60,14 +60,14 @@ Precios referenciales obtenidos de las webs de los proveedores en diciembre de 2
 
 ### Acciones de mayor impacto (primeras 2 semanas)
 1. **Stand "Prueba el sled" en el estadio.** Un sábado o domingo, en la hora de más público, se pone la pista de turf y un trineo en una zona de paso. Cada persona empuja un carril de 12 m, se le toma el tiempo y queda en una tabla. Quien deja su WhatsApp recibe una clase de prueba. Es la acción que más leads genera, porque llega a socios que no van al box.
-2. **Polera para los primeros inscritos.** Los primeros 20 inscritos reciben una polera "HYROX EIM · Founding Member" (con tu merch CSL-FIT). No cambia el precio: es un reconocimiento que genera urgencia y contenido.
+2. **Polera para los primeros inscritos.** Los primeros 20 inscritos reciben una polera "Hybrid EIM · Founding Member" (con tu merch CSL-FIT). No cambia el precio: es un reconocimiento que genera urgencia y contenido.
 3. **"Trae a tu dupla".** HYROX Doubles es la puerta de entrada más fácil. Ofrecer un precio por pareja (amigos, matrimonios, padre e hijo) y armar desde el inicio el objetivo de "correr juntos un HYROX".
 4. **HYROX Finisher en las clases de CrossFit.** Durante la semana de lanzamiento, cerrar algunas clases de CrossFit con 5 minutos de estaciones HYROX. Esos alumnos ya están en el box: es la conversión más barata.
 5. **Ramas del estadio.** Ofrecer una clase exclusiva para las ramas de running, triatlón, fútbol, básquetbol, pádel y tenis, presentada como preparación física complementaria. Basta con hablar con un entrenador de cada rama para conseguir un grupo completo.
 
 ### Para sostenerla (semanas 3–8)
 - **Desafío semanal con tabla:** una prueba por semana (1000 m de SkiErg, 100 wall balls, 50 m de sled push), con una pizarra en el box y una story con el top 5. Genera competencia y contenido gratis.
-- **Comunidad de WhatsApp "HYROX EIM":** horarios, recordatorios, resultados y dudas. Es donde se cierran las inscripciones.
+- **Comunidad de WhatsApp "Hybrid EIM":** horarios, recordatorios, resultados y dudas. Es donde se cierran las inscripciones.
 - **Sim Day EIM (semana 8):** mini-carrera interna con categorías individual y dobles. Sirve como retest, como evento del club y como gancho para el siguiente ciclo.
 - **Team EIM a una carrera oficial:** elegir una fecha HYROX en la región y entrenar para ella. Es lo que más retiene a los alumnos.
 - **Referidos:** si el amigo invitado se inscribe, el alumno gana una semana gratis.
