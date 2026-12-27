@@ -2,48 +2,55 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#0d0d0d;color:#fff;font-family:'Barlow Condensed',sans-serif}
-.f{width:1080px;position:relative;overflow:hidden;background:#0d0d0d}
+body{background:#0A1F44;color:#fff;font-family:'Barlow Condensed',sans-serif}
+.f{width:1080px;position:relative;overflow:hidden;background:#0A1F44}
 .photo{position:absolute;left:0;width:1080px;background:url(foto-sled.jpg) center/cover;filter:grayscale(.35) contrast(1.05)}
-.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d0d0d 0%,rgba(13,13,13,0) 32%,rgba(13,13,13,0) 62%,#0d0d0d 100%)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#0A1F44 0%,rgba(10,31,68,0) 32%,rgba(10,31,68,0) 62%,#0A1F44 100%)}
 .z{position:absolute;left:80px;right:80px;z-index:2}
-.tag{display:inline-block;background:#CCFF00;color:#0d0d0d;font-weight:800;font-size:28px;letter-spacing:4px;padding:9px 20px;text-transform:uppercase}
+.tag{display:inline-block;background:#2F6BFF;color:#FFFFFF;font-weight:800;font-size:28px;letter-spacing:4px;padding:9px 20px;text-transform:uppercase}
 .h{font-family:'Bebas Neue';line-height:.86;letter-spacing:1px}
-.h .l{color:#CCFF00}
-.sub{font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#bbb}
+.h .l{color:#2F6BFF}
+.sub{font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#C3D0EA}
 .info{display:flex;gap:14px}
-.info div{flex:1;border:2px solid #CCFF00;padding:14px 20px;background:rgba(13,13,13,.75)}
-.info small{display:block;color:#bbb;font-size:22px;letter-spacing:3px;text-transform:uppercase;font-weight:600}
+.info div{flex:1;border:2px solid #2F6BFF;padding:14px 20px;background:rgba(10,31,68,.75)}
+.info small{display:block;color:#C3D0EA;font-size:22px;letter-spacing:3px;text-transform:uppercase;font-weight:600}
 .info b{font-family:'Bebas Neue';font-size:50px;font-weight:400;letter-spacing:2px;line-height:1.05}
-.cta{background:#CCFF00;color:#0d0d0d;padding:22px 28px;display:flex;justify-content:space-between;align-items:center}
+.cta{background:#2F6BFF;color:#FFFFFF;padding:22px 28px;display:flex;justify-content:space-between;align-items:center}
 .cta b{font-family:'Bebas Neue';font-size:56px;font-weight:400;letter-spacing:2px;line-height:1}
 .cta span{font-size:34px;font-weight:800;text-align:right;line-height:1.05}
-.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #222;padding-top:22px;color:#bbb;font-size:23px;letter-spacing:2px;font-weight:600;text-transform:uppercase}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #22396A;padding-top:22px;color:#C3D0EA;font-size:23px;letter-spacing:2px;font-weight:600;text-transform:uppercase}
 .foot b{color:#fff;font-size:34px;letter-spacing:1px;display:block;text-transform:none}
-.foot em{font-style:normal;color:#CCFF00}
+.foot em{font-style:normal;color:#2F6BFF}
 /* race */
 .race{height:1350px;padding:80px}
-.race::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,rgba(204,255,0,.03) 0 2px,transparent 2px 28px)}
+.race::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,rgba(47,107,255,.03) 0 2px,transparent 2px 28px)}
 .race>*{position:relative}
 .rows{margin-top:26px;display:grid;grid-template-columns:1fr 120px 1fr;row-gap:0}
 .rw{display:contents}
 .st{padding:10px 0;display:flex;align-items:center;gap:16px}
 .st.r{flex-direction:row-reverse;text-align:right}
-.st i{font-style:normal;background:#CCFF00;color:#0d0d0d;font-family:'Bebas Neue';font-size:40px;width:62px;height:62px;display:flex;align-items:center;justify-content:center;flex:none}
+.st i{font-style:normal;background:#2F6BFF;color:#FFFFFF;font-family:'Bebas Neue';font-size:40px;width:62px;height:62px;display:flex;align-items:center;justify-content:center;flex:none}
 .st b{display:block;font-size:34px;font-weight:800;text-transform:uppercase;line-height:1}
-.st small{display:block;color:#bbb;font-size:26px;font-weight:600;letter-spacing:1px}
+.st small{display:block;color:#C3D0EA;font-size:26px;font-weight:600;letter-spacing:1px}
 .mid{position:relative;display:flex;align-items:center;justify-content:center}
-.mid::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;background:#CCFF00;transform:translateX(-50%)}
-.mid span{position:relative;background:#0d0d0d;border:2px solid #CCFF00;color:#fff;font-weight:800;font-size:22px;letter-spacing:1px;padding:4px 8px;text-transform:uppercase}
+.mid::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;background:#2F6BFF;transform:translateX(-50%)}
+.mid span{position:relative;background:#0A1F44;border:2px solid #2F6BFF;color:#fff;font-weight:800;font-size:22px;letter-spacing:1px;padding:4px 8px;text-transform:uppercase}
 .empty{}
-.hoc{display:inline-block;background:#CCFF00;color:#0d0d0d;font-weight:800;font-size:27px;letter-spacing:3px;padding:6px 14px;margin:10px 0 8px;text-transform:uppercase;line-height:1.1}
+.hoc{display:inline-block;background:#2F6BFF;color:#FFFFFF;font-weight:800;font-size:27px;letter-spacing:3px;padding:6px 14px;margin:10px 0 8px;text-transform:uppercase;line-height:1.1}
+.flagsvg{display:inline-block;vertical-align:middle;margin-right:16px;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+.rk{background:#fff;color:#0A1F44}.rk .h{color:#0A1F44}
+.rk .tag{background:#0038B8;color:#fff}.rk .h .l{color:#fff;background:#0038B8}
+.rk th{background:#0038B8!important;color:#fff!important}.rk td:first-child{color:#0038B8!important}
+.rk .foot{color:#5A6785}.rk .foot b{color:#0A1F44}.rk .foot em{color:#fff;background:#0038B8}
+.rk .hl{color:#fff;background:#0038B8}.rk .hoc{background:#0038B8;color:#fff}.rk .note{color:#5A6785!important}
+.rk .flagsvg{box-shadow:0 0 0 2px #D9E1EF}
 </style></head><body>
 
 <!-- FEED 4:5 -->
 <div class="f" id="feed" style="height:1350px">
  <div class="photo" style="top:300px;height:820px"></div>
- <div class="z" style="top:70px"><span class="tag">Estadio Israelita Maccabi</span>
-  <div class="h" style="font-size:132px;margin-top:22px">Nueva rama <span class="l">Hybrid EIM</span></div><div class="sub" style="margin-top:14px">Entrenamiento para carreras HYROX</div></div>
+ <div class="z" style="top:70px"><svg class="flagsvg" viewBox="0 0 220 160" width="63" height="46" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" fill="#fff"/><rect y="15" width="220" height="25" fill="#0038B8"/><rect y="120" width="220" height="25" fill="#0038B8"/><polygon points="110,48 82.3,96.0 137.7,96.0" fill="none" stroke="#0038B8" stroke-width="6" stroke-linejoin="miter"/><polygon points="110,112 82.3,64.0 137.7,64.0" fill="none" stroke="#0038B8" stroke-width="6" stroke-linejoin="miter"/></svg><span class="tag">Estadio Israelita Maccabi</span>
+  <div class="h" style="font-size:132px;margin-top:22px">Nueva rama<br><span class="l">Hybrid EIM</span></div><div class="sub" style="margin-top:14px">Entrenamiento para carreras HYROX</div></div>
  <div class="z" style="top:975px">
   <div class="cta"><b>Únete al entrenamiento<br>de lanzamiento</b><span>Lun · Mié 18:30<br>Mar · Vie 13:15</span></div>
  </div>
@@ -53,7 +60,7 @@ body{background:#0d0d0d;color:#fff;font-family:'Barlow Condensed',sans-serif}
 <!-- STORY 9:16 -->
 <div class="f" id="story" style="height:1920px">
  <div class="photo" style="top:640px;height:900px"></div>
- <div class="z" style="top:150px"><span class="tag">Entrena para tu carrera HYROX</span>
+ <div class="z" style="top:150px"><svg class="flagsvg" viewBox="0 0 220 160" width="63" height="46" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" fill="#fff"/><rect y="15" width="220" height="25" fill="#0038B8"/><rect y="120" width="220" height="25" fill="#0038B8"/><polygon points="110,48 82.3,96.0 137.7,96.0" fill="none" stroke="#0038B8" stroke-width="6" stroke-linejoin="miter"/><polygon points="110,112 82.3,64.0 137.7,64.0" fill="none" stroke="#0038B8" stroke-width="6" stroke-linejoin="miter"/></svg><span class="tag">Entrena para tu carrera HYROX</span>
   <div class="sub" style="margin-top:30px">Estadio Israelita Maccabi</div>
   <div class="h" style="font-size:210px;margin-top:6px">Nueva rama<br><span class="l">Hybrid EIM</span></div></div>
  <div class="z" style="top:1390px">
@@ -77,7 +84,7 @@ body{background:#0d0d0d;color:#fff;font-family:'Barlow Condensed',sans-serif}
   <div class="st"><i>07</i><div><b>Sandbag Lunges</b><small>100 m</small></div></div><div class="mid"><span>1 km</span></div><div class="empty"></div>
   <div class="empty"></div><div class="mid"><span>1 km</span></div><div class="st r"><i>08</i><div><b>Wall Balls</b><small>75 o 100 reps</small></div></div>
  </div>
- <div style="margin-top:34px;font-size:34px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#bbb">Se gana en las transiciones. <span style="color:#CCFF00">Y eso se entrena.</span></div>
+ <div style="margin-top:34px;font-size:34px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#C3D0EA">Se gana en las transiciones. <span style="color:#2F6BFF">Y eso se entrena.</span></div>
  <div class="foot" style="position:absolute;left:80px;right:80px;bottom:70px"><div><b>@luis_casali</b><span class="hoc">HYROX Official Coach</span><br>CF-L3 · CCFT · USAW L1</div><div>Nueva rama Hybrid EIM<br><em>Estadio Israelita Maccabi</em></div></div>
 </div>
 </body></html>
