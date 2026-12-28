@@ -67,7 +67,10 @@
       cerrarMenu();
       const target = document.querySelector(this.getAttribute('href'));
       if (!target) return;
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      // El CSS respeta "reducir movimiento", pero scrollIntoView no lo mira:
+      // hay que preguntárselo aquí o el salto suave se hace igual.
+      const sinMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      target.scrollIntoView({ behavior: sinMovimiento ? 'auto' : 'smooth', block: 'start' });
       // Sin esto el teclado sigue donde estaba: la página se mueve pero el
       // siguiente Tab vuelve al menú en vez de continuar en el destino.
       if (target.hasAttribute('tabindex')) target.focus({ preventScroll: true });

@@ -2562,3 +2562,67 @@
       .tst-card { padding: 1.6rem 1.4rem 1.4rem; }
       .tst-card blockquote { font-size: 0.94rem; }
     }
+
+    /* ── Respetar "reducir movimiento" ──
+       Quien activa esa opción en su teléfono o computador lo hace por algo:
+       mareo, migraña, sensibilidad vestibular. El sitio tenía cuatro cosas
+       moviéndose sin parar — la cinta de texto, la galería de fotos, los logos
+       de certificaciones y los puntos que laten — y las ignoraba todas.
+
+       Las animaciones de entrada no se apagan, se vuelven instantáneas: seis
+       elementos del hero arrancan en opacity 0 y es la animación, con
+       "forwards", la que los deja visibles. Apagarlas dejaría el hero en
+       blanco. */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
+        transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
+      }
+
+      /* Estas cuatro sí se apagan del todo: ninguna hace falta para que algo
+         se vea. Las cintas vuelven a su posición de partida. */
+      .ticker,
+      .gallery-track,
+      .logos-track,
+      .merch-presale-dot,
+      .hero-drop span {
+        animation-name: none !important;
+        transform: none !important;
+      }
+    }
+
+    /* ── Área de toque en el teléfono ──
+       Varios enlaces medían menos de 24 px de alto: el dedo falla y hay que
+       repetir el toque. El peor era .prog-cta, el "Consultar por WhatsApp"
+       de cada programa — el enlace que más importa de la página — con 19 px.
+
+       Se agrandan con una capa invisible encima, no con padding: estos
+       enlaces llevan el subrayado pegado al texto y el padding lo correría.
+       Así no se mueve ni un píxel de lo que se ve.
+
+       Los márgenes de la capa están medidos contra el vecino más cercano de
+       cada página. El más justo es /cursos/, donde el botón de inscripción
+       queda a 16 px por arriba: por eso sube solo 6 y baja 19. */
+    .prog-cta, .page-volver, .tst-marca, .nav-logo { position: relative; }
+
+    .prog-cta::after {
+      content: "";
+      position: absolute;
+      inset: -6px 0 -19px;
+    }
+
+    .page-volver::after, .tst-marca::after {
+      content: "";
+      position: absolute;
+      inset: -10px 0;
+    }
+
+    .nav-logo::after {
+      content: "";
+      position: absolute;
+      inset: -8px -6px;
+    }
