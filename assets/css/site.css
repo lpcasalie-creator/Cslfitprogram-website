@@ -535,7 +535,7 @@
       font-size: 0.7rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #777;
+      color: #929292;
       margin-top: 0.8rem;
     }
 
@@ -561,7 +561,7 @@
       font-size: 0.78rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: #888;
+      color: #929292;
     }
 
     .cp-v {
@@ -598,7 +598,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: #6F6F6F;
+      color: #929292;
       flex: none;
       min-width: 5.6rem;
       padding-top: 0.08rem;
@@ -722,7 +722,7 @@
       font-size: 0.7rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #777;
+      color: #929292;
     }
 
     .about-cred-divider {
@@ -1089,7 +1089,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: #777;
+      color: #929292;
       margin-bottom: 0.7rem;
     }
 
@@ -1135,8 +1135,11 @@
     .prog-cta:hover { opacity: 0.7; }
 
     .prog-arrow {
-      font-size: 1.6rem;
-      color: #555;
+      /* Es el indicador de que la fila se abre: tiene que verse.
+         Había dos reglas .prog-arrow y la segunda lo dejaba del color
+         del borde, casi invisible sobre la tarjeta. */
+      font-size: 1.2rem;
+      color: #8A8A8A;
       transition: color 0.2s, transform 0.3s;
       line-height: 1;
       font-weight: 300;
@@ -1181,11 +1184,6 @@
       margin-left: 2px;
     }
 
-    .prog-arrow {
-      font-size: 1.2rem;
-      color: var(--border);
-      transition: color 0.2s, transform 0.2s;
-    }
 
     /* ── GALLERY ── */
     #gallery {
@@ -1375,7 +1373,7 @@
       font-size: 0.55rem;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: #777;
+      color: #929292;
       text-align: center;
       line-height: 1.3;
       max-width: 75px;
@@ -1863,7 +1861,7 @@
 
     .cert-org {
       font-size: 0.75rem;
-      color: #777;
+      color: #929292;
       margin-bottom: 0.8rem;
       font-family: var(--font-condensed);
       letter-spacing: 0.08em;
@@ -2026,7 +2024,7 @@
 
     .guia-note {
       font-size: 0.78rem;
-      color: #777;
+      color: #929292;
       line-height: 1.6;
       margin-top: 0.3rem;
     }
@@ -2209,7 +2207,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: #777;
+      color: #929292;
       text-decoration: none;
       margin-bottom: 1.6rem;
     }
@@ -2242,7 +2240,7 @@
       font-weight: 700;
       font-size: 0.7rem;
       letter-spacing: 0.2em;
-      color: #5F5F5F;
+      color: #929292;
       margin-bottom: 1.2rem;
     }
 
