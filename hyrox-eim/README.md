@@ -9,7 +9,7 @@ Kit de lanzamiento de Hybrid EIM, la nueva rama de entrenamiento para carreras H
 - `flyer-story-1080x1920.png`: story / estado de WhatsApp (9:16)
 - `flyers.html`: fuente editable de ambos flyers. Se reemplaza `[DÍA · HORA]`, `[DÍAS]` y `[HORA]` y se vuelve a exportar.
 
-> **Horario:** lunes y miércoles 18:30 · martes y viernes 13:15 (4 h semanales, en el horario de CrossTrain EIM).
+> **Horario:** lunes y miércoles 18:30 · martes y viernes 13:15 · sábado 12:00 (5 h semanales, en el horario de CrossTrain EIM).
 >
 > **Pendiente antes de publicar:** fecha de inicio, precio (socio y no socio), cupo máximo, fecha de la clase de prueba y si los no socios pueden entrar al estadio. Confirmar también con el EIM si se puede usar su nombre y logo en piezas públicas. Los flyers solo nombran el recinto, sin su logo.
 
@@ -79,7 +79,7 @@ Con 4 clases, conviene que el alumno tipo venga 2 veces (un bloque AM y uno PM).
 >
 > 📍 Estadio Israelita Maccabi
 > 🗓 Lunes y miércoles 18:30 · Martes y viernes 13:15
-> 🎟 Primera clase gratis: escríbeme *HYBRID* al WhatsApp +56 9 7709 5712
+> 🎟 3 clases de prueba gratis: escríbeme *HYBRID* al WhatsApp +56 9 7709 5712
 >
 > Guarda este post y etiqueta a quien vas a arrastrar contigo 👇
 > ¿Ya corriste un HYROX o sería tu primera vez?
@@ -93,7 +93,7 @@ Con 4 clases, conviene que el alumno tipo venga 2 veces (un bloque AM y uno PM).
 4. Caja de preguntas: "Pregúntame lo que quieras de HYROX"
 
 ### Mensaje de WhatsApp (respuesta a interesados)
-> ¡Hola! Gracias por escribir. La clase de Hybrid EIM (entrenamiento para carreras HYROX) en el Estadio Israelita Maccabi es los lunes y miércoles a las 18:30, y los martes y viernes a las 13:15. La primera clase es gratis y está escalada para todos los niveles, así que no necesitas experiencia previa. ¿Te reservo un cupo para el [FECHA]? Trae zapatillas de running, agua y ropa cómoda.
+> ¡Hola! Gracias por escribir. La clase de Hybrid EIM (entrenamiento para carreras HYROX) en el Estadio Israelita Maccabi es los lunes y miércoles a las 18:30, los martes y viernes a las 13:15, y los sábados a las 12:00. Tienes 3 clases de prueba gratis y están escaladas para todos los niveles, así que no necesitas experiencia previa. ¿Te reservo un cupo para el [FECHA]? Trae zapatillas de running, agua y ropa cómoda.
 
 ### Texto para la comunicación interna del club
 > **Nueva rama: Hybrid EIM.** Entrenamiento para carreras HYROX. Entrenamiento funcional de resistencia que combina carrera y 8 estaciones de fuerza. Clases guiadas por Luis Casali, coach certificado HYROX Academy Level 1 y CF-L3, abiertas a todos los niveles. Lunes y miércoles 18:30 · martes y jueves 13:15. La primera clase es gratis. Inscripciones al +56 9 7709 5712.
