@@ -1,15 +1,37 @@
-function toggleProgram(el) {
-    const isOpen = el.classList.contains('open');
-    document.querySelectorAll('.program-item').forEach(i => i.classList.remove('open'));
-    if (!isOpen) el.classList.add('open');
-  }
+// ── Acordeón de programas ──
+  // La fila de cada programa es un <button> con aria-expanded. Antes era un
+  // <div onclick>: no se alcanzaba con Tab, así que quien no usa mouse no
+  // podía abrir ningún panel y nunca veía el precio ni el botón de WhatsApp.
+  document.querySelectorAll('.prog-head').forEach(cabecera => {
+    cabecera.addEventListener('click', () => {
+      const item = cabecera.closest('.program-item');
+      const abierto = item.classList.contains('open');
+      document.querySelectorAll('.program-item').forEach(i => {
+        i.classList.remove('open');
+        const c = i.querySelector('.prog-head');
+        if (c) c.setAttribute('aria-expanded', 'false');
+      });
+      if (!abierto) {
+        item.classList.add('open');
+        cabecera.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
 
-  function setProgMode(ev, btn, mode) {
-    ev.stopPropagation();
-    const item = btn.closest('.program-item');
-    item.querySelectorAll('.prog-mode-btn').forEach(b => b.classList.toggle('active', b === btn));
-    item.querySelectorAll('.prog-mode-panel').forEach(p => p.style.display = (p.dataset.mode === mode ? '' : 'none'));
-  }
+  // Presencial / Online dentro del 1:1.
+  document.querySelectorAll('.prog-mode-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.program-item');
+      item.querySelectorAll('.prog-mode-btn').forEach(b => {
+        const activo = b === btn;
+        b.classList.toggle('active', activo);
+        b.setAttribute('aria-pressed', String(activo));
+      });
+      item.querySelectorAll('.prog-mode-panel').forEach(p => {
+        p.style.display = (p.dataset.mode === btn.dataset.modo ? '' : 'none');
+      });
+    });
+  });
 
   const nav = document.querySelector('nav');
   const navToggle = document.querySelector('.nav-toggle');

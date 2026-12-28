@@ -801,8 +801,29 @@
       padding: 2rem 3rem;
       gap: 0.5rem 2rem;
       transition: background 0.25s;
-      cursor: pointer;
       border-bottom: 1px solid var(--border);
+    }
+
+    /* La fila de cada programa es un <button> de verdad, no un div con
+       onclick: Tab la alcanza y Enter o Espacio la abren. Ocupa la primera
+       fila completa de la grilla y repite sus columnas, así el número, el
+       texto y el "+" quedan donde estaban. El panel es hermano del botón,
+       porque un botón no puede contener enlaces. */
+    .prog-head {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 80px 1fr auto;
+      align-items: center;
+      gap: 0.5rem 2rem;
+      width: 100%;
+      background: none;
+      border: 0;
+      padding: 0;
+      margin: 0;
+      font: inherit;
+      color: inherit;
+      text-align: left;
+      cursor: pointer;
     }
 
     .program-item:hover { background: #1c1c1c; }
@@ -811,7 +832,8 @@
     .program-item.open .prog-arrow { color: var(--accent); transform: rotate(45deg); }
     .program-item.open .prog-num { color: var(--accent); }
 
-    .prog-info { grid-column: 2; }
+    .prog-info { grid-column: 2; display: block; }
+    .prog-title, .prog-sub { display: block; }
 
     .prog-expand {
       grid-column: 1 / -1;
@@ -822,9 +844,20 @@
       border-top: 0px solid var(--border);
     }
 
+    /* Con el panel cerrado el contenido queda recortado pero seguía siendo
+       alcanzable con Tab: se llegaba al botón de WhatsApp sin verlo.
+       visibility lo saca del recorrido del teclado; el retardo deja que la
+       animación de cierre se vea antes de ocultarlo. */
     .prog-expand-inner {
       min-height: 0;
       overflow: hidden;
+      visibility: hidden;
+      transition: visibility 0s linear 0.4s;
+    }
+
+    .program-item.open .prog-expand-inner {
+      visibility: visible;
+      transition-delay: 0s;
     }
 
     .program-item.open .prog-expand {
@@ -1750,8 +1783,12 @@
       border-top: 1px solid var(--border);
     }
 
+    /* Son <h2>: encabezan cada bloque del catálogo y los enlaces de
+       .merch-nav apuntan a ellos. El peso va explícito para que no tomen
+       la negrita que el navegador le da a un h2 por defecto. */
     .merch-archive-title {
       font-family: var(--font-condensed);
+      font-weight: 500;
       font-size: 0.8rem;
       letter-spacing: 0.3em;
       text-transform: uppercase;
@@ -2175,6 +2212,7 @@
       .stat-block { padding: 2.5rem 1rem; border-right: none; border-bottom: 1px solid var(--border); }
       .stat-num { font-size: clamp(2.2rem, 10vw, 3.5rem); }
       .program-item { grid-template-columns: 50px 1fr auto; padding: 1.5rem 1.5rem; }
+      .prog-head { grid-template-columns: 50px 1fr auto; }
       .prog-expand { padding-left: calc(50px + 1rem); }
       .program-item.open .prog-expand { padding-left: calc(50px + 1rem); }
       .prog-mode-toggle { flex-wrap: wrap; }
