@@ -94,15 +94,18 @@ function toggleProgram(el) {
       const link = card.querySelector('.merch-reserve');
       if (!sel || !link) return;
       const modelo = card.dataset.modelo;
+      // Cada prenda se nombra por lo que es: por defecto polera, pero la
+      // Skull & Bones de corte femenino es musculosa.
+      const prenda = card.dataset.prenda || 'polera';
       const update = () => {
         const msg = abierta
-          ? `Hola Luis, quiero reservar la polera CSL-FIT ${modelo} en talla ${sel.value} (preventa Drop 01).`
-          : `Hola Luis, quiero estar en la lista de espera de la polera CSL-FIT ${modelo}, talla ${sel.value}. Avísame cuando abra la preventa del Drop 01.`;
+          ? `Hola Luis, quiero reservar la ${prenda} CSL-FIT ${modelo} en talla ${sel.value} (preventa Drop 01).`
+          : `Hola Luis, quiero estar en la lista de espera de la ${prenda} CSL-FIT ${modelo}, talla ${sel.value}. Avísame cuando abra la preventa del Drop 01.`;
         link.href = WA + encodeURIComponent(msg);
       };
       sel.addEventListener('change', update);
       update();
-      link.addEventListener('click', () => track(tipo, `${modelo} · ${sel.value}`, PRECIO));
+      link.addEventListener('click', () => track(tipo, `${modelo}${card.dataset.prenda ? ' ' + card.dataset.prenda : ''} · ${sel.value}`, PRECIO));
     });
 
     sec.querySelectorAll('.merch-cap[data-cap]').forEach(card => {
@@ -111,15 +114,6 @@ function toggleProgram(el) {
       link.addEventListener('click', () => {
         if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_jockey', item_name: 'Jockey ' + modelo });
         if (window.fbq) fbq('track', 'Lead', { content_name: 'Jockey ' + modelo, content_category: 'lista_espera_jockey' });
-      });
-    });
-
-    sec.querySelectorAll('.merch-cap[data-musculosa]').forEach(card => {
-      const link = card.querySelector('.merch-cap-cta'); const modelo = card.dataset.musculosa;
-      link.href = WA + encodeURIComponent(`Hola Luis, quiero estar en la lista de espera de la musculosa ${modelo} de corte femenino. Mi talla: `);
-      link.addEventListener('click', () => {
-        if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_musculosa', item_name: 'Musculosa ' + modelo });
-        if (window.fbq) fbq('track', 'Lead', { content_name: 'Musculosa ' + modelo, content_category: 'lista_espera_musculosa' });
       });
     });
 
