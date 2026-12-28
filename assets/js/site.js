@@ -114,6 +114,15 @@ function toggleProgram(el) {
       });
     });
 
+    sec.querySelectorAll('.merch-cap[data-musculosa]').forEach(card => {
+      const link = card.querySelector('.merch-cap-cta'); const modelo = card.dataset.musculosa;
+      link.href = WA + encodeURIComponent(`Hola Luis, quiero estar en la lista de espera de la musculosa ${modelo} de corte femenino. Mi talla: `);
+      link.addEventListener('click', () => {
+        if (window.gtag) gtag('event', 'generate_lead', { lead_type: 'lista_espera_musculosa', item_name: 'Musculosa ' + modelo });
+        if (window.fbq) fbq('track', 'Lead', { content_name: 'Musculosa ' + modelo, content_category: 'lista_espera_musculosa' });
+      });
+    });
+
     sec.querySelectorAll('.merch-cap[data-parche]').forEach(card => {
       const link = card.querySelector('.merch-cap-cta'); const modelo = card.dataset.parche;
       link.href = WA + encodeURIComponent(`Hola Luis, quiero estar en la lista de espera del parche ${modelo}. Avísame cuando salga.`);
