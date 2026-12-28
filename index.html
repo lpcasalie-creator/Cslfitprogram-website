@@ -482,10 +482,10 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       <form name="guia-10-capacidades" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/gracias.html" class="guia-form">
         <input type="hidden" name="form-name" value="guia-10-capacidades" />
         <p hidden><label>No llenar este campo: <input name="bot-field" /></label></p>
-        <label for="guia-nombre" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Nombre</label>
-        <input id="guia-nombre" type="text" name="nombre" placeholder="Tu nombre" required />
-        <label for="guia-email" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Correo</label>
-        <input id="guia-email" type="email" name="email" placeholder="Tu correo" required />
+        <label for="guia-nombre" class="sr-only">Nombre</label>
+        <input id="guia-nombre" type="text" name="nombre" placeholder="Tu nombre" autocomplete="name" required />
+        <label for="guia-email" class="sr-only">Correo</label>
+        <input id="guia-email" type="email" name="email" placeholder="Tu correo" autocomplete="email" inputmode="email" required />
         <button type="submit">Descargar la guía →</button>
       </form>
       <p class="guia-note">Te escribo solo cuando tengo algo útil que compartir, y puedes salirte cuando quieras.</p>
@@ -513,7 +513,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
 <!-- FOOTER -->
 <footer>
   <span class="footer-logo">Luis Casali</span>
-  <span class="footer-copy">© 2026 CSL Fit Program · Chile</span>
+  <span class="footer-copy">© <span data-anio>2026</span> CSL Fit Program · Chile</span>
 </footer>
 
 <script src="/assets/js/site.js" defer></script>

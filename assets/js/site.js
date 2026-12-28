@@ -204,3 +204,10 @@
       }
     });
   });
+
+  // El año del pie de página se pone solo. Estaba escrito a mano en las seis
+  // páginas y el 1 de enero quedaba viejo. El 2026 del HTML queda de respaldo
+  // por si el navegador no corre JavaScript.
+  document.querySelectorAll('[data-anio]').forEach(e => {
+    e.textContent = String(new Date().getFullYear());
+  });

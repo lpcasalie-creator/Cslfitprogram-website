@@ -29,6 +29,21 @@
       border-radius: 2px;
     }
 
+    /* Texto solo para lectores de pantalla: no se ve, pero se lee. La usan
+       las etiquetas del formulario de la guía, que en pantalla se resuelven
+       con el placeholder. Estaba puesta como estilo en línea en el HTML. */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+
     /* El enlace para saltar el menú: invisible hasta que se le da foco. */
     .saltar {
       position: absolute;
@@ -2385,7 +2400,14 @@
 
     .tst-campo { margin-bottom: 1.9rem; }
 
-    .tst-campo > label {
+    /* El grupo de "¿me autorizas a publicarlo?" es un <fieldset> para que la
+       pregunta (el <legend>) se anuncie junto con las tres opciones. Sin el
+       reset, el navegador le dibuja su marco y su sangría propios. */
+    fieldset.tst-campo { border: 0; padding: 0; min-width: 0; }
+    .tst-campo > legend { padding: 0; }
+
+    .tst-campo > label,
+    .tst-campo > legend {
       display: block;
       font-family: var(--font-condensed);
       font-weight: 700;

@@ -71,53 +71,53 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
 
     <div class="tst-campo">
       <label for="nombre">¿Cómo te llamas?</label>
-      <input id="nombre" type="text" name="nombre" placeholder="Nombre y apellido" required />
+      <input id="nombre" type="text" name="nombre" placeholder="Nombre y apellido" autocomplete="name" required />
     </div>
 
     <div class="tst-campo">
       <label for="antes">1. ¿Cómo estabas cuando empezaste a entrenar conmigo?</label>
-      <p class="tst-ayuda">Tu nivel, qué te costaba, qué querías lograr. Lo que te acuerdes.</p>
-      <textarea id="antes" name="antes" rows="4" placeholder="Cuando llegué…" required></textarea>
+      <p class="tst-ayuda" id="ayuda-antes">Tu nivel, qué te costaba, qué querías lograr. Lo que te acuerdes.</p>
+      <textarea id="antes" aria-describedby="ayuda-antes" name="antes" rows="4" placeholder="Cuando llegué…" required></textarea>
     </div>
 
     <div class="tst-campo">
       <label for="cambio">2. ¿Qué cambió?</label>
-      <p class="tst-ayuda">En tu entrenamiento, en tus marcas, en cómo te sientes o en cómo entiendes lo que haces.</p>
-      <textarea id="cambio" name="cambio" rows="4" placeholder="Lo que más cambió fue…" required></textarea>
+      <p class="tst-ayuda" id="ayuda-cambio">En tu entrenamiento, en tus marcas, en cómo te sientes o en cómo entiendes lo que haces.</p>
+      <textarea id="cambio" aria-describedby="ayuda-cambio" name="cambio" rows="4" placeholder="Lo que más cambió fue…" required></textarea>
     </div>
 
     <div class="tst-campo">
       <label for="cercania">3. ¿Cómo ha sido el trato y la cercanía?</label>
-      <p class="tst-ayuda">Cómo es el día a día conmigo, si te has sentido acompañado.</p>
-      <textarea id="cercania" name="cercania" rows="4" placeholder="El trato ha sido…"></textarea>
+      <p class="tst-ayuda" id="ayuda-cercania">Opcional. Cómo es el día a día conmigo, si te has sentido acompañado.</p>
+      <textarea id="cercania" aria-describedby="ayuda-cercania" name="cercania" rows="4" placeholder="El trato ha sido…"></textarea>
     </div>
 
     <div class="tst-campo">
       <label for="dudando">4. ¿Qué le dirías a alguien que está dudando?</label>
-      <p class="tst-ayuda">Alguien parecido a como eras tú antes de empezar.</p>
-      <textarea id="dudando" name="dudando" rows="4" placeholder="Le diría que…" required></textarea>
+      <p class="tst-ayuda" id="ayuda-dudando">Alguien parecido a como eras tú antes de empezar.</p>
+      <textarea id="dudando" aria-describedby="ayuda-dudando" name="dudando" rows="4" placeholder="Le diría que…" required></textarea>
     </div>
 
     <div class="tst-campo">
       <label for="logro">¿Hay algún logro o competencia que quieras mencionar?</label>
-      <p class="tst-ayuda">Opcional. Un campeonato, una categoría, una marca personal, un objetivo que cumpliste.</p>
-      <input id="logro" type="text" name="logro" placeholder="Opcional" />
+      <p class="tst-ayuda" id="ayuda-logro">Opcional. Un campeonato, una categoría, una marca personal, un objetivo que cumpliste.</p>
+      <input id="logro" aria-describedby="ayuda-logro" type="text" name="logro" placeholder="Opcional" />
     </div>
 
-    <div class="tst-campo">
-      <label>¿Me autorizas a publicarlo en mi página?</label>
-      <p class="tst-ayuda">Elige cómo prefieres aparecer. Si no quieres que salga tu nombre, también está bien.</p>
+    <fieldset class="tst-campo" aria-describedby="ayuda-permiso">
+      <legend>¿Me autorizas a publicarlo en mi página?</legend>
+      <p class="tst-ayuda" id="ayuda-permiso">Elige cómo prefieres aparecer. Si no quieres que salga tu nombre, también está bien.</p>
       <div class="tst-opciones">
         <label><input type="radio" name="permiso" value="Sí, con nombre y apellido" required /><span>Sí, con mi nombre y apellido</span></label>
         <label><input type="radio" name="permiso" value="Sí, solo nombre de pila" /><span>Sí, pero solo con mi nombre de pila</span></label>
         <label><input type="radio" name="permiso" value="Sí, sin mi nombre" /><span>Sí, pero sin mi nombre</span></label>
       </div>
-    </div>
+    </fieldset>
 
     <div class="tst-campo">
       <label for="contacto">¿Por dónde te ubico?</label>
-      <p class="tst-ayuda">Opcional. WhatsApp o Instagram, por si necesito preguntarte algo.</p>
-      <input id="contacto" type="text" name="contacto" placeholder="Opcional" />
+      <p class="tst-ayuda" id="ayuda-contacto">Opcional. WhatsApp o Instagram, por si necesito preguntarte algo.</p>
+      <input id="contacto" aria-describedby="ayuda-contacto" type="text" name="contacto" placeholder="Opcional" />
     </div>
 
     <button type="submit" class="tst-enviar">Enviar →</button>
