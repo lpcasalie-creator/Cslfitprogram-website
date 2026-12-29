@@ -22,8 +22,20 @@ portada más una página por producto:
 /cursos/               cursos/             cursos Burgener Strength
 /merch/                merch/index.html    colección CSL-FIT
 /gracias.html                              destino del formulario de la guía
+/404.html                                  página no encontrada, con los cinco accesos
 /poleras/                                  redirección de campaña a /merch/
+_headers                                   cabeceras que agrega Netlify
+robots.txt · sitemap.xml                   las seis páginas indexables
 ```
+
+> **Los cinco accesos están en dos lugares:** la portada y la `404.html`. Si
+> agregas o quitas un producto, hay que tocar los dos, y renumerar.
+
+> **`/poleras/` redirige con `<meta http-equiv="refresh">`, no con un 301, y es
+> a propósito.** Lleva sus propias etiquetas Open Graph y su imagen de campaña:
+> un 301 haría que al compartir el enlace se viera la vista previa de `/merch/`
+> en vez de la de la polera. Los rastreadores de redes leen las etiquetas y no
+> ejecutan el refresh, así que funciona. No lo conviertas a `_redirects`.
 
 > **La app se mudó.** Era una `<section id="app">` al fondo de
 > `entrenamiento/index.html`, con todos sus estilos escritos en línea. Ahora es

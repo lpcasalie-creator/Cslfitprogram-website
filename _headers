@@ -1,0 +1,44 @@
+# Cabeceras que Netlify agrega a cada respuesta.
+#
+# El sitio no mandaba ninguna. Son todas defensivas: ninguna cambia cómo se ve
+# ni cómo funciona nada, solo cierran puertas que no usamos.
+
+/*
+  # El navegador respeta el tipo de archivo que declaramos y no intenta
+  # adivinarlo. Sin esto, un archivo subido con el tipo equivocado podría
+  # terminar ejecutándose como si fuera código.
+  X-Content-Type-Options: nosniff
+
+  # Nadie puede meter el sitio dentro de un iframe en otro dominio. Evita que
+  # alguien lo incruste y ponga sus propios botones encima de los tuyos.
+  X-Frame-Options: SAMEORIGIN
+
+  # Al salir hacia otro sitio se manda solo el dominio, no la página concreta.
+  # Importa en /testimonios/ y en /gracias.html, que son páginas que no
+  # queremos que aparezcan en las estadísticas de terceros.
+  Referrer-Policy: strict-origin-when-cross-origin
+
+  # El sitio no usa cámara, micrófono, ubicación ni pagos. Si algún día una
+  # pieza de código de terceros los pidiera, el navegador lo niega solo.
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), accelerometer=(), gyroscope=()
+
+  # Durante un año el navegador entra siempre por HTTPS, sin pasar por HTTP
+  # ni una vez. Va sin includeSubDomains a propósito: cubre cslfitprogram.com
+  # y no compromete subdominios que todavía no existen.
+  Strict-Transport-Security: max-age=31536000
+
+# Las imágenes se guardan una hora. Evita que una visita que vuelve el mismo
+# día pida de nuevo las veintidós fotos del merch. Una hora y no más porque
+# los archivos se reemplazan con el mismo nombre cuando cambia un producto:
+# con una semana, quien ya entró vería la foto vieja todo ese tiempo.
+/assets/images/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+# El CSS y el JS no llevan versión en el nombre, así que no se pueden guardar
+# por más tiempo: un cambio de estilo tiene que verse en el siguiente deploy.
+# Netlify ya los revalida con ETag, que es lo correcto acá.
+
+# No hay Content-Security-Policy. Para ponerla habría que permitir scripts y
+# estilos en línea (los de GA4 y el pixel de Meta van embebidos en cada
+# <head>), y eso deja la regla tan abierta que casi no protege. Si algún día
+# esos dos se mueven a archivos aparte, vale la pena volver a esto.
