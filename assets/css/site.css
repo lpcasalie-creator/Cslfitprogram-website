@@ -2500,7 +2500,10 @@
 
     .tst-nota {
       font-size: 0.84rem;
-      color: #7A7A7A;
+      /* Estaba en #7A7A7A: 4.4 sobre el fondo, justo bajo el mínimo de 4.5.
+         Es la nota que explica que el testimonio se puede acortar o sacar,
+         así que tiene que leerse. */
+      color: #929292;
       line-height: 1.6;
       margin-top: 1.2rem;
     }
@@ -2837,3 +2840,56 @@
     @media (max-width: 768px) {
       .app-teaser { padding: 4rem 1.5rem; }
     }
+
+    /* El puente del plan Atleta al CSL-Fit Program: la app sola y la app con
+       programación son dos cosas distintas, y la segunda ya se vende en
+       /entrenamiento/. Esta línea evita tener el mismo producto dos veces. */
+    .plan-suma {
+      margin-top: 1.6rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      line-height: 1.65;
+      color: #A8A8A8;
+    }
+
+    .plan-suma b { color: var(--text); font-weight: 600; }
+
+    .plan-suma a {
+      color: var(--accent);
+      text-decoration: none;
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+
+    .plan-suma a:hover { text-decoration: underline; }
+
+    .plan-tramos {
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: #C0C0C0;
+      background: rgba(192,132,252,0.07);
+      border-left: 2px solid #C084FC;
+      padding: 0.8rem 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .plan-tramos b { color: var(--text); font-weight: 600; }
+
+    /* La app va incluida en el CSL-Fit Program. Se dice dentro del acordeón,
+       bajo la descripción del programa. */
+    .prog-incluye {
+      margin-top: 0.9rem;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: #A8A8A8;
+      border-left: 2px solid var(--accent);
+      padding-left: 0.9rem;
+    }
+
+    .prog-incluye a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .prog-incluye a:hover { text-decoration: underline; }

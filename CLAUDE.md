@@ -29,8 +29,17 @@ portada más una página por producto:
 > `entrenamiento/index.html`, con todos sus estilos escritos en línea. Ahora es
 > `/app/`, con sus dos planes (Atleta y Coach). En `/entrenamiento/` quedó un
 > resumen que enlaza allá; no dupliques el contenido entre las dos páginas.
-> **Los precios de los planes todavía no están publicados** — Luis los tiene que
-> dar. El bloque `.plan-nota` dice que se ven por WhatsApp mientras tanto.
+>
+> **Plan Atleta es la app sola.** La app *con* programación de Luis no es un
+> producto nuevo: es el CSL-Fit Program de `/entrenamiento/`, USD 150/mes, que
+> la incluye. El bloque `.plan-suma` lleva de una página a la otra — no crees un
+> segundo producto equivalente.
+>
+> **Plan Coach va por tramos** según cuántos alumnos lleve el coach, en tres
+> cortes. **Ni el precio de atleta ni los tres tramos están publicados todavía:**
+> Luis tiene que darlos. Mientras tanto `.plan-tramos` y `.plan-nota` dicen que
+> se ven por WhatsApp. El marcado donde van los tramos está comentado dentro de
+> `app/index.html`, en la tarjeta del plan Coach.
 
 > **El merch se mudó.** Estaba en `index.html` como `<section id="merch">` y
 > ahora vive en `merch/index.html`. Los enlaces a `/#merch` ya no funcionan:
