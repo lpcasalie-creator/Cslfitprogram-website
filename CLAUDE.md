@@ -88,6 +88,27 @@ o quedará contado como una consulta. Los enlaces que llevan a
 `cslfit.netlify.app` llevan `data-accion="app"`: entrar a la app no es ni una
 consulta ni una compra, y meterla en cualquiera de las dos arruina ese número.
 
+## Tipografía
+
+Las tres fuentes vienen de Google Fonts. Mientras viajan, el navegador dibuja
+con la del sistema, que es mucho más ancha: `"1:1 Personal Training"` se partía
+en dos líneas y al llegar Barlow Condensed se volvía a juntar, moviendo la
+página 59 px justo cuando uno empieza a leer.
+
+En `site.css`, antes de `:root`, hay tres `@font-face` de respaldo
+(`Bebas respaldo`, `Barlow Condensed respaldo`, `Barlow respaldo`). **No traen
+ningún archivo**: toman la fuente del sistema y la estrechan con `size-adjust`
+hasta ocupar lo mismo que la definitiva. Los porcentajes salen de medir la
+misma frase en las dos a 100 px; los de alto, de las métricas de cada archivo
+(`ascent ÷ upm ÷ size-adjust`).
+
+Llevan `unicode-range` acotado al subconjunto latino **a propósito**. La flecha
+`→` de todos los botones no existe en ninguna de las tres fuentes y sale del
+sistema; sin ese límite, el `size-adjust` también la encogía. Si agregas un
+símbolo fuera del latino y se ve angosto, es esto.
+
+Si cambias una fuente, hay que volver a medir los tres porcentajes.
+
 ## Fechas que caducan
 
 El sitio ya quedó dos veces anunciando fechas vencidas. Dos defensas:

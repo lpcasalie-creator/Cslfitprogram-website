@@ -6,6 +6,54 @@
        fijan un alto concreto, mandan sobre esta por especificidad. */
     img { height: auto; }
 
+    /* ── Respaldos con las mismas proporciones ──
+       Mientras las fuentes de Google viajan, el navegador dibuja con la del
+       sistema, que es bastante más ancha: "1:1 Personal Training" se partía en
+       dos líneas y al llegar Barlow Condensed se volvía a juntar. La página
+       daba un salto de 59 px justo cuando uno empieza a leer. Medido: con las
+       fuentes bloqueadas el CLS del sitio es 0; con ellas, hasta 0.076.
+
+       Estos @font-face no traen ningún archivo: toman la fuente del sistema y
+       la estrechan hasta ocupar exactamente lo mismo que la definitiva, así el
+       cambio no mueve nada. Los porcentajes salen de medir la misma frase en
+       las dos a 100 px, y los de alto, de las métricas de cada archivo
+       (ascent/upm dividido por el size-adjust). */
+    @font-face {
+      font-family: 'Bebas respaldo';
+      src: local('Arial'), local('Helvetica'), local('Roboto'), local('Liberation Sans');
+      size-adjust: 66.7%;
+      ascent-override: 134.9%;
+      descent-override: 45.0%;
+      line-gap-override: 0%;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+        U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC,
+        U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+      font-family: 'Barlow Condensed respaldo';
+      src: local('Arial'), local('Helvetica'), local('Roboto'), local('Liberation Sans');
+      size-adjust: 71.6%;
+      ascent-override: 139.7%;
+      descent-override: 27.9%;
+      line-gap-override: 0%;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+        U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC,
+        U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+      font-family: 'Barlow respaldo';
+      src: local('Arial'), local('Helvetica'), local('Roboto'), local('Liberation Sans');
+      size-adjust: 96.1%;
+      ascent-override: 104.1%;
+      descent-override: 20.8%;
+      line-gap-override: 0%;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+        U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC,
+        U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
     :root {
       --black: #111111;
       --dark: #181818;
@@ -15,9 +63,9 @@
       --accent2: #FF3D00;
       --text: #FFFFFF;
       --muted: #999999;
-      --font-display: 'Bebas Neue', sans-serif;
-      --font-condensed: 'Barlow Condensed', sans-serif;
-      --font-body: 'Barlow', sans-serif;
+      --font-display: 'Bebas Neue', 'Bebas respaldo', sans-serif;
+      --font-condensed: 'Barlow Condensed', 'Barlow Condensed respaldo', sans-serif;
+      --font-body: 'Barlow', 'Barlow respaldo', sans-serif;
     }
 
     /* ── Navegación por teclado ──
