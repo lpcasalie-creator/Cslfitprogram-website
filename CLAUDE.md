@@ -35,11 +35,14 @@ portada más una página por producto:
 > la incluye. El bloque `.plan-suma` lleva de una página a la otra — no crees un
 > segundo producto equivalente.
 >
-> **Plan Coach va por tramos** según cuántos alumnos lleve el coach, en tres
-> cortes. **Ni el precio de atleta ni los tres tramos están publicados todavía:**
-> Luis tiene que darlos. Mientras tanto `.plan-tramos` y `.plan-nota` dicen que
-> se ven por WhatsApp. El marcado donde van los tramos está comentado dentro de
-> `app/index.html`, en la tarjeta del plan Coach.
+> **Plan Coach va por tramos** según cuántos alumnos lleve el coach:
+> USD 29/mes hasta 10, USD 59 de 11 a 30, USD 99 sobre 30. El plan Atleta es
+> USD 9/mes. Los precios se fijaron el 29 de diciembre de 2026 comparando con
+> TrueCoach (USD 30 por 5 alumnos, 70 por 20, 165 por 50), TrainHeroic, y con
+> las apps de registro para atletas (Hevy ~USD 3, BTWB USD 8–13, SugarWOD
+> ~USD 10). La idea es quedar bajo TrueCoach en los tres tramos y dar más
+> alumnos por tramo. Si cambias un precio, cámbialo en los tres lugares:
+> la tarjeta, el JSON-LD y el texto del mensaje de WhatsApp.
 
 > **El merch se mudó.** Estaba en `index.html` como `<section id="merch">` y
 > ahora vive en `merch/index.html`. Los enlaces a `/#merch` ya no funcionan:

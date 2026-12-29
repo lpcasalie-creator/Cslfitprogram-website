@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CSL-Fit Training App — la app de entrenamiento para atletas y coaches</title>
-  <meta name="description" content="La app que uso con mis alumnos: programación diaria, análisis de barra en video, readiness, marcas y 1RM, HYROX y composición corporal. Con panel de coach para programarle a tus propios alumnos." />
+  <meta name="description" content="La app que uso con mis alumnos: programación diaria, análisis de barra en video, readiness, marcas y 1RM, HYROX y composición corporal. Desde USD 9 al mes, con panel de coach desde USD 29." />
   <meta name="theme-color" content="#111111" />
 
 
@@ -89,6 +89,45 @@
         "author": {
           "@id": "https://cslfitprogram.com/#luis-casali"
         },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Plan Atleta",
+            "description": "La app para quien entrena con su propio programa.",
+            "price": "9",
+            "priceCurrency": "USD",
+            "unitText": "mes",
+            "availability": "https://schema.org/InStock",
+            "url": "https://cslfitprogram.com/app/"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plan Coach · hasta 10 alumnos",
+            "price": "29",
+            "priceCurrency": "USD",
+            "unitText": "mes",
+            "availability": "https://schema.org/InStock",
+            "url": "https://cslfitprogram.com/app/"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plan Coach · de 11 a 30 alumnos",
+            "price": "59",
+            "priceCurrency": "USD",
+            "unitText": "mes",
+            "availability": "https://schema.org/InStock",
+            "url": "https://cslfitprogram.com/app/"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plan Coach · más de 30 alumnos",
+            "price": "99",
+            "priceCurrency": "USD",
+            "unitText": "mes",
+            "availability": "https://schema.org/InStock",
+            "url": "https://cslfitprogram.com/app/"
+          }
+        ],
         "featureList": [
           "Programación diaria con escalamientos",
           "Análisis de velocidad y trayectoria de barra en video",
@@ -148,6 +187,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </div>
       <h2 class="plan-nombre">Plan Atleta</h2>
       <p class="plan-desc">La app sola, para quien ya tiene su entrenamiento — el de su box, el de otro coach o el suyo propio — y quiere dejar de llevar las marcas en una libreta.</p>
+      <div class="plan-precio">USD <span>9</span><small>/mes</small></div>
       <ul class="plan-lista">
         <li>Tu sesión del día, con escalamientos</li>
         <li>Análisis de barra: subes el video y mide velocidad y trayectoria</li>
@@ -161,7 +201,7 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </ul>
       <div class="plan-acciones">
         <a href="https://cslfit.netlify.app" class="btn-primary plan-probar" data-programa="Training App · Atleta" data-accion="app" target="_blank" rel="noopener">Entrar a la app →</a>
-        <a href="https://wa.me/56977095712?text=Hola%20Luis,%20quiero%20la%20Training%20App%20como%20atleta" data-programa="Training App · Atleta" data-accion="inscripcion" class="prog-cta" target="_blank">Consultar precio →</a>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis,%20quiero%20el%20plan%20Atleta%20de%20la%20Training%20App%20(USD%209%2Fmes)." data-programa="Training App · Atleta" data-accion="inscripcion" class="prog-cta" target="_blank">Quiero el plan Atleta →</a>
       </div>
       <p class="plan-suma">¿Quieres además que yo te arme la programación? Eso es el <b>CSL-Fit Program</b>, USD 150 al mes, y la app viene incluida. <a href="/entrenamiento/#program">Verlo →</a></p>
     </article>
@@ -172,14 +212,12 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
       </div>
       <h2 class="plan-nombre">Plan Coach</h2>
       <p class="plan-desc">Todo lo del plan Atleta, más el panel para llevar a tus propios alumnos. Tú programas, ellos entrenan desde su teléfono y tú ves lo que hicieron.</p>
-      <p class="plan-tramos">El valor va <b>por tramos, según cuántos alumnos lleves</b>. Dime cuántos tienes y te digo cuál te toca.</p>
-      <!-- Cuando estén los tres tramos, van acá, con el mismo marcado de
-           precios que usa /cursos/:
-           <div class="curso-precio">
-             <div class="cp-row"><span class="cp-k">Hasta N alumnos</span><span class="cp-v">USD …</span></div>
-             … una fila por tramo …
-           </div>
-           y se borra el párrafo .plan-tramos de arriba. -->
+      <div class="plan-tramos-caja">
+        <p class="plan-tramos-k">Según cuántos alumnos lleves</p>
+        <div class="cp-row"><span class="cp-k">Hasta 10 alumnos</span><span class="cp-v">USD 29/mes</span></div>
+        <div class="cp-row"><span class="cp-k">De 11 a 30</span><span class="cp-v">USD 59/mes</span></div>
+        <div class="cp-row"><span class="cp-k">Más de 30</span><span class="cp-v">USD 99/mes</span></div>
+      </div>
       <ul class="plan-lista">
         <li><b>Mis Alumnos:</b> tu lista, con el progreso de cada uno</li>
         <li>Creas programas por semanas, grupales o individuales</li>
@@ -192,14 +230,14 @@ src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript
         <li>Ves quién lleva días sin entrar</li>
       </ul>
       <div class="plan-acciones">
-        <a href="https://wa.me/56977095712?text=Hola%20Luis,%20soy%20coach%20y%20quiero%20la%20Training%20App.%20Llevo%20___%20alumnos." data-programa="Training App · Coach" data-accion="inscripcion" class="btn-primary plan-probar" target="_blank" rel="noopener">Quiero el plan Coach →</a>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis,%20quiero%20el%20plan%20Coach%20de%20la%20Training%20App.%20Llevo%20___%20alumnos." data-programa="Training App · Coach" data-accion="inscripcion" class="btn-primary plan-probar" target="_blank" rel="noopener">Quiero el plan Coach →</a>
         <a href="https://cslfit.netlify.app" data-programa="Training App · Coach" data-accion="app" class="prog-cta" target="_blank" rel="noopener">Ver la app →</a>
       </div>
     </article>
 
   </div>
 
-  <p class="plan-nota">Los valores los vemos por WhatsApp: el de atleta es uno solo, y el de coach va por tramos según cuántos alumnos lleves. <b>Escríbeme y te digo cuál te toca.</b></p>
+  <p class="plan-nota">Los dos planes se pagan mes a mes y se cancelan cuando quieras. El cobro lo coordinamos por WhatsApp. <b>Si no sabes cuál te sirve, escríbeme y lo vemos.</b></p>
 
   <!-- CÓMO SE INSTALA -->
   <p class="prog-temario-label">Cómo se instala</p>
