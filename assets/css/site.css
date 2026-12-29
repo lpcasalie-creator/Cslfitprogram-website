@@ -2626,3 +2626,214 @@
       position: absolute;
       inset: -8px -6px;
     }
+
+    /* ── /app/ · los dos planes ──
+       Misma rejilla que las tarjetas de /cursos/: dos columnas en escritorio,
+       una en el teléfono. */
+    .planes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      margin: 2.5rem 0 1.2rem;
+    }
+
+    .plan {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--accent);
+      padding: 2rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plan--coach { border-top-color: #C084FC; }
+
+    .plan-quien {
+      font-family: var(--font-condensed);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .plan--coach .plan-quien { color: #C084FC; }
+
+    .plan-nombre {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      line-height: 1;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin: 0.7rem 0 0.8rem;
+    }
+
+    .plan-desc {
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: #C0C0C0;
+      margin-bottom: 1.4rem;
+    }
+
+    .plan-lista { list-style: none; margin-bottom: 1.8rem; }
+
+    .plan-lista li {
+      position: relative;
+      padding-left: 1.5rem;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: #C8C8C8;
+      margin-bottom: 0.7rem;
+    }
+
+    .plan-lista li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 7px;
+      height: 7px;
+      background: var(--accent);
+    }
+
+    .plan--coach .plan-lista li::before { background: #C084FC; }
+    .plan-lista li b { color: var(--text); font-weight: 600; }
+
+    .plan-acciones {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.2rem 1.6rem;
+    }
+
+    .plan-nota {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: #A8A8A8;
+      border-left: 2px solid var(--border);
+      padding-left: 1.1rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .plan-nota b { color: var(--text); font-weight: 600; }
+
+    /* ── /app/ · la maqueta del WOD ──
+       Estaba escrita con estilos en línea dentro de /entrenamiento/. Al
+       mudarla aquí se pasa a clases, que es como está el resto del sitio. */
+    .app-demo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      margin: 3.5rem 0;
+    }
+
+    .app-demo-txt .prog-temario-label { margin-top: 0; }
+
+    .app-wod {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .app-wod-barra {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), #C084FC);
+    }
+
+    .app-wod-k {
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+    }
+
+    .app-wod-nombre {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+
+    .app-wod-tags { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+
+    .app-tag {
+      font-family: var(--font-condensed);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.6rem;
+    }
+
+    .app-tag--ft { background: rgba(255,61,0,0.1); color: #FF6B3D; border: 1px solid rgba(255,61,0,0.3); }
+    .app-tag--fz { background: rgba(59,130,246,0.1); color: #60A5FA; border: 1px solid rgba(59,130,246,0.3); }
+
+    .app-wod-reps {
+      font-family: var(--font-condensed);
+      font-size: 0.8rem;
+      color: #8C8C8C;
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+    }
+
+    .app-wod-fila {
+      border-top: 1px solid var(--border);
+      padding: 0.7rem 0;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .app-wod-fila span:first-child { color: var(--text); font-weight: 600; }
+    .app-wod-fila span:last-child { color: #929292; font-size: 0.85rem; }
+    .app-wod-fila--fin { border-bottom: 1px solid var(--border); margin-bottom: 1rem; }
+
+    .app-wod-cap {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      color: var(--accent);
+      text-align: center;
+    }
+
+    .app-wod-capk {
+      font-family: var(--font-condensed);
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #8C8C8C;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .app-demo { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+
+    @media (max-width: 768px) {
+      .plan { padding: 1.6rem 1.4rem; }
+      .plan-nombre { font-size: 1.9rem; }
+      .app-wod { padding: 1.5rem; }
+      .app-wod-nombre { font-size: 2.4rem; }
+    }
+
+    /* El resumen de la app en /entrenamiento/: lleva a /app/, donde vive la
+       página completa. Antes toda la sección estaba aquí, con sus estilos
+       escritos en línea. */
+    .app-teaser {
+      border-top: 1px solid var(--border);
+      padding: 7rem 4rem;
+      background: var(--dark);
+    }
+
+    .app-teaser .prog-lead { max-width: 60ch; }
+    .app-teaser-cta { margin-top: 2.5rem; display: inline-block; text-decoration: none; }
+
+    @media (max-width: 768px) {
+      .app-teaser { padding: 4rem 1.5rem; }
+    }

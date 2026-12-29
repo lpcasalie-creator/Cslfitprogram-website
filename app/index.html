@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSL-Fit Training App — la app de entrenamiento para atletas y coaches</title>
+  <meta name="description" content="La app que uso con mis alumnos: programación diaria, análisis de barra en video, readiness, marcas y 1RM, HYROX y composición corporal. Con panel de coach para programarle a tus propios alumnos." />
+  <meta name="theme-color" content="#111111" />
+
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JZTSQQKQC2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JZTSQQKQC2');
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '984152100780445');
+    fbq('track', 'PageView');
+  </script>
+
+  <link rel="canonical" href="https://cslfitprogram.com/app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CSL Fit Program" />
+  <meta property="og:title" content="CSL-Fit Training App — para atletas y coaches" />
+  <meta property="og:description" content="Programación diaria, análisis de barra en video, readiness, marcas y 1RM, HYROX y composición corporal. Con panel de coach para programarle a tus propios alumnos." />
+  <meta property="og:url" content="https://cslfitprogram.com/app/" />
+  <meta property="og:image" content="https://cslfitprogram.com/assets/og-app.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_CL" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CSL-Fit Training App — para atletas y coaches" />
+  <meta name="twitter:description" content="Programación diaria, análisis de barra en video, readiness, marcas y 1RM, HYROX y composición corporal. Con panel de coach para programarle a tus propios alumnos." />
+  <meta name="twitter:image" content="https://cslfitprogram.com/assets/og-app.jpg" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;1,300&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://cslfitprogram.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Training App",
+            "item": "https://cslfitprogram.com/app/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "CSL-Fit Training App",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web, iOS, Android",
+        "url": "https://cslfitprogram.com/app/",
+        "installUrl": "https://cslfit.netlify.app",
+        "inLanguage": "es-CL",
+        "author": {
+          "@id": "https://cslfitprogram.com/#luis-casali"
+        },
+        "featureList": [
+          "Programación diaria con escalamientos",
+          "Análisis de velocidad y trayectoria de barra en video",
+          "Readiness diario que ajusta el volumen de la sesión",
+          "Timer AMRAP, For Time, EMOM y Tabata",
+          "Récords, 1RM e historial de marcas",
+          "Composición corporal con lectura de InBody",
+          "Carreras HYROX con las postas oficiales",
+          "Benchmarks Girls y Hero",
+          "Radar de las 10 capacidades físicas",
+          "Panel de coach con alumnos, asignación de programas y macros"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css" />
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=984152100780445&amp;ev=PageView&amp;noscript=1" /></noscript>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/" aria-label="Inicio">LC</a>
+  <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/entrenamiento/">Entrenamiento</a></li>
+    <li><a href="/app/" aria-current="page">Training App</a></li>
+    <li><a href="/mentorias/">Mentorías</a></li>
+    <li><a href="/cursos/">Cursos</a></li>
+    <li><a href="/merch/">Merch</a></li>
+    <li><a href="/#about">Sobre mí</a></li>
+    <li><a href="/#guia" class="nav-cta">Guía gratis</a></li>
+  </ul>
+</nav>
+
+<!-- TRAINING APP -->
+<div id="contenido" tabindex="-1"></div>
+<section id="app" class="page-top">
+  <a href="/" class="page-volver">← Inicio</a>
+  <p class="section-label">Plataforma de entrenamiento</p>
+  <h1 class="section-title">Training<br><em>App</em></h1>
+  <p class="cursos-intro">La misma plataforma que uso todos los días con mis alumnos. Tu entrenamiento, tus números y tu progreso en un solo lugar — y, si eres coach, el panel para programarle a los tuyos. Se instala en el teléfono como una app, sin pasar por ninguna tienda.</p>
+
+  <!-- LOS DOS PLANES -->
+  <div class="planes-grid">
+
+    <article class="plan">
+      <div class="plan-top">
+        <span class="plan-quien">Para atletas</span>
+      </div>
+      <h2 class="plan-nombre">Plan Atleta</h2>
+      <p class="plan-desc">Para quien entrena — con mi programación o con la suya — y quiere dejar de llevar las marcas en una libreta.</p>
+      <ul class="plan-lista">
+        <li>Tu sesión del día, con escalamientos</li>
+        <li>Análisis de barra: subes el video y mide velocidad y trayectoria</li>
+        <li>Readiness: tres preguntas y la sesión ajusta su volumen</li>
+        <li>Timer de AMRAP, For Time, EMOM y Tabata</li>
+        <li>Récords, calculadora de 1RM e historial de progreso</li>
+        <li>Composición corporal: registra tu InBody y sigue los cambios</li>
+        <li>Carreras HYROX con las postas oficiales</li>
+        <li>Benchmarks Girls y Hero</li>
+        <li>Radar de tus 10 capacidades físicas</li>
+      </ul>
+      <div class="plan-acciones">
+        <a href="https://cslfit.netlify.app" class="btn-primary plan-probar" data-programa="Training App · Atleta" data-accion="app" target="_blank" rel="noopener">Entrar a la app →</a>
+        <a href="https://wa.me/56977095712?text=Hola%20Luis,%20quiero%20la%20Training%20App%20como%20atleta" data-programa="Training App · Atleta" data-accion="inscripcion" class="prog-cta" target="_blank">Consultar precio →</a>
+      </div>
+    </article>
+
+    <article class="plan plan--coach">
+      <div class="plan-top">
+        <span class="plan-quien">Para coaches</span>
+      </div>
+      <h2 class="plan-nombre">Plan Coach</h2>
+      <p class="plan-desc">Todo lo del plan Atleta, más el panel para llevar a tus propios alumnos. Tú programas, ellos entrenan desde su teléfono y tú ves lo que hicieron.</p>
+      <ul class="plan-lista">
+        <li><b>Mis Alumnos:</b> tu lista, con el progreso de cada uno</li>
+        <li>Creas programas por semanas, grupales o individuales</li>
+        <li>Los asignas a un alumno o a varios de una vez</li>
+        <li>Generador automático de programas</li>
+        <li>Importas un programa que otro coach te compartió</li>
+        <li>Códigos de invitación para sumar a tu gente</li>
+        <li>Les fijas macros y objetivos de nutrición</li>
+        <li>Mensajes y check-ins con cada alumno</li>
+        <li>Ves quién lleva días sin entrar</li>
+      </ul>
+      <div class="plan-acciones">
+        <a href="https://wa.me/56977095712?text=Hola%20Luis,%20soy%20coach%20y%20quiero%20la%20Training%20App%20para%20mis%20alumnos" data-programa="Training App · Coach" data-accion="inscripcion" class="btn-primary plan-probar" target="_blank" rel="noopener">Quiero el plan Coach →</a>
+        <a href="https://cslfit.netlify.app" data-programa="Training App · Coach" data-accion="app" class="prog-cta" target="_blank" rel="noopener">Ver la app →</a>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="plan-nota">Los valores de cada plan los vemos por WhatsApp: según si entras como atleta o como coach, y cuántos alumnos llevas. <b>Escríbeme y te cuento.</b></p>
+
+  <!-- CÓMO SE INSTALA -->
+  <p class="prog-temario-label">Cómo se instala</p>
+  <div class="prog-blocks">
+    <div class="prog-block"><div class="t">Abres el enlace</div></div>
+    <div class="prog-block"><div class="t">"Agregar a inicio"</div></div>
+    <div class="prog-block"><div class="t">Queda como app</div></div>
+    <div class="prog-block"><div class="t">Funciona sin señal</div></div>
+  </div>
+  <p class="prog-medida">No está en la App Store ni en Google Play, y no hace falta: <b>se instala desde el navegador en diez segundos</b> y queda con su ícono en la pantalla de inicio, igual que cualquier otra.</p>
+
+  <!-- MAQUETA -->
+  <div class="app-demo">
+    <div class="app-demo-txt">
+      <p class="prog-temario-label">Así se ve</p>
+      <p class="prog-lead">Entras y lo primero que aparece es lo que te toca hoy, con el tiempo límite y los pesos calculados sobre tus propias marcas. Sin buscar, sin abrir nada más.</p>
+      <a href="https://cslfit.netlify.app" class="prog-cta" data-programa="Training App · Demo" data-accion="app" target="_blank" rel="noopener">Probar la app →</a>
+    </div>
+    <div class="app-wod" aria-hidden="true">
+      <div class="app-wod-barra"></div>
+      <div class="app-wod-k">WOD DE HOY</div>
+      <div class="app-wod-nombre">LINDA</div>
+      <div class="app-wod-tags">
+        <span class="app-tag app-tag--ft">For Time</span>
+        <span class="app-tag app-tag--fz">Fuerza</span>
+      </div>
+      <div class="app-wod-reps">10-9-8-7-6-5-4-3-2-1 reps de:</div>
+      <div class="app-wod-fila"><span>Deadlift</span><span>1.5× BW</span></div>
+      <div class="app-wod-fila"><span>Bench Press</span><span>BW</span></div>
+      <div class="app-wod-fila app-wod-fila--fin"><span>Clean</span><span>¾ BW</span></div>
+      <div class="app-wod-cap">20:00</div>
+      <div class="app-wod-capk">Time Cap</div>
+    </div>
+  </div>
+
+  <div class="prog-grupo">
+    <div class="g-k">¿Eres coach de un box y quieres entrar con todo tu equipo?</div>
+    <p>Puedo armarlo para el box completo, con los alumnos ya cargados. Escríbeme y lo vemos.</p>
+  </div>
+
+  <a href="https://wa.me/56977095712?text=Hola%20Luis,%20me%20interesa%20la%20Training%20App" data-programa="Training App" class="prog-cta" target="_blank">Consultar por WhatsApp →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">Luis Casali</span>
+  <span class="footer-copy">© <span data-anio>2026</span> CSL Fit Program · Chile</span>
+</footer>
+
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

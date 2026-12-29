@@ -16,13 +16,21 @@ portada más una página por producto:
 /                      index.html          hero · accesos · sobre mí · credenciales
                                            galería · guía gratis · contacto
 /entrenamiento/        entrenamiento/      1:1, CSL-Fit Program, Weightlifting Focus
-                                           cómo funciona · app de entrenamiento
+                                           cómo funciona · resumen de la app
+/app/                  app/index.html      Training App: plan Atleta y plan Coach
 /mentorias/            mentorias/          CSL Mentorías (grupo de estudio para coaches)
 /cursos/               cursos/             cursos Burgener Strength
 /merch/                merch/index.html    colección CSL-FIT
 /gracias.html                              destino del formulario de la guía
 /poleras/                                  redirección de campaña a /merch/
 ```
+
+> **La app se mudó.** Era una `<section id="app">` al fondo de
+> `entrenamiento/index.html`, con todos sus estilos escritos en línea. Ahora es
+> `/app/`, con sus dos planes (Atleta y Coach). En `/entrenamiento/` quedó un
+> resumen que enlaza allá; no dupliques el contenido entre las dos páginas.
+> **Los precios de los planes todavía no están publicados** — Luis los tiene que
+> dar. El bloque `.plan-nota` dice que se ven por WhatsApp mientras tanto.
 
 > **El merch se mudó.** Estaba en `index.html` como `<section id="merch">` y
 > ahora vive en `merch/index.html`. Los enlaces a `/#merch` ya no funcionan:
@@ -61,9 +69,12 @@ dos acciones:
 |---|---|---|
 | `data-programa` solo | `contacto_whatsapp` | `Contact` |
 | `+ data-accion="inscripcion"` | `inicio_inscripcion` | `InitiateCheckout` |
+| `+ data-accion="app"` | `abrir_app` | `ViewContent` |
 
 Si agregas un enlace de compra o inscripción, ponle `data-accion="inscripcion"`
-o quedará contado como una consulta.
+o quedará contado como una consulta. Los enlaces que llevan a
+`cslfit.netlify.app` llevan `data-accion="app"`: entrar a la app no es ni una
+consulta ni una compra, y meterla en cualquiera de las dos arruina ese número.
 
 ## Fechas que caducan
 

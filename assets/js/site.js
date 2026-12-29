@@ -197,13 +197,21 @@
   document.querySelectorAll('a[data-programa]').forEach(link => {
     link.addEventListener('click', function() {
       const programa = this.dataset.programa;
-      const inscripcion = this.dataset.accion === 'inscripcion';
+      const accion = this.dataset.accion;
+      // Tres acciones distintas, no dos. "app" es entrar a la Training App:
+      // no es una consulta por WhatsApp ni el inicio de una compra, y
+      // contarla como cualquiera de las dos ensuciaba ese número.
       if (window.gtag) {
-        gtag('event', inscripcion ? 'inicio_inscripcion' : 'contacto_whatsapp', { programa: programa });
+        gtag('event',
+          accion === 'inscripcion' ? 'inicio_inscripcion' :
+          accion === 'app'         ? 'abrir_app' :
+                                     'contacto_whatsapp',
+          { programa: programa });
       }
       if (window.fbq) {
-        if (inscripcion) fbq('track', 'InitiateCheckout', { content_name: programa });
-        else fbq('track', 'Contact', { content_name: programa });
+        if (accion === 'inscripcion') fbq('track', 'InitiateCheckout', { content_name: programa });
+        else if (accion === 'app')    fbq('track', 'ViewContent', { content_name: programa });
+        else                          fbq('track', 'Contact', { content_name: programa });
       }
     });
   });
