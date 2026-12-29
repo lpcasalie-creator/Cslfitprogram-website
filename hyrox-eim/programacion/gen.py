@@ -30,11 +30,11 @@ W=[
 ("Sáb 6 · 12:00","Sim Day de pretemporada","Explicar el formato y las reglas antes de partir.","Mini carrera individual o en doubles, con tiempo y ranking:<br>4 × (500 m de carrera + estación): 500 m SkiErg · 2 × 12 m sled push · 500 m remo · 30 wall balls.","Abierto a socios en clase de prueba; división Inicial."),
 ]),
 ]
-ESC=[("Sled push (incluye trineo)","~60 % de Open","M 152 kg · F 102 kg","M 202 kg · F 152 kg"),
-("Sled pull (incluye trineo)","~60 % de Open","M 103 kg · F 78 kg","M 153 kg · F 103 kg"),
-("Farmers carry","2 × 12 kg / 2 × 8 kg","M 2 × 24 kg · F 2 × 16 kg","M 2 × 32 kg · F 2 × 24 kg"),
-("Sandbag lunges","Sin bolsa o 5 kg","M 20 kg · F 10 kg","M 30 kg · F 20 kg"),
-("Wall balls","3–4 kg, objetivo a elección","M 6 kg a 3 m · F 4 kg a 2,7 m","M 9 kg a 3 m · F 6 kg a 2,7 m")]
+ESC=[("Sled push (incluye trineo)","M 90 kg · F 60 kg","M 152 kg · F 102 kg","M 202 kg · F 152 kg"),
+("Sled pull (incluye trineo)","M 60 kg · F 45 kg","M 103 kg · F 78 kg","M 153 kg · F 103 kg"),
+("Farmers carry","M 2 × 16 kg · F 2 × 12 kg","M 2 × 24 kg · F 2 × 16 kg","M 2 × 32 kg · F 2 × 24 kg"),
+("Sandbag lunges","M 10 kg · F 5 kg","M 20 kg · F 10 kg","M 30 kg · F 20 kg"),
+("Wall balls","M 4 kg a 3 m · F 3 kg a 2,7 m","M 6 kg a 3 m · F 4 kg a 2,7 m","M 9 kg a 3 m · F 6 kg a 2,7 m")]
 PARQ=["¿Algún médico le ha dicho que tiene un problema cardíaco y que solo debe hacer actividad física indicada por un médico?",
 "¿Siente dolor en el pecho cuando hace actividad física?","En el último mes, ¿ha tenido dolor en el pecho estando en reposo?",
 "¿Pierde el equilibrio por mareos o ha perdido el conocimiento alguna vez?","¿Tiene algún problema en huesos o articulaciones que podría empeorar con la actividad física?",

@@ -130,9 +130,9 @@ o.append('''<div class="t2">Transiciones y <span>equipamiento</span></div>
 <tr><td>SkiErg · Remo</td><td>Concept2 SkiErg y RowErg</td></tr>
 <tr><td>Sled push y pull</td><td>Trineo, cuerda de 15 m, turf de 12 × 2 m, discos</td></tr>
 <tr><td>Burpee broad jumps</td><td>Espacio libre de 10–20 m (turf o piso)</td></tr>
-<tr><td>Farmers carry</td><td>Kettlebells de 16, 24 y 32 kg</td></tr>
-<tr><td>Sandbag lunges</td><td>Sandbags de 10, 20 y 30 kg</td></tr>
-<tr><td>Wall balls</td><td>Balones de 4, 6 y 9 kg; objetivos a 2,7 y 3 m</td></tr>
+<tr><td>Farmers carry</td><td>Kettlebells de 12, 16, 24 y 32 kg</td></tr>
+<tr><td>Sandbag lunges</td><td>Sandbags de 5, 10, 20 y 30 kg</td></tr>
+<tr><td>Wall balls</td><td>Balones de 3, 4, 6 y 9 kg; objetivos a 2,7 y 3 m</td></tr>
 <tr><td>Running</td><td>Ruta medida de 200 o 400 m dentro del estadio</td></tr></table></div></div>''')
 o.append('</body></html>')
 open('/home/user/Cslfitprogram-website/hyrox-eim/guia-tecnica/guia-tecnica.html','w').write(''.join(o))
