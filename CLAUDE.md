@@ -156,6 +156,19 @@ No hay tests. Antes de hacer push conviene levantar el sitio y revisarlo:
 python3 -m http.server 8099 --bind 127.0.0.1
 ```
 
+Para accesibilidad conviene pasar **axe-core** en vez de comprobar a mano. Las
+nueve rutas, a 390 y 1440 px, están hoy en cero hallazgos con las reglas
+`wcag2a`, `wcag2aa`, `wcag21aa`, `wcag22aa` y `best-practice`:
+
+```bash
+npm pack axe-core@4.10.2 && tar xzf axe-core-*.tgz
+# luego inyectar package/axe.min.js con Playwright y correr axe.run()
+```
+
+Encontró tres cosas que una revisión a mano se había saltado: que no existía
+ningún `<main>`, que los números grandes de los programas estaban en 2.08 de
+contraste, y que los ✦ de la cinta se anunciaban uno por uno.
+
 Con rutas absolutas el sitio **no** se puede abrir con `file://`: hay que
 servirlo por HTTP. Vale la pena comprobar, en 1440 y 390 px: que no haya scroll
 horizontal, anclas rotas, recursos 404 ni errores de JavaScript, y que el menú
