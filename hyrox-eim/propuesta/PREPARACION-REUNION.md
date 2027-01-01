@@ -60,7 +60,7 @@ Los precios del EIM no la incluyen. Ten a mano su valor por si alguien la suma a
 
 ### 3.1 Uso de la marca HYROX
 HYROX es una marca registrada. Para que un gimnasio ofrezca clases con el nombre HYROX de forma oficial existe el programa **HYROX Training Club**, una afiliación que paga el gimnasio. Según una fuente de noviembre de 2026, cuesta **USD 130 al mes o USD 1.500 al año**.
-- **Decidido:** la rama se llama **Hybrid EIM**. HYROX se usa solo para describir la carrera ("entrenamiento para carreras HYROX") y en tu certificación HYROX Academy Level 1. Como coach certificado por HYROX Academy, confirma igual con HYROX que ese uso descriptivo está permitido sin afiliación.
+- **Decidido:** la rama se llama **Hybrid EIM**. HYROX se usa solo para describir la carrera ("entrenamiento para carreras HYROX") y en tu certificación HYROX Academy Level 2. Como coach certificado por HYROX Academy, confirma igual con HYROX que ese uso descriptivo está permitido sin afiliación.
 - Si a futuro quieren usar el nombre HYROX de forma oficial, la afiliación como Training Club suma argumentos: sello oficial, aparecer en el buscador de HYROX y poder organizar eventos con la marca.
 
 ### 3.2 Verano

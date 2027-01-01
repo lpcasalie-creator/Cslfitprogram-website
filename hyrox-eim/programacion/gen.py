@@ -75,7 +75,7 @@ def week(w):
     for day,typ,tec,main,esc in ss:
         r+=f'<tr><td class="d">{day}<small>{typ}</small></td><td class="t">{tec}</td><td>{main}</td><td class="s">{esc}</td></tr>'
     return r+'</table>'
-foot=lambda n:f'<div class="foot"><span>Hybrid EIM · Pretemporada de verano 2027 · Luis Casali · Coach HYROX Level 1</span><span>{n}</span></div>'
+foot=lambda n:f'<div class="foot"><span>Hybrid EIM · Pretemporada de verano 2027 · Luis Casali · Coach HYROX Level 2</span><span>{n}</span></div>'
 out.append('<section class="pg"><div class="k">Hybrid EIM · Programación</div><h1>Pretemporada <span>de verano</span></h1>')
 out.append('<div class="lead">Del 11 de enero al 6 de febrero de 2027 · 5 clases por semana · 20 sesiones. Enero tiene asistencia irregular por vacaciones, así que cada clase funciona sola y no depende de la anterior. Desde el 2 de marzo parte el primer ciclo formal de 8 semanas.</div>')
 out.append('''<div class="grid"><div><b>0–10' · Entrada en calor</b>Trote suave, movilidad y activación de los patrones del día.</div><div><b>10–20' · Técnica</b>Una estación o habilidad por clase.</div><div><b>20–50' · Principal</b>El estímulo del día, con tres niveles de escala.</div><div><b>50–60' · Cierre</b>Vuelta a la calma, movilidad y registro de resultados.</div></div>''')

@@ -1,6 +1,6 @@
 # Hybrid EIM · Estadio Israelita Maccabi (EIM)
 
-> **Nombre de la rama: Hybrid EIM.** HYROX es una marca registrada: se usa solo para describir la carrera ("entrenamiento para carreras HYROX") y en la certificación HYROX Academy Level 1, nunca como nombre de la rama ni en un logo.
+> **Nombre de la rama: Hybrid EIM.** HYROX es una marca registrada: se usa solo para describir la carrera ("entrenamiento para carreras HYROX") y en la certificación HYROX Academy Level 2, nunca como nombre de la rama ni en un logo.
 
 Kit de lanzamiento de Hybrid EIM, la nueva rama de entrenamiento para carreras HYROX en el EIM: formato de clase, plan de promoción, copy y flyers.
 
@@ -75,7 +75,7 @@ Con 4 clases, conviene que el alumno tipo venga 2 veces (un bloque AM y uno PM).
 >
 > 8 km de carrera y 8 estaciones: SkiErg, sled push, sled pull, burpee broad jumps, row, farmers carry, sandbag lunges y wall balls. Es una carrera que se gana en las transiciones, y eso se entrena.
 >
-> Clases guiadas por Luis Casali, coach certificado HYROX Academy Level 1, con escalamiento para todos los niveles, desde tu primera carrera hasta tu mejor tiempo.
+> Clases guiadas por Luis Casali, coach certificado HYROX Academy Level 2, con escalamiento para todos los niveles, desde tu primera carrera hasta tu mejor tiempo.
 >
 > 📍 Estadio Israelita Maccabi
 > 🗓 Lunes y miércoles 18:30 · Martes y viernes 13:15
@@ -96,8 +96,8 @@ Con 4 clases, conviene que el alumno tipo venga 2 veces (un bloque AM y uno PM).
 > ¡Hola! Gracias por escribir. La clase de Hybrid EIM (entrenamiento para carreras HYROX) en el Estadio Israelita Maccabi es los lunes y miércoles a las 18:30, los martes y viernes a las 13:15, y los sábados a las 12:00. Tienes 3 clases de prueba gratis y están escaladas para todos los niveles, así que no necesitas experiencia previa. ¿Te reservo un cupo para el [FECHA]? Trae zapatillas de running, agua y ropa cómoda.
 
 ### Texto para la comunicación interna del club
-> **Nueva rama: Hybrid EIM.** Entrenamiento para carreras HYROX. Entrenamiento funcional de resistencia que combina carrera y 8 estaciones de fuerza. Clases guiadas por Luis Casali, coach certificado HYROX Academy Level 1 y CF-L3, abiertas a todos los niveles. Lunes y miércoles 18:30 · martes y jueves 13:15. La primera clase es gratis. Inscripciones al +56 9 7709 5712.
+> **Nueva rama: Hybrid EIM.** Entrenamiento para carreras HYROX. Entrenamiento funcional de resistencia que combina carrera y 8 estaciones de fuerza. Clases guiadas por Luis Casali, coach certificado HYROX Academy Level 2 y CF-L3, abiertas a todos los niveles. Lunes y miércoles 18:30 · martes y jueves 13:15. La primera clase es gratis. Inscripciones al +56 9 7709 5712.
 
 ---
 
-CF-L3 · CCFT · USAW L1 · HYROX Academy Level 1 · @luis_casali
+CF-L3 · CCFT · USAW L1 · HYROX Academy Level 2 · @luis_casali
